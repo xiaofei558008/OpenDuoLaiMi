@@ -1,0 +1,115 @@
+# 复制为 config.yaml 后再填真实值。不要把 config.yaml / secrets/ 提交进仓库。
+# 默认全部 dry-run；真正抢卡 / 发布 / 发钉钉必须显式 live: true 或 CLI --live。
+
+dry_run: true
+timezone: Asia/Shanghai
+
+paths:
+  # 各机统一状态文件名；Oracle 旧机通过 scp 拉取 AutoDL 上的副本
+  state_file: state/pipeline_state.json
+  lock_file: state/SUCCESS.lock
+  ssh_secrets_file: secrets/autodl_ssh.json   # mode 0600；含 root_password，勿打印
+  status_pull_dir: state/pulled               # 脚本6 拉取到本地的状态副本
+  jobs_file: data/jobs.example.json           # 真实生成时换成完整 jobs JSON
+  generate_out: out
+  publish_staging: staging/publish
+  dingtalk_draft: state/dingtalk_last.md
+
+autodl:
+  base_url: https://api.autodl.com
+  # Token：环境变量 AUTODL_TOKEN，或 AUTODL_TOKEN_FILE=工程外文件路径；禁止写入本仓库
+  mode: create   # create | power_on
+  instance_uuid: ""          # power_on 模式必填
+  gpu_spec_uuid: v-48g-350w  # 3090-48G 通用型
+  expected_gpu_substring: "3090"
+  req_gpu_amount: 1
+  expand_system_disk_by_gb: 100
+  image_uuid: REPLACE_WITH_IMAGE_UUID   # 控制台私有镜像或公共镜像 UUID
+  cuda_v_from: 128                      # ACE-Step 1.5 建议 torch 2.10+cu128 → 驱动 cuda>=12.8
+  instance_name: opendoremi-ace-3090
+  data_center_list: []                  # 空=系统自动选；可填 ["westDC3"] 等
+  poll_interval_sec: 60
+  poll_jitter_sec: 15
+  max_attempts: 0                       # 0=无限，直到成功或锁文件存在
+  upload_scripts_after_grab: true
+  remote_project_dir: /root/autodl-tmp/opendoremi-autodl-pipeline
+  remote_ace_root: /root/autodl-tmp/ACE-Step-1.5
+
+ace:
+  repo_url: https://github.com/ace-step/ACE-Step-1.5.git
+  hf_endpoint: https://hf-mirror.com
+  profile: hq_48g                       # hq_48g | safe_24g
+  profiles:
+    hq_48g:
+      dit: acestep-v15-xl-sft
+      lm: acestep-5Hz-lm-4B
+      min_vram_gb: 40
+      inference_steps: 64
+      guidance_scale: 7.0
+      shift: 3.0
+      use_adg: true
+      batch_size: 4
+    safe_24g:
+      dit: acestep-v15-xl-sft
+      lm: acestep-5Hz-lm-1.7B
+      min_vram_gb: 20
+      inference_steps: 50
+      guidance_scale: 7.0
+      shift: 3.0
+      use_adg: true
+      batch_size: 2
+  python_min: "3.11"
+  python_max_exclusive: "3.13"
+  torch_hint: "2.10.0+cu128"
+  duration_default: 210
+
+generate:
+  takes: ["a", "b"]
+  encode_mp3_bitrate: "320k"
+  encode_opus_bitrate: "128k"
+  skip_finished: true
+
+publish:
+  dry_run: true                         # 与顶层 dry_run 叠加；live 发布需两边都关或 --live
+  sites:
+    - id: opendoremi
+      host: 129.158.235.58
+      user: ubuntu
+      ssh_key: secrets/oracle_old.pem    # 部署时放到旧/新机上的密钥路径
+      web_root: /var/www/opendoremi.com
+      music_root: /var/www/music-data
+      label: OpenDoremi (英文站 / 旧 Oracle)
+    - id: openduolaimi
+      host: 129.80.198.216
+      user: ubuntu
+      ssh_key: secrets/oracle_a1.pem
+      web_root: /var/www/openduolaimi.com
+      music_root: /var/www/openduolaimi-music-data
+      label: OpenDuolaimi (中文站 / 新 Oracle A1)
+  song_files:
+    - song.mp3
+    - song.opus
+    - cover.jpg
+    - cover_thumb.webp
+    - lyrics.txt
+    - lyrics.json
+    - lyrics.lrc
+    - meta.json
+  strip_ai_notice: true
+  singer_credit_stage_name_only: true
+
+watchdog:
+  status_file: state/pipeline_state.json
+  check_interval_sec: 120
+  disk_warn_percent: 85
+  disk_crit_percent: 95
+  restart_generate_on_crash: false
+  restart_limit: 2
+  auto_shutdown_instance: false         # 默认不关机；按量计费请人工确认
+
+dingtalk:
+  interval_hours: 4
+  # 凭证放 secrets/dingtalk.json，勿提交：
+  # {"webhook":"https://oapi.dingtalk.com/robot/send?access_token=...","secret":"SEC...","keyword":"OpenDoremi"}
+  secrets_file: secrets/dingtalk.json
+  title: OpenDoremi AutoDL 流水线进展
