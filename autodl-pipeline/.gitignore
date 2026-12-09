@@ -1,0 +1,31 @@
+# secrets and live config
+config.yaml
+secrets/*
+!secrets/README.md
+!secrets/*.example
+*.token
+*.pem
+dingtalk.json
+.env
+.env.*
+
+# runtime state / locks / logs
+state/
+*.lock
+*.log
+staging/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# generated audio / publish staging
+out/
+pub/
+*.wav
+*.mp3
+*.opus

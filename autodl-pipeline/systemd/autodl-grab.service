@@ -1,0 +1,22 @@
+[Unit]
+Description=OpenDoremi AutoDL 3090 grabber (script1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/opendoremi-autodl-pipeline
+Environment=DRY_RUN=1
+Environment=PYTHONUNBUFFERED=1
+# live 时改为 DRY_RUN=0 并设置 AUTODL_TOKEN 或 AUTODL_TOKEN_FILE=工程外路径
+EnvironmentFile=-/home/ubuntu/opendoremi-autodl-pipeline/secrets/env
+ExecStart=/usr/bin/python3 scripts/01_grab_3090.py --config /home/ubuntu/opendoremi-autodl-pipeline/config.yaml
+Restart=on-failure
+RestartSec=30
+# 旧 Oracle E2.1.Micro ~1GB：限制内存，避免 OOM 拖垮同机网站
+MemoryMax=200M
+Nice=10
+
+[Install]
+WantedBy=multi-user.target
