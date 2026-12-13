@@ -11,6 +11,7 @@ import json
 import os
 import shutil
 import subprocess
+import threading
 import sys
 import time
 from pathlib import Path
@@ -60,16 +61,53 @@ def load_jobs(path: Path) -> list[dict]:
 
 
 def encode_audio(wav: Path, mp3: Path, opus: Path, mp3_br: str, opus_br: str) -> None:
-    subprocess.run(
-        ["ffmpeg", "-y", "-i", str(wav), "-codec:a", "libmp3lame", "-b:a", mp3_br, str(mp3)],
-        check=True,
-        capture_output=True,
-    )
-    subprocess.run(
-        ["ffmpeg", "-y", "-i", str(wav), "-codec:a", "libopus", "-b:a", opus_br, str(opus)],
-        check=True,
-        capture_output=True,
-    )
+    # mp3 and opus are independent CPU encodes; run them together.
+    errs = []
+    def _run(cmd):
+        try:
+            subprocess.run(cmd, check=True, capture_output=True)
+        except Exception as e:
+            errs.append(e)
+    t1 = threading.Thread(target=_run, args=(["ffmpeg", "-y", "-i", str(wav), "-codec:a", "libmp3lame", "-b:a", mp3_br, str(mp3)],))
+    t2 = threading.Thread(target=_run, args=(["ffmpeg", "-y", "-i", str(wav), "-codec:a", "libopus", "-b:a", opus_br, str(opus)],))
+    t1.start(); t2.start(); t1.join(); t2.join()
+    if errs:
+        raise errs[0]
+
+
+# Background encodes so the GPU can start the next song while ffmpeg runs.
+_ENCODE_LOCK = threading.Lock()
+_PENDING: list[threading.Thread] = []
+_ENCODE_ERRORS: list[str] = []
+
+
+def _encode_job(job: dict, takes_files: list, meta: dict, out_dir: Path) -> None:
+    try:
+        for wav, mp3, opus, mp3_br, opus_br in takes_files:
+            encode_audio(wav, mp3, opus, mp3_br, opus_br)
+            try:
+                wav.unlink(missing_ok=True)
+            except Exception:
+                pass
+        tmp_meta = out_dir / f".{job['id']}.meta.json.tmp"
+        tmp_meta.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp_meta.replace(out_dir / f"{job['id']}.meta.json")
+        log.info("ENCODED %s", job["id"])
+    except Exception as e:
+        with _ENCODE_LOCK:
+            _ENCODE_ERRORS.append(f"{job['id']}: {e}")
+        log.exception("ENCODE_ERR %s", job["id"])
+
+
+def wait_encodes() -> None:
+    while True:
+        with _ENCODE_LOCK:
+            threads = list(_PENDING)
+            _PENDING.clear()
+        if not threads:
+            break
+        for t in threads:
+            t.join()
 
 
 def job_done(out_dir: Path, job_id: str) -> bool:
@@ -121,8 +159,10 @@ def run_one_live(job: dict, cfg: dict, out_dir: Path, tmp_dir: Path) -> None:
         use_cot_language=False,
         use_cot_lyrics=False,
     )
+    # 使用配置档 batch_size（hq_48g 默认 4）。此前误写成 min(2, …) 会把 hq 压成 2。
+    takes = cfg.get("generate", {}).get("takes", ["a", "b"])
     gcfg = GenerationConfig(
-        batch_size=min(2, int(profile.get("batch_size", 4))),
+        batch_size=max(1, len(takes)),
         audio_format="wav",
         use_random_seed=True,
         allow_lm_batch=True,
@@ -132,20 +172,28 @@ def run_one_live(job: dict, cfg: dict, out_dir: Path, tmp_dir: Path) -> None:
     if not result.success or not result.audios:
         raise RuntimeError(result.error or "generate_music failed")
     takes = cfg.get("generate", {}).get("takes", ["a", "b"])
+    takes_files = []
     for take, audio in zip(takes, result.audios):
         wav = out_dir / f"{job['id']}_{take}.wav"
         shutil.move(audio["path"], wav)
         mp3 = out_dir / f"{job['id']}_{take}.mp3"
         opus = out_dir / f"{job['id']}_{take}.opus"
-        encode_audio(
-            wav,
-            mp3,
-            opus,
+        takes_files.append((
+            wav, mp3, opus,
             cfg["generate"].get("encode_mp3_bitrate", "320k"),
             cfg["generate"].get("encode_opus_bitrate", "128k"),
-        )
+        ))
     meta = {"job": job, "seeds": [a.get("params", {}).get("seed") for a in result.audios], "profile": profile_name}
-    (out_dir / f"{job['id']}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    th = threading.Thread(target=_encode_job, args=(job, takes_files, meta, out_dir), daemon=False)
+    with _ENCODE_LOCK:
+        _PENDING.append(th)
+    th.start()
+    # free disk: remove leftover tmp wavs from unused batch slots
+    for leftover in tmp_dir.glob("*.wav"):
+        try:
+            leftover.unlink()
+        except Exception:
+            pass
 
 
 _DIT = None
@@ -204,9 +252,14 @@ def main() -> int:
             update_section(state_path, "generate", {"jobs_done": done, "last_error": None})
         except Exception as e:
             log.exception("ERR %s", j["id"])
+            wait_encodes()
             update_section(state_path, "generate", {"last_error": str(e), "status": "error"})
             return 1
 
+    wait_encodes()
+    if _ENCODE_ERRORS:
+        update_section(state_path, "generate", {"status": "error", "last_error": "; ".join(_ENCODE_ERRORS), "jobs_done": done})
+        return 1
     update_section(state_path, "generate", {"status": "done", "current_id": None, "jobs_done": done})
     return 0
 

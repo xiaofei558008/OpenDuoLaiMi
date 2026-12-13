@@ -1,3 +1,4 @@
+# 推荐改用 autodl-daily.timer（每天一次）。本 unit 为常驻轮询备用，默认 DRY_RUN=1，不要盲目 enable。
 [Unit]
 Description=OpenDoremi AutoDL 3090 grabber (script1)
 After=network-online.target

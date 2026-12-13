@@ -7,10 +7,13 @@ timezone: Asia/Shanghai
 paths:
   # 各机统一状态文件名；Oracle 旧机通过 scp 拉取 AutoDL 上的副本
   state_file: state/pipeline_state.json
+  # 兼容旧逻辑；每日调度以 daily_dir 按天标记为准，避免 SUCCESS.lock 永久拒绝次日抢卡
   lock_file: state/SUCCESS.lock
+  daily_dir: state/daily                      # 按天完成记录 YYYY-MM-DD.json
   ssh_secrets_file: secrets/autodl_ssh.json   # mode 0600；含 root_password，勿打印
   status_pull_dir: state/pulled               # 脚本6 拉取到本地的状态副本
-  jobs_file: data/jobs.example.json           # 真实生成时换成完整 jobs JSON
+  jobs_file: data/jobs_autodl.json            # 完整歌词任务（719）；示例见 jobs.example.json
+  jobs_today_file: data/jobs.today.json       # 编排按当日风格筛出的子集
   generate_out: out
   publish_staging: staging/publish
   dingtalk_draft: state/dingtalk_last.md
@@ -67,6 +70,7 @@ generate:
   takes: ["a", "b"]
   encode_mp3_bitrate: "320k"
   encode_opus_bitrate: "128k"
+  prefer_opus: true                 # 站点默认 Opus，MP3 兜底
   skip_finished: true
 
 publish:
@@ -97,6 +101,33 @@ publish:
     - meta.json
   strip_ai_notice: true
   singer_credit_stage_name_only: true
+  merge_remote_catalog: true          # 与线上 catalog 按 id 合并，避免抹掉旧歌
+  rebuild_index_html: false           # 站点从 catalog.json 加载；默认不改 index.html
+
+# —— 每日计划（下列数字/风格均为工程默认，非 Tom 指定；请按需改 config.yaml）——
+daily:
+  generate_count: 4          # 默认每天生成首数
+  publish_count: 2           # 默认每天上线首数（≤ generate_count）
+  timeout_hours: 6           # 整轮超时后仍关机 AutoDL（不关旧 Oracle）
+  schedule_time: "02:30"     # 默认每天 Asia/Shanghai 02:30 跑一轮；systemd timer 可改
+  # 若非空则固定用这些关键词匹配 jobs.caption；空则按 weekday 轮换
+  style_keywords: []
+  style_by_weekday:
+    0: ["mandopop", "mandarin pop"]           # 周一
+    1: ["indie pop", "mandarin indie"]        # 周二
+    2: ["folk pop", "mandarin folk"]          # 周三
+    3: ["pop rock", "mandarin pop rock"]      # 周四
+    4: ["city pop", "mandarin city pop"]      # 周五
+    5: ["r&b", "mandarin r&b", "chinese r&b"] # 周六
+    6: ["acoustic", "mandarin acoustic"]      # 周日
+
+shutdown:
+  # 官方：POST https://api.autodl.com/api/v1/dev/instance/pro/power_off
+  # Body: {"instance_uuid":"pro-..."}  文档：https://www.autodl.com/docs/instance_pro_api/
+  power_off_on_complete: true
+  power_off_on_timeout: true
+  # 默认 dry_run 只记录「将关机」，不真实调用；live 需顶层 dry_run:false 且 --live
+  release_after_power_off: false
 
 watchdog:
   status_file: state/pipeline_state.json
@@ -105,7 +136,7 @@ watchdog:
   disk_crit_percent: 95
   restart_generate_on_crash: false
   restart_limit: 2
-  auto_shutdown_instance: false         # 默认不关机；按量计费请人工确认
+  auto_shutdown_instance: false         # 看护本身不关机；关机由 00_daily_orchestrator 在完成/超时后调用 power_off
 
 dingtalk:
   interval_hours: 4

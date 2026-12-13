@@ -58,6 +58,23 @@ DEFAULT_STATE: dict[str, Any] = {
         "last_draft_path": None,
         "last_ok": None,
     },
+    "daily": {
+        "date": None,
+        "status": "idle",  # idle|started|running|done|timeout|error
+        "style_keywords": [],
+        "generate_count": 0,
+        "publish_count": 0,
+        "jobs_selected": 0,
+        "timeout_hours": None,
+        "marker_path": None,
+    },
+    "shutdown": {
+        "decision": None,  # wait|dry_run_power_off|power_off|skip_no_instance
+        "instance_uuid": None,
+        "reason": None,  # completed|timeout
+        "api": "POST /api/v1/dev/instance/pro/power_off",
+        "executed": False,
+    },
 }
 
 

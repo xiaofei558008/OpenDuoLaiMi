@@ -19,7 +19,15 @@ def tmp_project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     cfg["dry_run"] = True
     cfg["paths"]["state_file"] = str(tmp_path / "state" / "pipeline_state.json")
     cfg["paths"]["lock_file"] = str(tmp_path / "state" / "SUCCESS.lock")
+    cfg["paths"]["daily_dir"] = str(tmp_path / "state" / "daily")
+    cfg["paths"]["jobs_today_file"] = str(tmp_path / "data" / "jobs.today.json")
     cfg["paths"]["ssh_secrets_file"] = str(tmp_path / "secrets" / "autodl_ssh.json")
+    # 测试用固定风格，匹配 data/jobs.example.json（工程默认 weekday 轮换不保证命中示例）
+    cfg.setdefault("daily", {})
+    cfg["daily"]["style_keywords"] = ["mandopop", "acoustic"]
+    cfg["daily"]["generate_count"] = 2
+    cfg["daily"]["publish_count"] = 1
+    cfg["daily"]["timeout_hours"] = 1
     cfg["paths"]["status_pull_dir"] = str(tmp_path / "state" / "pulled")
     cfg["paths"]["jobs_file"] = str(tmp_path / "data" / "jobs.example.json")
     cfg["paths"]["generate_out"] = str(tmp_path / "out")

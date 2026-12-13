@@ -67,6 +67,10 @@ def test_mismatch_stops_chain(tmp_project, monkeypatch):
     assert rc == 3
     lock = (tmp_project / "state" / "SUCCESS.lock").read_text(encoding="utf-8")
     assert "mismatch" in lock
+    # 按天标记也应记录 mismatch，阻止同日再抢
+    from pipeline.daily_plan import date_key, load_daily_marker
+    m = load_daily_marker(tmp_project / "state" / "daily", date_key())
+    assert m and m.get("status") == "mismatch"
     st = (tmp_project / "state" / "pipeline_state.json").read_text(encoding="utf-8")
     assert "mismatch" in st
     assert "4090" in st

@@ -1,0 +1,464 @@
+[
+  {
+    "id": "shijing_guanju",
+    "work": "诗经·关雎",
+    "lang": "zh",
+    "themes": "求而不得的温柔向往、水边与采摘意象"
+  },
+  {
+    "id": "shijing_jianjia",
+    "work": "诗经·蒹葭",
+    "lang": "zh",
+    "themes": "隔水相望、晨雾与追寻"
+  },
+  {
+    "id": "shijing_taoyao",
+    "work": "诗经·桃夭",
+    "lang": "zh",
+    "themes": "新婚祝福、繁花与家庭"
+  },
+  {
+    "id": "shijing_yuechu",
+    "work": "诗经·月出",
+    "lang": "zh",
+    "themes": "月下思念、柔美与不安"
+  },
+  {
+    "id": "chuci_lisao",
+    "work": "楚辞·离骚",
+    "lang": "zh",
+    "themes": "理想受挫仍自持、香草美人隐喻、远行"
+  },
+  {
+    "id": "chuci_jiuge",
+    "work": "楚辞·九歌",
+    "lang": "zh",
+    "themes": "人神相恋、祭祀与离别"
+  },
+  {
+    "id": "tang_jingye",
+    "work": "李白·静夜思",
+    "lang": "zh",
+    "themes": "乡愁、月色、异乡客"
+  },
+  {
+    "id": "tang_jiangjinjiu",
+    "work": "李白·将进酒",
+    "lang": "zh",
+    "themes": "纵酒放歌、人生短暂与豪情"
+  },
+  {
+    "id": "tang_xingluzhan",
+    "work": "李白·行路难",
+    "lang": "zh",
+    "themes": "前路艰难、仍怀信心"
+  },
+  {
+    "id": "tang_wangyue",
+    "work": "杜甫·望岳",
+    "lang": "zh",
+    "themes": "登高望远、胸襟开阔"
+  },
+  {
+    "id": "tang_chunwang",
+    "work": "杜甫·春望",
+    "lang": "zh",
+    "themes": "乱世思乡、花鸟与家国"
+  },
+  {
+    "id": "tang_denggao",
+    "work": "杜甫·登高",
+    "lang": "zh",
+    "themes": "秋日孤独、漂泊与时间"
+  },
+  {
+    "id": "tang_qingming",
+    "work": "杜牧·清明",
+    "lang": "zh",
+    "themes": "细雨、问路、清明心绪"
+  },
+  {
+    "id": "tang_fengqiao",
+    "work": "张继·枫桥夜泊",
+    "lang": "zh",
+    "themes": "夜泊、钟声、客愁"
+  },
+  {
+    "id": "tang_huanghe",
+    "work": "王之涣·登鹳雀楼",
+    "lang": "zh",
+    "themes": "欲穷千里、更进一步"
+  },
+  {
+    "id": "tang_liangzhou",
+    "work": "王翰·凉州词",
+    "lang": "zh",
+    "themes": "边塞豪饮、生死置外"
+  },
+  {
+    "id": "tang_songbie",
+    "work": "王维·送元二使安西",
+    "lang": "zh",
+    "themes": "渭城朝雨、送别劝酒"
+  },
+  {
+    "id": "tang_lushishan",
+    "work": "苏轼前身关联·但用唐诗刘禹锡乌衣巷",
+    "lang": "zh",
+    "themes": "兴亡更替、寻常百姓"
+  },
+  {
+    "id": "song_shuidiao",
+    "work": "苏轼·水调歌头",
+    "lang": "zh",
+    "themes": "中秋问月、人间离合"
+  },
+  {
+    "id": "song_dingfengbo",
+    "work": "苏轼·定风波",
+    "lang": "zh",
+    "themes": "雨中从容、也无风雨也无晴"
+  },
+  {
+    "id": "song_jiangchengzi",
+    "work": "苏轼·江城子·乙卯正月二十日夜记梦",
+    "lang": "zh",
+    "themes": "梦中故人、十年生死"
+  },
+  {
+    "id": "song_yulinling",
+    "work": "柳永·雨霖铃",
+    "lang": "zh",
+    "themes": "长亭送别、冷落清秋"
+  },
+  {
+    "id": "song_shengshengman",
+    "work": "李清照·声声慢",
+    "lang": "zh",
+    "themes": "寻寻觅觅、秋意与孤寂"
+  },
+  {
+    "id": "song_yizhuanmei",
+    "work": "李清照·一剪梅",
+    "lang": "zh",
+    "themes": "云中锦书、花自飘零"
+  },
+  {
+    "id": "song_manjianghong",
+    "work": "岳飞·满江红",
+    "lang": "zh",
+    "themes": "壮志未酬、家国热血"
+  },
+  {
+    "id": "song_pochengzi",
+    "work": "辛弃疾·破阵子",
+    "lang": "zh",
+    "themes": "梦回沙场、白发无功"
+  },
+  {
+    "id": "song_qingyu",
+    "work": "辛弃疾·青玉案·元夕",
+    "lang": "zh",
+    "themes": "灯火阑珊处的相遇"
+  },
+  {
+    "id": "guwen_taohuayuan",
+    "work": "陶渊明·桃花源记",
+    "lang": "zh",
+    "themes": "世外桃源、归去与迷失"
+  },
+  {
+    "id": "guwen_chibi",
+    "work": "苏轼·赤壁赋",
+    "lang": "zh",
+    "themes": "江月永恒、人生短暂而旷达"
+  },
+  {
+    "id": "guwen_yueyang",
+    "work": "范仲淹·岳阳楼记",
+    "lang": "zh",
+    "themes": "先忧后乐、家国情怀"
+  },
+  {
+    "id": "guwen_aitang",
+    "work": "欧阳修·醉翁亭记",
+    "lang": "zh",
+    "themes": "山水之乐、与民同乐"
+  },
+  {
+    "id": "guwen_xiaoyaoyou",
+    "work": "庄子·逍遥游",
+    "lang": "zh",
+    "themes": "鲲鹏展翅、精神自由"
+  },
+  {
+    "id": "hlm_baoyu",
+    "work": "红楼梦·宝黛爱情线",
+    "lang": "zh",
+    "themes": "大观园青春、知己与命运"
+  },
+  {
+    "id": "hlm_daiyu",
+    "work": "红楼梦·黛玉葬花",
+    "lang": "zh",
+    "themes": "落花与自伤、敏感与美"
+  },
+  {
+    "id": "hlm_wangxifeng",
+    "work": "红楼梦·王熙凤治家",
+    "lang": "zh",
+    "themes": "精明强势背后的压力"
+  },
+  {
+    "id": "hlm_shijiamu",
+    "work": "红楼梦·贾府盛衰",
+    "lang": "zh",
+    "themes": "繁华散尽、盛宴将散"
+  },
+  {
+    "id": "xyj_wukong",
+    "work": "西游记·孙悟空",
+    "lang": "zh",
+    "themes": "反叛、紧箍与成长"
+  },
+  {
+    "id": "xyj_tangseng",
+    "work": "西游记·西天取经",
+    "lang": "zh",
+    "themes": "九九八十一难、信念"
+  },
+  {
+    "id": "xyj_bajie",
+    "work": "西游记·猪八戒",
+    "lang": "zh",
+    "themes": "贪嗔痴与人情味"
+  },
+  {
+    "id": "shz_songjiang",
+    "work": "水浒传·梁山聚义",
+    "lang": "zh",
+    "themes": "逼上梁山、义气与代价"
+  },
+  {
+    "id": "shz_wusong",
+    "work": "水浒传·武松",
+    "lang": "zh",
+    "themes": "刚烈、复仇与冷漠江湖"
+  },
+  {
+    "id": "sg_caocao",
+    "work": "三国演义·曹操",
+    "lang": "zh",
+    "themes": "雄心、多疑与乱世权谋"
+  },
+  {
+    "id": "sg_zhuge",
+    "work": "三国演义·诸葛亮",
+    "lang": "zh",
+    "themes": "鞠躬尽瘁、智慧与孤注"
+  },
+  {
+    "id": "sg_liubei",
+    "work": "三国演义·桃园结义",
+    "lang": "zh",
+    "themes": "义结金兰、理想主义"
+  },
+  {
+    "id": "sg_chibi_battle",
+    "work": "三国演义·赤壁之战",
+    "lang": "zh",
+    "themes": "火攻、联盟与命运转折"
+  },
+  {
+    "id": "en_hamlet",
+    "work": "Shakespeare Hamlet",
+    "lang": "en",
+    "themes": "doubt, revenge delayed, fractured self"
+  },
+  {
+    "id": "en_romeo",
+    "work": "Shakespeare Romeo and Juliet",
+    "lang": "en",
+    "themes": "star-crossed love, night, fate"
+  },
+  {
+    "id": "en_macbeth",
+    "work": "Shakespeare Macbeth",
+    "lang": "en",
+    "themes": "ambition, guilt, sleepless night"
+  },
+  {
+    "id": "en_tempest",
+    "work": "Shakespeare The Tempest",
+    "lang": "en",
+    "themes": "island exile, forgiveness, magic ending"
+  },
+  {
+    "id": "en_sonnet18",
+    "work": "Shakespeare Sonnet 18 themes",
+    "lang": "en",
+    "themes": "beauty vs time, remembrance"
+  },
+  {
+    "id": "en_odyssey",
+    "work": "Homer Odyssey",
+    "lang": "en",
+    "themes": "long voyage home, temptation, loyalty"
+  },
+  {
+    "id": "en_iliad",
+    "work": "Homer Iliad",
+    "lang": "en",
+    "themes": "wrath, honor, cost of war"
+  },
+  {
+    "id": "en_dante_inferno",
+    "work": "Dante Inferno",
+    "lang": "en",
+    "themes": "descent, consequences, guided through dark"
+  },
+  {
+    "id": "en_dante_purgatorio",
+    "work": "Dante Purgatorio",
+    "lang": "en",
+    "themes": "climbing, purification, hope"
+  },
+  {
+    "id": "en_dante_paradiso",
+    "work": "Dante Paradiso",
+    "lang": "en",
+    "themes": "light, love as motion of stars"
+  },
+  {
+    "id": "en_aeneid",
+    "work": "Virgil Aeneid",
+    "lang": "en",
+    "themes": "duty over desire, founding a future"
+  },
+  {
+    "id": "en_metamorphoses",
+    "work": "Ovid Metamorphoses",
+    "lang": "en",
+    "themes": "transformation, love changing bodies"
+  },
+  {
+    "id": "en_beowulf",
+    "work": "Beowulf",
+    "lang": "en",
+    "themes": "monster under hall, aging hero"
+  },
+  {
+    "id": "en_canterbury",
+    "work": "Chaucer Canterbury Tales",
+    "lang": "en",
+    "themes": "pilgrims on the road, stories as company"
+  },
+  {
+    "id": "en_paradise_lost",
+    "work": "Milton Paradise Lost themes (public domain)",
+    "lang": "en",
+    "themes": "fall, pride, lost garden"
+  },
+  {
+    "id": "en_faust_goethe",
+    "work": "Goethe Faust (public domain translations)",
+    "lang": "en",
+    "themes": "bargain, endless striving"
+  },
+  {
+    "id": "en_lesmis_hugo",
+    "work": "Hugo Les Miserables (public domain)",
+    "lang": "en",
+    "themes": "redemption, bread and justice"
+  },
+  {
+    "id": "en_montecristo",
+    "work": "Dumas Count of Monte Cristo (public domain)",
+    "lang": "en",
+    "themes": "betrayal, long revenge, mercy"
+  },
+  {
+    "id": "en_jane_eyre",
+    "work": "Bronte Jane Eyre (public domain)",
+    "lang": "en",
+    "themes": "independence, stormy love, self-respect"
+  },
+  {
+    "id": "en_wuthering",
+    "work": "Bronte Wuthering Heights (public domain)",
+    "lang": "en",
+    "themes": "wild moors, obsessive love"
+  },
+  {
+    "id": "en_pride",
+    "work": "Austen Pride and Prejudice (public domain)",
+    "lang": "en",
+    "themes": "pride, misunderstanding, gradual love"
+  },
+  {
+    "id": "en_frank",
+    "work": "Shelley Frankenstein (public domain)",
+    "lang": "en",
+    "themes": "creator and creature, loneliness"
+  },
+  {
+    "id": "en_dracula",
+    "work": "Stoker Dracula (public domain)",
+    "lang": "en",
+    "themes": "night arrival, hunger, locked doors"
+  },
+  {
+    "id": "en_alice",
+    "work": "Carroll Alice in Wonderland (public domain)",
+    "lang": "en",
+    "themes": "falling down rabbit hole, absurd rules"
+  },
+  {
+    "id": "en_wizard_oz",
+    "work": "Baum Wizard of Oz (public domain)",
+    "lang": "en",
+    "themes": "yellow road, courage already inside"
+  },
+  {
+    "id": "en_moby",
+    "work": "Melville Moby-Dick (public domain)",
+    "lang": "en",
+    "themes": "obsession with the white whale"
+  },
+  {
+    "id": "en_huck",
+    "work": "Twain Huckleberry Finn (public domain)",
+    "lang": "en",
+    "themes": "river escape, conscience vs law"
+  },
+  {
+    "id": "zh_liaozhai",
+    "work": "聊斋志异（公有领域）",
+    "lang": "zh",
+    "themes": "人鬼情、书生奇遇"
+  },
+  {
+    "id": "zh_xixiang",
+    "work": "西厢记（公有领域）",
+    "lang": "zh",
+    "themes": "月下私会、琴心相许"
+  },
+  {
+    "id": "zh_mudanting",
+    "work": "牡丹亭（公有领域）",
+    "lang": "zh",
+    "themes": "梦中情人、生死相寻"
+  },
+  {
+    "id": "zh_pipaji",
+    "work": "琵琶记（公有领域）",
+    "lang": "zh",
+    "themes": "忠孝两难、糟糠之妻"
+  },
+  {
+    "id": "zh_sanzijing_skip",
+    "work": "古文观止名篇集合",
+    "lang": "zh",
+    "themes": "修身齐家、劝学与节操"
+  }
+]

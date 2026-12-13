@@ -57,15 +57,36 @@ def upload_tree(client, local_dir: str | Path, remote_dir: str, ignore: Callable
     for root, dirs, files in os.walk(local_dir):
         rel = Path(root).relative_to(local_dir)
         # skip heavy / secret dirs
-        dirs[:] = [d for d in dirs if d not in {".git", ".venv", "venv", "__pycache__", "state", "staging", "out", "pub", ".pytest_cache"}]
+        dirs[:] = [
+            d
+            for d in dirs
+            if d
+            not in {
+                ".git",
+                ".venv",
+                "venv",
+                "__pycache__",
+                "state",
+                "staging",
+                "out",
+                "pub",
+                ".pytest_cache",
+            }
+        ]
         rdir = remote_dir if str(rel) == "." else f"{remote_dir}/{rel.as_posix()}"
         ensure_remote(rdir)
         for fn in files:
             lp = Path(root) / fn
             if ignore and ignore(lp):
                 continue
-            if lp.suffix in {".pyc"} or lp.name.endswith(".lock"):
+            if lp.suffix in {".pyc", ".wav", ".mp3", ".opus", ".pem"} or lp.name.endswith(".lock"):
                 continue
+            # secrets：只带 example / README，不上传真实 webhook、env、ssh json
+            if "secrets" in lp.parts:
+                if lp.name not in {"README.md", "dingtalk.json.example", "env.example"} and not lp.name.endswith(
+                    ".example"
+                ):
+                    continue
             rp = f"{rdir}/{fn}"
             sftp.put(str(lp), rp)
             uploaded.append(rp)

@@ -1,0 +1,253 @@
+===== mandy_253 | 盛宴将散 | zh | chinese traditional fusion, 92 bpm, B minor, guzheng, dizi, erhu, soft frame drum, warm mature female vocal, mandarin
+# judge: Explicitly about fading glory, empty halls, loss of splendor, vanished people, and dreams turning to emptiness.
+[intro] 雕梁画栋渐斑驳
+[verse] 曾经金玉满堂 如今蛛网挂角
+[pre-chorus] 笙歌犹在耳边 却已人去楼空
+[chorus] 繁华终会散 盛宴总要收
+一曲红楼梦 醒来皆是空
+[verse] 宝玉黛玉故事 化作秋风落叶
+[pre-chorus] 十二金钗如今 何处寻芳踪
+[chorus] 繁华终会散 盛宴总要收
+一曲红楼梦 醒来皆是空
+[bridge] 叹世事无常 荣辱转头空
+唯有青山依旧 默默对苍穹
+[chorus] 繁华终会散 盛宴总要收
+一曲红楼梦 醒来皆是空
+[outro] 盛宴 将散
+
+===== mandy_256 | 月出之时 | zh | modern pop, 114 bpm, F major, synth keys, punchy drums, bass, warm mature female vocal, mandarin
+# judge: Heavy longing, silent longing for absent person, anxiety, trembling, and frozen stillness under the moon.
+[intro] (synth shimmer)
+月光又一次降临
+[verse] 秋风拂过湖面 银辉洒满小径
+思念像藤蔓缠绕心头
+你的身影在树影里若隐若现
+[pre-chorus] 心跳随着潮汐起伏
+[chorus] 月下思念如潮水涌来
+柔美的光却带来不安
+想你的时候世界都安静
+只剩下心跳和风的低语
+[verse] 夏虫早已沉默 冬雪还在等待
+季节轮转我却停在原地
+每一次抬头都看见你的轮廓
+[pre-chorus] 手指触碰冰冷的窗
+[chorus] 月下思念如潮水涌来
+柔美的光却带来不安
+想你的时候世界都安静
+只剩下心跳和风的低语
+[bridge] 如果月亮能传递消息
+就告诉它我的颤抖和温柔
+别让我在思念中枯萎
+[chorus] 月下思念如潮水涌来
+柔美的光却带来不安
+想你的时候世界都安静
+只剩下心跳和风的低语
+[outro] (synth fade) 只剩下心跳...
+
+===== summer_203 | 渭城雨后 | zh | spoken-sung soft hip-hop beat, 94 bpm, F major, lofi drums, warm bass, vinyl texture, sweet healing female vocal, mandarin
+# judge: Farewell, separation, heavy hearts, nostalgia for lost times, and wistful well-wishes dominate.
+[intro] (lofi vinyl crackle + soft beat)
+[verse] 清晨雨刚停 空气还带着湿
+我把酒杯斟满 递到你手里
+城外柳树绿得正好
+却要送你去那遥远的西
+[pre-chorus] 朋友啊 这一程山高水远
+别忘了记得写信报平安
+[chorus] 渭城朝雨浥轻尘
+劝君更尽一杯酒
+西出阳关无故人
+路上照顾好自己
+[verse] 你背着行囊 脚步有些沉
+我强颜欢笑 心里却翻腾
+昨日还一起看花饮茶
+今日就要各奔天涯路
+[pre-chorus] 雨后天空蓝得发亮
+像我们曾经的年少时光
+[chorus] 渭城朝雨浥轻尘
+劝君更尽一杯酒
+西出阳关无故人
+路上照顾好自己
+[bridge] (spoken) 如果还能再见 希望还是老样子
+笑起来眼睛弯弯的你
+[chorus] 渭城朝雨浥轻尘
+这一杯我替你喝完
+西出阳关无故人
+但愿你心里永远有春天
+[outro] (beat slows, vinyl fade with distant dizi)
+
+===== summer_205 | 桃源对话 | zh | contemporary R&B, 94 bpm, A major, warm Rhodes, 808-lite kick, silky pads, sweet healing female vocal, mandarin
+# judge: Nostalgic longing for lost paradise, irreversible change, sighs, and reflective melancholy.
+[intro]
+(soft rhodes and gentle pad swell)
+
+[verse]
+夜风吹过我问你当初为何离开
+山外的人说这里只是传说
+你笑而不语指着溪边野花
+说时间在这里从来不流动
+
+[pre-chorus]
+心跳跟着鼓点慢慢下沉
+仿佛回到千年前的黄昏
+
+[chorus]
+桃源啊你还在吗
+我迷路在钢筋水泥的梦里
+归去却找不到来时的路
+只剩记忆在耳边轻轻呢喃
+
+[verse]
+你说世人总在追逐虚妄的光
+我却在灯火阑珊处想起你
+如果能再走一次那条小径
+我会选择永远留在你的故事
+
+[pre-chorus]
+指尖划过水面泛起涟漪
+每一圈都是未完的叹息
+
+[chorus]
+桃源啊你还在吗
+我迷路在钢筋水泥的梦里
+归去却找不到来时的路
+只剩记忆在耳边轻轻呢喃
+
+[bridge]
+如果过去能与现在说说话
+它会不会劝我别再回头找它
+
+[chorus]
+桃源啊你还在吗
+就算世界早已变了模样
+归去的心却永远不会老
+我在梦里终于找到了家
+
+[outro]
+桃源... 还在吗... (fading pads)
+
+===== summer_209 | 月出思 | zh | soulful gospel-tinged, 80 bpm, C minor, organ, choir pads, clap groove, sweet healing female vocal, mandarin
+# judge: Deep longing, sorrow, trembling soul, fading moon, and unending wistful yearning.
+[intro] 月光又照在窗前
+[verse] 皎洁月出东山头 照见我心底的愁
+柔美夜色藏不安 思念如潮水涌流
+[pre-chorus] 想你的时候风也轻 却吹不散心头的影
+[chorus] 月下低声呼唤你 灵魂在轻轻颤抖
+不安与温柔交织 化作这夜的歌声
+[verse] 秋叶落下铺满地 季节把思念染红
+你的身影在月光里 若隐若现那么动容
+[pre-chorus] 想要靠近却又怕 惊扰这梦的宁静
+[chorus] 月下低声呼唤你 灵魂在轻轻颤抖
+不安与温柔交织 化作这夜的歌声
+[bridge] 当月亮慢慢西沉 我依然站在这里
+用最柔软的心跳 回应那遥远的呼吸
+[outro] 月出东山 月落西山
+思念不灭 直到天亮
+
+===== summer_215 | 夜读修身 | zh | chinese traditional fusion, 94 bpm, A minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Heavy reflective tone on diligence, regret for wasted youth, enduring hardship, and moral exhortation in a quiet night setting.
+[intro]
+灯影摇 夜已深
+
+[verse]
+古书摊开在案前
+窗外星河静静转
+修身先要正其心
+齐家方能立世间
+
+[pre-chorus]
+浮华如烟随风散
+唯有节操留心间
+
+[chorus]
+学如逆水行舟 不可片刻松懈
+身正影直无愧 方能照亮长夜
+劝君勤读古今 莫负大好时光
+一寸光阴一寸金 寸金难买寸光
+
+[verse]
+少年不知勤学苦
+老来方悔读书迟
+竹节虽弯心不折
+松柏凌霜志更直
+
+[pre-chorus]
+夜深人静思前路
+灯火伴我到天明
+
+[chorus]
+学如逆水行舟 不可片刻松懈
+身正影直无愧 方能照亮长夜
+劝君勤读古今 莫负大好时光
+一寸光阴一寸金 寸金难买寸光
+
+[bridge]
+齐家治国平天下
+先从自身做起吧
+尘世纷扰皆过眼
+唯有德行永流传
+
+[chorus]
+学如逆水行舟 不可片刻松懈
+身正影直无愧 方能照亮长夜
+劝君勤读古今 莫负大好时光
+一寸光阴一寸金 寸金难买寸光
+
+[outro]
+灯影摇 夜已深
+晨光渐起又新篇
+
+===== summer_216 | 凤印 | zh | chinese traditional fusion, 88 bpm, C minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Overall oppressive fatigue, loneliness, invisible burdens, and entrapment in a luxurious but painful cage.
+[intro] 灯火阑珊 算盘声起
+[verse] 珠帘后我执掌权柄 笑容藏着多少锋芒
+下人低头 家族兴衰 一念之间决定方向
+[pre-chorus] 夜深时分卸下妆容 肩膀压着无形山岳
+[chorus] 精明如刀 强势如火 背后却是无尽疲惫
+谁能懂这华丽牢笼 谁能解这层层枷锁
+[verse] 算尽天机算不尽人心 笑脸迎人笑里带刺
+锦衣玉食却如履薄冰 每一步都不能踏错
+[pre-chorus] 镜中女子不再年轻 眼底写满孤独故事
+[chorus] 精明如刀 强势如火 背后却是无尽疲惫
+谁能懂这华丽牢笼 谁能解这层层枷锁
+[bridge] 倘若能放下一切 做回那山间清风
+可我早已走得太远 回不去了
+[chorus] 精明如刀 强势如火 背后却是无尽疲惫
+谁能懂这华丽牢笼 谁能解这层层枷锁
+[outro] 层层枷锁 灯火阑珊
+
+===== summer_217 | 赤壁月 | zh | chinese traditional fusion, 86 bpm, E minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Wistful meditation on life's brevity, regrets, escaping worldly stress, and singing out all life's regrets under the moon.
+[intro] 江水东流
+[verse] 明月依旧悬在赤壁 照着千年不变的浪
+我却已不是当年少年 手中酒杯微微发烫
+[pre-chorus] 人生如梦 一樽还酹江月
+[chorus] 人生短暂 江月永恒 何必苦苦追逐功名
+一叶扁舟 笑看云烟 心中自有天地宽
+[verse] 城中高楼灯火通明 却比不上这江上清风
+手机里塞满未读消息 心却想逃到水天一色
+[pre-chorus] 放下算计 放下得失 让月光洗去一身尘
+[chorus] 人生短暂 江月永恒 何必苦苦追逐功名
+一叶扁舟 笑看云烟 心中自有天地宽
+[bridge] 假如明天不再醒来 我也要把这酒喝完
+对着月亮高声歌唱 唱出这一生所有遗憾
+[chorus] 人生短暂 江月永恒 何必苦苦追逐功名
+一叶扁舟 笑看云烟 心中自有天地宽
+[outro] 天地宽 江月长存
+
+===== summer_220 | 乌衣旧巷 | zh | synthwave, 116 bpm, Bb major, arpeggiated synth, gated reverb drums, sweet healing female vocal, mandarin
+# judge: Nostalgic reflection on faded glory, rise and fall, vanished prosperity, and the passage of time leaving only moonlight.
+[intro] 夕阳斜照朱雀桥
+[verse] 曾经王谢堂前燕，如今飞入百姓家
+时光像霓虹闪烁不停，兴亡故事随风吹散
+[pre-chorus] 对着旧巷轻声问一句，当年繁华今何在
+[chorus] 寻常巷陌换新颜，兴亡更替如潮来
+昨日权贵今日尘埃，唯有月光仍照来
+[verse] 对话古人隔着千年雾，笑我痴心问兴衰
+小楼昨夜又东风，百姓灯火最暖心怀
+[pre-chorus] 对着旧巷轻声问一句，当年繁华今何在
+[chorus] 寻常巷陌换新颜，兴亡更替如潮来
+昨日权贵今日尘埃，唯有月光仍照来
+[bridge] 历史车轮永不停，转过悲欢与荣枯
+[chorus] 寻常巷陌换新颜，兴亡更替如潮来
+昨日权贵今日尘埃，唯有月光仍照来
+[outro] 巷口灯火，照见今生

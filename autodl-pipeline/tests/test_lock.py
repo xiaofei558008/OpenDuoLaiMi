@@ -4,16 +4,14 @@ import os
 import subprocess
 import sys
 from pathlib import Path
-from unittest.mock import MagicMock
-
-import pytest
 
 from pipeline.autodl_client import AutoDLClient
-from pipeline.state import write_lock
+from pipeline.daily_plan import date_key, write_daily_marker
 
 
-def test_success_lock_prevents_second_create(tmp_project, monkeypatch):
-    write_lock(tmp_project / "state" / "SUCCESS.lock", "pro-already")
+def test_daily_done_prevents_second_create(tmp_project, monkeypatch):
+    day = date_key()
+    write_daily_marker(tmp_project / "state" / "daily", {"date": day, "status": "done", "instance_uuid": "pro-already"}, day)
 
     create_calls = {"n": 0}
 
@@ -25,10 +23,6 @@ def test_success_lock_prevents_second_create(tmp_project, monkeypatch):
             create_calls["n"] += 1
             return "pro-should-not"
 
-    monkeypatch.setenv("AUTODL_TOKEN", "x")
-    monkeypatch.setenv("DRY_RUN", "0")
-    monkeypatch.setenv("OPENDORMI_LIVE", "1")
-    # Patch client used inside script via import path
     import pipeline.autodl_client as ac
 
     monkeypatch.setattr(ac, "AutoDLClient", Boom)
@@ -37,7 +31,6 @@ def test_success_lock_prevents_second_create(tmp_project, monkeypatch):
     env["OPENDORMI_CONFIG"] = str(tmp_project / "config.yaml")
     env["AUTODL_TOKEN"] = "x"
     env["DRY_RUN"] = "0"
-    # script checks lock before live client; --live should still respect lock
     r = subprocess.run(
         [sys.executable, "scripts/01_grab_3090.py", "--live", "--once"],
         cwd=str(tmp_project),
@@ -46,5 +39,6 @@ def test_success_lock_prevents_second_create(tmp_project, monkeypatch):
         env=env,
     )
     assert r.returncode == 0, r.stdout + r.stderr
-    assert "SUCCESS.lock" in (r.stdout + r.stderr) or "拒绝再次" in (r.stdout + r.stderr)
+    out = r.stdout + r.stderr
+    assert "拒绝再次" in out or "按天标记" in out
     assert create_calls["n"] == 0

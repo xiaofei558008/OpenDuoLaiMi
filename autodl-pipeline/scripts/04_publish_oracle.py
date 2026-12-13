@@ -18,6 +18,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from pipeline.aitrim_notice import strip_ai_notice
+from pipeline.catalog_merge import load_catalog, merge_catalogs, normalize_site_entry, write_catalog
 from pipeline.config import is_dry_run, load_config, resolve_path
 from pipeline.logging_util import setup_logger
 from pipeline.state import update_section
@@ -31,6 +32,12 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--live", action="store_true")
     p.add_argument("--source", default=None, help="含各歌曲子目录的源目录")
+    p.add_argument("--publish-limit", type=int, default=0, help="本次最多上线 N 首（0=不截断）")
+    p.add_argument(
+        "--existing-catalog",
+        default=None,
+        help="本地已有 catalog.json（dry-run/测试合并用）；live 时优先 SSH 拉取远端",
+    )
     return p.parse_args()
 
 
@@ -98,33 +105,83 @@ def stage_local(songs: list[dict], staging: Path, song_files: list[str], do_trim
                 log.info("无 ffmpeg/ffprobe，跳过 aitrim（视为 no-op）")
             except Exception as e:
                 log.warning("aitrim 失败（保留原文件）: %s", e)
-        entry = {
-            "id": s["id"],
-            "title": s.get("title") or s["id"],
-            "artist": s.get("artist") or "",
-            "cover": f"/songs/{s['id']}/cover.jpg",
-            "audio": f"/songs/{s['id']}/song.opus",
-            "audio_fallback": f"/songs/{s['id']}/song.mp3",
-        }
+        entry = normalize_site_entry(
+            {
+                "id": s["id"],
+                "title": s.get("title") or s["id"],
+                "singer": s.get("artist") or "",
+                "cover": f"/songs/{s['id']}/cover.jpg",
+                "cover_thumb": f"/songs/{s['id']}/cover_thumb.webp",
+                "opus": f"/songs/{s['id']}/song.opus",
+                "mp3": f"/songs/{s['id']}/song.mp3",
+            }
+        )
         catalog.append(entry)
-    (songs_dir / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
-    (staging / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_catalog(songs_dir / "catalog.json", catalog)
+    write_catalog(staging / "catalog.json", catalog)
     return staging
 
 
-def upload_site(site: dict, staging: Path, dry: bool) -> dict:
+def fetch_remote_catalog(site: dict) -> list:
+    from pipeline.ssh_util import connect, run
+
+    key = site.get("ssh_key")
+    key_path = str(resolve_path(key)) if key else None
+    client = connect(site["host"], int(site.get("port", 22)), site["user"], key_filename=key_path)
+    try:
+        music = site["music_root"].rstrip("/")
+        code, out, err = run(client, f"cat {music}/songs/catalog.json 2>/dev/null || echo []", timeout=120)
+        if code != 0:
+            log.warning("拉取远端 catalog 失败，按空列表合并: %s", err[:200])
+            return []
+        try:
+            data = json.loads(out or "[]")
+        except json.JSONDecodeError:
+            return []
+        if isinstance(data, list):
+            return data
+        return []
+    finally:
+        client.close()
+
+
+def upload_site(
+    site: dict,
+    staging: Path,
+    dry: bool,
+    *,
+    existing_catalog: list | None = None,
+    publish_limit: int = 0,
+    merge: bool = True,
+) -> dict:
     label = site.get("label") or site["id"]
+    new_cat = load_catalog(staging / "catalog.json")
+    existing = list(existing_catalog or [])
+    if merge:
+        merged = merge_catalogs(existing, new_cat, publish_limit=publish_limit)
+    else:
+        merged = merge_catalogs([], new_cat, publish_limit=publish_limit)
+    write_catalog(staging / "catalog.json", merged)
+    write_catalog(staging / "songs" / "catalog.json", merged)
+    log.info("%s catalog 合并后共 %d 首（新增候选 %d，merge=%s）", label, len(merged), len(new_cat), merge)
+
     if dry:
         log.info(
-            "dry-run: 将同步 staging → %s@%s web=%s music=%s",
+            "dry-run: 将同步 staging → %s@%s web=%s music=%s（不 SSH、不改线上；不重建 index.html）",
             site["user"],
             site["host"],
             site["web_root"],
             site["music_root"],
         )
-        return {"status": "dry_run", "uploaded": 0, "message": f"dry-run {label}"}
+        return {"status": "dry_run", "uploaded": 0, "message": f"dry-run {label}", "catalog_size": len(merged)}
 
     from pipeline.ssh_util import connect, run, upload_tree
+
+    if merge and existing_catalog is None:
+        existing = fetch_remote_catalog(site)
+        merged = merge_catalogs(existing, new_cat, publish_limit=publish_limit)
+        write_catalog(staging / "catalog.json", merged)
+        write_catalog(staging / "songs" / "catalog.json", merged)
 
     key = site.get("ssh_key")
     key_path = str(resolve_path(key)) if key else None
@@ -132,10 +189,11 @@ def upload_site(site: dict, staging: Path, dry: bool) -> dict:
     try:
         remote_stage = f"/home/{site['user']}/opendoremi-stage"
         run(client, f"mkdir -p {remote_stage}/songs")
+        # 先上传歌曲文件（不含用合并后 catalog 覆盖时的整树）；catalog 单独写
         uploaded = upload_tree(client, staging / "songs", f"{remote_stage}/songs")
-        # copy into web/music roots with sudo; do not touch unrelated paths
         music = site["music_root"].rstrip("/")
         web = site["web_root"].rstrip("/")
+        # 只更新 catalog.json 与新歌曲目录；不改 index.html（站点前端自行读 catalog）
         cmd = (
             f"sudo mkdir -p {music}/songs {web}/api/v1 && "
             f"sudo cp -r {remote_stage}/songs/. {music}/songs/ && "
@@ -146,7 +204,7 @@ def upload_site(site: dict, staging: Path, dry: bool) -> dict:
         code, out, err = run(client, cmd, timeout=600)
         if code != 0 or "SYNC_OK" not in out:
             raise RuntimeError(f"远程同步失败 code={code} out={out} err={err}")
-        return {"status": "done", "uploaded": len(uploaded), "message": label}
+        return {"status": "done", "uploaded": len(uploaded), "message": label, "catalog_size": len(merged)}
     finally:
         client.close()
 
@@ -186,15 +244,34 @@ def main() -> int:
                         shutil.copy2(p, d / p.name)
             songs = collect_songs(staging / "_src", song_files)
 
+    # 上线数目：CLI > daily.publish_count > 不截断
+    pub_limit = int(args.publish_limit or 0)
+    if pub_limit <= 0:
+        pub_limit = int((cfg.get("daily") or {}).get("publish_count") or 0)
+    if pub_limit > 0:
+        songs = songs[:pub_limit]
+
     stage_local(songs, staging, song_files, do_trim=bool(cfg.get("publish", {}).get("strip_ai_notice", True)))
-    log.info("已 staging %d 首 → %s", len(songs), staging)
+    log.info("已 staging %d 首 → %s（publish_limit=%s）", len(songs), staging, pub_limit or "none")
+
+    existing = load_catalog(args.existing_catalog) if args.existing_catalog else []
+    merge = bool(cfg.get("publish", {}).get("merge_remote_catalog", True))
+    if cfg.get("publish", {}).get("rebuild_index_html"):
+        log.warning("rebuild_index_html=true 但本脚本拒绝改线上 index.html（站点读 catalog.json）")
 
     pub_state = {}
     rc = 0
     for site in cfg.get("publish", {}).get("sites", []):
         sid = site["id"]
         try:
-            result = upload_site(site, staging, dry=dry)
+            result = upload_site(
+                site,
+                staging,
+                dry=dry,
+                existing_catalog=existing if dry or args.existing_catalog else None,
+                publish_limit=0,  # songs 已截断；合并时不再次截断 new
+                merge=merge,
+            )
             pub_state[sid] = result
         except Exception as e:
             log.exception("发布失败 %s", sid)

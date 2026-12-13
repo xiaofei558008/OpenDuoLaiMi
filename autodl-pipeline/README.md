@@ -9,11 +9,13 @@
 
 | 脚本 | 机器 | 作用 |
 |------|------|------|
-| `scripts/01_grab_3090.py` | 旧 Oracle `129.158.235.58` | 轮询抢/开 3090-48G；成功后可上传 2–5 并启动部署 |
+| `scripts/00_daily_orchestrator.py` | 旧 Oracle | **每日编排**：筛风格/数量 → 抢卡 → 启动链路 → 完成或超时后 `power_off` |
+| `scripts/01_grab_3090.py` | 旧 Oracle | 抢/开 3090-48G；成功后上传并启动 `run_autodl_chain` |
+| `scripts/run_autodl_chain.py` | AutoDL | 串行 02→03→04 |
 | `scripts/02_deploy_acestep.py` | AutoDL | 幂等部署 ACE-Step 1.5 到 `/root/autodl-tmp/ACE-Step-1.5` |
-| `scripts/03_generate_pop.py` | AutoDL | 按 jobs JSON 生成（可 resume）；不编造歌词 |
-| `scripts/04_publish_oracle.py` | AutoDL | 发布到 **两个** Oracle 站点 |
-| `scripts/05_watchdog.py` | AutoDL | 看护进程/GPU/磁盘；写状态 JSON |
+| `scripts/03_generate_pop.py` | AutoDL | 按当日 jobs 生成（可 resume）；不编造歌词 |
+| `scripts/04_publish_oracle.py` | AutoDL | 合并 catalog 后发布到 **两个** Oracle 站点（默认不改 index.html） |
+| `scripts/05_watchdog.py` | AutoDL | 看护进程/GPU/磁盘；写状态 JSON（本身不关机） |
 | `scripts/06_dingtalk_progress.py` | 旧 Oracle | 每 4 小时汇总进展发钉钉（systemd timer） |
 
 ### 两站路径（勿混用）
@@ -25,18 +27,18 @@
 ## 脚本如何串联
 
 ```
-旧 Oracle: 01 抢卡 ──成功──► SCP 工程到 AutoDL 并启动 02
-                              │
-AutoDL:    02 部署 ──► 03 生成 ──► 04 发布两站
-                ▲           │
-                └─ 05 看护 ─┘  （写 state/pipeline_state.json）
-
-旧 Oracle: 06 每 4h SSH/SCP 拉取 AutoDL 的 pipeline_state.json → 钉钉
-           （拉不到则报告「AutoDL 不可达」，不编造进度）
+旧 Oracle: 00 每日编排 ──► 01 抢卡 ──成功──► SCP 工程到 AutoDL 并启动 run_autodl_chain
+                                              │
+AutoDL:              02 部署 ──► 03 生成 ──► 04 合并 catalog 发布两站
+                       ▲                         │
+                       └─ 05 看护 ───────────────┘
+旧 Oracle: 完成或超时 ──► POST .../power_off（默认 dry-run 只记录）
+           06 每 4h 拉状态 → 钉钉（可选）
 ```
 
-共享状态：`state/pipeline_state.json`（schema 见 `pipeline/state.py`）。  
-抢卡成功锁：`state/SUCCESS.lock`（存在则拒绝再次 create，防止重复计费）。
+共享状态：`state/pipeline_state.json`。  
+**按天锁**：`state/daily/YYYY-MM-DD.json`（同日已 grabbed/done/timeout 则不再 create/power_on；次日可跑）。  
+兼容文件：`state/SUCCESS.lock`（内容带日期）。
 
 ## dry-run vs live
 
@@ -78,6 +80,7 @@ python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 cp config.example.yaml config.yaml   # 按需改，仍保持 dry_run: true
 
+python scripts/00_daily_orchestrator.py --dry-run --once
 python scripts/01_grab_3090.py --dry-run --once
 python scripts/02_deploy_acestep.py --dry-run
 python scripts/03_generate_pop.py --dry-run
@@ -88,14 +91,27 @@ python scripts/06_dingtalk_progress.py --dry-run --force --skip-pull
 pytest -q
 ```
 
-## 旧 Oracle 上的 systemd（示例，默认仍 DRY_RUN=1）
+## 每日计划默认值（工程默认，非 Tom 指定）
+
+见 `config.example.yaml` → `daily`：
+
+| 项 | 默认 |
+|----|------|
+| 风格 | 按上海时区星期轮换匹配 `jobs.caption`（如周一 mandopop / mandarin pop） |
+| 生成首数 | 4 |
+| 上线首数 | 2 |
+| 超时 | 6 小时后仍关机 AutoDL |
+| 定时 | 每天 02:30（`autodl-daily.timer`，**默认不 enable**） |
+
+## 旧 Oracle 上的 systemd（默认 DRY_RUN=1，timer 勿盲目 enable）
 
 见 `systemd/`：
 
-- `autodl-grab.service`：脚本1常驻轮询（MemoryMax≈200M，适配 E2.1.Micro）
-- `autodl-dingtalk.service` + `autodl-dingtalk.timer`：**每 4 小时**跑脚本6
+- `autodl-daily.service` + `autodl-daily.timer`：每天一次编排（推荐）
+- `autodl-grab.service`：脚本1常驻轮询备用（MemoryMax≈200M）
+- `autodl-dingtalk.service` + `autodl-dingtalk.timer`：每 4 小时脚本6
 
-启用前先把工程同步到 `/home/ubuntu/opendoremi-autodl-pipeline`，填好 `secrets/env`（Token 文件路径等），确认 dry-run 无误后再改 live。
+AutoDL 关机 API：`POST /api/v1/dev/instance/pro/power_off`（[官方文档](https://www.autodl.com/docs/instance_pro_api/)）。默认 dry-run 只打印将关机，不调用。
 
 ## AutoDL 规格要点
 

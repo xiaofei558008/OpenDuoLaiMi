@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily OpenDoremi AutoDL pipeline (default 02:30 Asia/Shanghai)
+# 安装后默认不要 enable；启用前确认 DRY_RUN=1 或已准备好 live token/image_uuid
+
+[Timer]
+# 工程默认时刻：上海时区 02:30（旧 Oracle 系统时区可能是 UTC，故显式写时区）
+OnCalendar=Asia/Shanghai *-*-* 02:30:00
+Persistent=false
+Unit=autodl-daily.service
+
+[Install]
+WantedBy=timers.target

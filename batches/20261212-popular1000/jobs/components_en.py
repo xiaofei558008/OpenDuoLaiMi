@@ -1,0 +1,282 @@
+# English lyric components (original). Each list item may contain {..} slots.
+SETTINGS_EN = [
+ "On the rooftop garden", "Down at the harbor", "At the county fair", "On the morning train", "In the corner bakery",
+ "By the old lighthouse", "At the roller rink", "On the boardwalk", "In my grandma's kitchen", "At the night market",
+ "On the school rooftop", "By the river bend", "At the drive-in movie", "In the city library", "On the ferry deck",
+ "At the summer carnival", "In the sunflower field", "On the canyon trail", "At the bus stop", "In the laundromat",
+ "By the skate park", "At the farmers market", "On the fire escape", "In the record store", "At the bowling alley",
+ "On the pier at noon", "In the community garden", "At the ice cream stand", "On the mountain road", "By the tide pools",
+ "In the dance studio", "At the vintage diner", "On the lakeside dock", "In the bookshop café", "At the lantern festival",
+ "On the hillside tram", "In the orange grove", "At the beach bonfire", "On the carousel", "In the attic studio",
+]
+
+IMAGES_EN = [
+ "paper lanterns", "a red bicycle", "lemon popsicles", "a pocket radio", "sunflower seeds", "a patched-up kite",
+ "seashell bracelets", "a thermos of cocoa", "chalk drawings", "a straw sun hat", "jellybean jars", "a brass trumpet",
+ "confetti clouds", "a tin whistle", "picnic blankets", "sparkler trails", "a polka-dot umbrella", "honey jars",
+ "paper boats", "a tambourine", "windsock ribbons", "a jar of fireflies", "roller skates", "a denim jacket",
+ "maple candies", "a harmonica", "soap bubbles", "a patchwork quilt", "garden gnomes", "a ukulele",
+ "caramel apples", "a telescope", "pinwheels", "a waffle cone", "beach balls", "a cassette mixtape",
+ "glow sticks", "a watering can", "marbles", "a fishing hat", "cotton candy", "a lunchbox",
+ "hula hoops", "a snow globe", "postcards", "a jump rope", "ladybugs", "a campfire kettle",
+ "seaside postcards", "a banjo", "wind chimes", "a flower crown", "sandcastles", "a compass",
+ "cinnamon rolls", "a rubber duck", "balloons", "a traffic-light lollipop", "glowing sneakers", "a toy sailboat",
+]
+
+PERSONS_EN = [
+ "my best friend", "the neighbor kids", "my little brother", "the baker next door", "my dance crew",
+ "the drummer from upstairs", "my cousin June", "the ice cream man", "my old classmates", "the whole block",
+ "my sister and her puppy", "the crossing guard", "my bandmates", "the girl with the freckles", "Grandpa Lou",
+ "the mailman", "my road trip buddy", "the lifeguard", "Auntie Rosa", "the kids from Maple Street",
+]
+
+ACTIVITIES_EN = [
+ "dancing", "singing", "laughing", "skipping", "spinning", "clapping", "humming", "jumping",
+ "whistling", "grooving", "cheering", "twirling", "bouncing", "swaying", "stomping", "grinning",
+]
+
+ADJ_EN = [
+ "sunny", "golden", "sparkly", "breezy", "fizzy", "bright", "merry", "bouncy", "glowing", "sweet",
+ "lucky", "jolly", "snappy", "zippy", "shiny", "peppy", "toasty", "breezy", "vivid", "cheerful",
+]
+
+V1_EN = [
+ "{S}, {img} catch the morning light",
+ "{S}, {person} waves a {adj} hello",
+ "I packed {img} and a {adj} grin",
+ "The radio plays and {person} starts {act}",
+ "Sneakers tapping on the pavement down by {place}",
+ "{imgn} spinning while the kettle starts to sing",
+ "Woke up early near {place} with a {adj} tune in my head",
+ "{S} the day is painted {adj} and new",
+ "We drew a map with crayons on the kitchen wall near {place}",
+ "Every window's open by {place} and the breeze rolls in",
+ "{person} brings {img} to the {adj} parade",
+ "Coffee steam is curling like a ribbon over {place}",
+ "My shoelaces bounce to a {adj} little beat",
+ "{S}, somebody's humming a {adj} refrain",
+ "The bus rolls by with {img} on the side",
+ "Pockets full of {img} and a plan for the day",
+ "Sunbeams bouncing off the {img} by the door",
+ "{person} is {act} in the hallway once again",
+ "Toast is popping and the kettle hums along near {place}",
+ "I found a {adj} note tucked inside my shoe",
+]
+V2_EN = [
+ "{img} and {img2} line the {adj} street",
+ "We trade high fives with {person} on the corner",
+ "Nobody worries near {place} when the chorus comes around",
+ "The {adj} afternoon is ours to keep",
+ "Clouds roll off {place} like curtains at the start of a show",
+ "I hear {person} calling from the {adj} hill",
+ "{S} we share {img} like a secret handshake",
+ "Guitars ring out by {place} and the sidewalk starts to sway",
+ "Every little worry takes a day off today at {place}",
+ "We race the shadows down to the {adj} shore",
+ "{img} tumble from a basket on the grass",
+ "The whole town gathers for a {adj} singalong",
+ "I spin around and catch a {adj} breeze",
+ "{person} laughs so loud the pigeons fly away",
+ "Skipping cracks and counting {img} as we go",
+ "The sunset turns the water by {place} into marmalade",
+ "We stack {img} like a tower to the sky",
+ "Shoes get dusty on the way to {place} but the smiles stay clean",
+ "{S} the evening hums a {adj} lullaby for fun",
+ "Fireflies are blinking over {place} like a tiny disco ball",
+]
+PRE_EN = [
+ "Turn it up by {place}, the beat is calling",
+ "Hands up high at {place}, the sky is open",
+ "Feel it rising over {place}, feel it glowing",
+ "One more step past {place} and we are flying",
+ "Count me in at {place}, I'm ready now",
+ "Here it comes, the {adj} feeling",
+ "Shake it loose at {place} and let it sparkle",
+ "Hold on tight to something happy from {place}",
+ "Every heartbeat drums a little louder near {place}",
+ "Lights go up at {place} and so do we",
+ "Take a breath at {place} and jump right in",
+ "Nothing's stopping this parade through {place}",
+]
+HOOK_EN = [
+ "Shine on, shine on, we're {act} in the {adj} light",
+ "Oh, what a {adj} day to be {act} with you",
+ "Come on everybody, sing it {adj} and loud",
+ "We're gonna dance until the {img} glow",
+ "Keep on smiling, keep on {act}, the good times roll",
+ "Hey, hey, the {adj} beat is ours tonight",
+ "Lift me up, we're {act} to the sky",
+ "Round and round, the {adj} world is spinning bright",
+ "Sunshine in my pocket, music in my shoes",
+ "Clap along, we're {act} down the {adj} avenue",
+ "Let the good times ring like {img} in the wind",
+ "Happy feet and {adj} hearts, we're on our way",
+ "Sing it out, the {adj} morning's calling us",
+ "We light it up, we light it up, so {adj} and free",
+ "Jump a little higher, laugh a little more",
+ "Everybody's {act} to the {adj} sound",
+ "Hold my hand and spin me round the {adj} room",
+ "Golden hour, golden hour, shining on us all",
+ "Turn the radio up, let the {adj} rhythm play",
+ "We're the {adj} parade marching through the town",
+ "Oh-oh, here we go, {act} all the way",
+ "Bright side up, we're riding on a {adj} wave",
+ "Celebrate the little things that make us glow",
+ "Come and join the {adj} jam, the floor is yours",
+]
+CHORUS2_EN = [
+ "with {img} in the air and {person} by my side",
+ "and the {adj} sky is cheering us along",
+ "till the stars come out over {place} to dance along with us",
+ "with a melody from {place} that nobody can stop",
+ "and we'll carry this feeling from {place} all the way back home",
+ "like {img} floating over {adj} hills",
+ "and every worry near {place} turns into a song",
+ "while the {img} keep the tempo going",
+ "with the windows down and the {adj} wind blowing",
+ "and the whole wide world at {place} is clapping to the beat",
+ "till the morning comes around again at {place}",
+ "and {person} is {act} right beside me",
+]
+BRIDGE_EN = [
+ "When the clouds roll in we paint them {adj}",
+ "If the road to {place} gets long we sing a little louder",
+ "Even rainy days at {place} can turn into a party",
+ "Take the scenic route to {place}, there's music in the detour",
+ "We don't need a reason at {place}, we just need a rhythm",
+ "Every little stumble near {place} turns into a dance step",
+ "When the day at {place} is done we'll still be humming",
+ "Light a lantern, let the {adj} evening start",
+ "From the {img} to the rooftop gardens",
+ "We've got {img} and a pocket full of rhythm",
+ "Slow it down or speed it up at {place}, it's all good fun",
+ "Hear the {img} ringing out a welcome",
+]
+OUTRO_EN = [
+ "{act} home with {img} in my hand",
+ "See you tomorrow at {place} for another {adj} round",
+ "The {adj} tune keeps playing in my head",
+ "{S}, the lights are twinkling goodnight",
+ "One last spin at {place} and then we do it all again",
+ "{person} waves goodbye with a {adj} smile",
+ "Fade out slow with {img} on the breeze",
+ "Keep the {adj} feeling, keep it close",
+]
+TITLE_ADJ_EN = ["Sunny","Golden","Lucky","Sparkle","Honey","Sugar","Neon","Velvet","Candy","Lemon","Peach","Cherry","Mango","Cosmic","Electric","Wildflower","Clover","Silver","Coral","Amber","Tangerine","Bubblegum","Confetti","Glitter","Moonlit","Starlit","Breezy","Jolly","Merry","Radiant","Bright","Firefly","Daydream","Sunbeam","Pineapple","Coconut","Maple","Cinnamon","Vanilla","Crimson","Turquoise","Lavender","Indigo","Marigold","Poppy","Daisy","Juniper","Hazel","Willow","Apricot"]
+TITLE_NOUN_EN = ["Parade","Carnival","Heartbeat","Skyline","Carousel","Daydream","Groove","Rhythm","Sunrise","Highway","Postcard","Fireworks","Lemonade","Jamboree","Melody","Sunshine","Holiday","Getaway","Festival","Sidewalk","Rooftop","Boardwalk","Harbor","Meadow","Lantern","Picnic","Kite","Radio","Mixtape","Horizon","Boulevard","Jukebox","Tambourine","Sunflower","Lullaby","Trolley","Ferris Wheel","Milkshake","Bumper Cars","Roller Coaster","Seaside","Starlight","Moonbeam","Weekend","Saturday","Sunrise Drive","Beach Day","Road Trip","Dancefloor","Confetti"]
+TITLE_FMT_EN = ["{A} {N}", "{A} {N}", "The {A} {N}", "{N} in {M}", "{A} {M} {N}", "Dancing in the {A} Light", "{V} Down the {A} Road", "{A} Morning {N}", "Hey, {A} {N}", "{A} {N} Tonight", "Little {A} {N}", "{A} {N} on {M}"]
+TITLE_MONTH_EN = ["July","August","June","May","September","April","Sunday","Friday","Saturday","Summertime","Springtime","December"]
+TITLE_VERB_EN = ["Dancing","Singing","Rolling","Riding","Running","Flying","Spinning","Grooving","Sailing","Skipping"]
+
+# ---- plural-safe image nouns (no article) and extra lines ----
+IMGN_EN = [
+ "paper lanterns", "red bicycles", "lemon popsicles", "pocket radios", "sunflower seeds", "patched-up kites",
+ "seashell bracelets", "thermos flasks", "chalk drawings", "straw sun hats", "jellybean jars", "brass trumpets",
+ "confetti clouds", "tin whistles", "picnic blankets", "sparkler trails", "polka-dot umbrellas", "honey jars",
+ "paper boats", "tambourines", "windsock ribbons", "firefly jars", "roller skates", "denim jackets",
+ "maple candies", "harmonicas", "soap bubbles", "patchwork quilts", "garden gnomes", "ukuleles",
+ "caramel apples", "telescopes", "pinwheels", "waffle cones", "beach balls", "cassette mixtapes",
+ "glow sticks", "watering cans", "glass marbles", "fishing hats", "cotton candy", "lunchboxes",
+ "hula hoops", "snow globes", "postcards", "jump ropes", "ladybugs", "campfire kettles",
+ "seaside sketches", "banjos", "wind chimes", "flower crowns", "sandcastles", "compasses",
+ "cinnamon rolls", "rubber ducks", "balloons", "rainbow lollipops", "glowing sneakers", "toy sailboats",
+ "tangerine slices", "paper fans", "bubble wands", "kite strings", "lemonade cups", "wildflower bunches",
+]
+PLACES_EN = [
+ "the boardwalk", "Maple Street", "the old pier", "the town square", "the riverside", "the harbor",
+ "the county fair", "the meadow", "the rooftop", "the orchard", "the lakeshore", "the market",
+ "the schoolyard", "the carnival", "the promenade", "the hillside", "the beach", "the garden gate",
+ "the corner café", "the bandstand", "the village green", "the ferry dock", "the skate park", "the lighthouse",
+]
+V1_EN += [
+ "{S}, {imgn} tumble out of a picnic basket",
+ "Skipping past {place} with {imgn} in my backpack",
+ "{person} shows up with {imgn} and a brand-new plan",
+ "Morning bells ring over {place} and I start to hum",
+ "I tie my sneakers tight and head for {place}",
+ "{imgn} line the windowsill in {adj} rows",
+ "There's a {adj} rhythm hiding in the kitchen spoons",
+ "{S}, {person} is tuning up a secondhand guitar",
+ "The {adj} sky is wide enough for all of us",
+ "{imgn} swinging from the handlebars today",
+ "We chalk a hopscotch trail from here to {place}",
+ "A {adj} breeze is flipping pages on the porch",
+ "I hear the {adj} whistle of the morning train",
+ "{person} left {imgn} waiting by the garden gate",
+ "Sunlight spills across {place} like warm honey",
+ "We packed {imgn} and set off before breakfast",
+]
+V2_EN += [
+ "{person} and I trade jokes beside {place}",
+ "{imgn} bouncing in the back of the car",
+ "The marching band from {place} comes swinging by",
+ "We wave at every window on the way to {place}",
+ "Lemonade stands popping up along {place}",
+ "{imgn} spinning in the {adj} afternoon",
+ "My {adj} jacket flaps like a flag in the wind",
+ "We find a shortcut through the {adj} meadow",
+ "{S}, {person} starts a clap that spreads around",
+ "The jukebox at {place} knows our favorite song",
+ "Kids on {place} are chasing {imgn} downhill",
+ "Our laughter echoes all the way to {place}",
+ "Picnic crumbs and {imgn} scattered on the lawn",
+ "We count the sailboats drifting past {place}",
+ "{adj} balloons bob above the market stalls",
+ "The drumline practices somewhere near {place}",
+]
+PRE_EN += [
+ "Can you feel the {adj} beat from {place}?",
+ "Here we come, rolling down to {place}",
+ "Louder now, the {adj} chorus lifts us",
+ "{person} is waving, so we hurry on",
+ "Every step toward {place} is lighter than the last one",
+ "Catch the {adj} wave before it goes",
+ "Ready, set, the music starts to climb over {place}",
+ "Closer now, the {adj} lights are glowing",
+]
+HOOK_EN = [
+ "Meet me by {place}, we'll sing it {adj} and bright",
+ "{S}, the {adj} music carries us along",
+ "{person} and I are {act} down to {place}",
+ "Take me to {place} where the {adj} lights are on",
+ "Oh, {place} is glowing and the band plays on",
+ "{imgn} flying high above {place} tonight",
+ "We're {act} through {place} with a {adj} song",
+ "From {place} to the sky, we're feeling {adj}",
+ "{adj} hearts are beating on the road to {place}",
+ "Come down to {place} and dance the {adj} day away",
+ "Singing through {place}, {person} right beside me",
+ "{S}, we'll keep on {act} till the stars come out",
+ "All roads lead to {place} when the music plays",
+ "{place} is calling, hear the {adj} bells ring",
+ "We're the {adj} crew from {place}, hear us roar",
+ "{act} on down to {place} in the {adj} sun",
+]
+CHORUS2_EN += [
+ "past {place} where the {adj} flags are flying",
+ "and {person} is singing every word",
+ "with {imgn} bouncing all around",
+ "from {place} all the way to the sea",
+ "while {imgn} glitter in the sun",
+ "and the band from {place} plays us home",
+ "with our {adj} voices rising high",
+ "and {place} is shining in the afternoon",
+]
+BRIDGE_EN += [
+ "If the map gets lost, we'll follow {person}",
+ "Pack the {imgn}, we're heading out to {place}",
+ "Every window on {place} is open wide",
+ "Hold the {adj} feeling like a summer peach",
+ "When we reach {place}, we'll start the chorus over",
+ "{person} says the best days start with a song",
+ "There's a {adj} parade rehearsing near {place}",
+ "Count the {imgn}, count the reasons to smile",
+]
+OUTRO_EN += [
+ "{place} is waving as the music fades",
+ "See you at {place} when the sun comes up",
+ "{imgn} resting by the door tonight",
+ "Humming down the road from {place}",
+ "Goodnight, {place}, we'll be back to sing",
+ "{person} hums the last {adj} note",
+]

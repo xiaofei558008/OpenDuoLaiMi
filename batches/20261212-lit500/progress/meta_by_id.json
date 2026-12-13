@@ -1,0 +1,4471 @@
+{
+  "leo_201": {
+    "slot": 402,
+    "singer": "leo",
+    "source_work": "西游记·猪八戒",
+    "source_id": "xyj_bajie",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "leo_202": {
+    "slot": 476,
+    "singer": "leo",
+    "source_work": "inspired by Liu Yong's Rain Bell",
+    "source_id": "song_yulinling",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "雨后长亭"
+  },
+  "leo_203": {
+    "slot": 471,
+    "singer": "leo",
+    "source_work": "inspired by Li Bai's Quiet Night Thoughts",
+    "source_id": "tang_jingye",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "月照异乡"
+  },
+  "leo_204": {
+    "slot": 433,
+    "singer": "leo",
+    "source_work": "Inspired by Wang Zhihuan's Ascending the Stork Tower",
+    "source_id": "tang_huanghe",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_205": {
+    "slot": 168,
+    "singer": "leo",
+    "source_work": "Inspired by the Book of Songs - Jian Jia",
+    "source_id": "shijing_jianjia",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "leo_206": {
+    "slot": 196,
+    "singer": "leo",
+    "source_work": "杜甫·望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "leo_207": {
+    "slot": 239,
+    "singer": "leo",
+    "source_work": "苏轼·水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "leo_208": {
+    "slot": 415,
+    "singer": "leo",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "风暴余烬"
+  },
+  "leo_209": {
+    "slot": 453,
+    "singer": "leo",
+    "source_work": "西游记·孙悟空",
+    "source_id": "xyj_wukong",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_210": {
+    "slot": 69,
+    "singer": "leo",
+    "source_work": "诗经·月出",
+    "source_id": "shijing_yuechu",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "leo_211": {
+    "slot": 413,
+    "singer": "leo",
+    "source_work": "西游记·猪八戒",
+    "source_id": "xyj_bajie",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "leo_212": {
+    "slot": 155,
+    "singer": "leo",
+    "source_work": "庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "鲲鹏破浪"
+  },
+  "leo_213": {
+    "slot": 243,
+    "singer": "leo",
+    "source_work": "楚辞·九歌",
+    "source_id": "chuci_jiuge",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "山鬼秋祭"
+  },
+  "leo_214": {
+    "slot": 261,
+    "singer": "leo",
+    "source_work": "三国演义·桃园结义",
+    "source_id": "sg_liubei",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "leo_215": {
+    "slot": 208,
+    "singer": "leo",
+    "source_work": "辛弃疾·破阵子",
+    "source_id": "song_pochengzi",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "白发问沙场"
+  },
+  "leo_216": {
+    "slot": 78,
+    "singer": "leo",
+    "source_work": "李清照·声声慢",
+    "source_id": "song_shengshengman",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "声声寻觅"
+  },
+  "leo_217": {
+    "slot": 8,
+    "singer": "leo",
+    "source_work": "红楼梦·贾府盛衰",
+    "source_id": "hlm_shijiamu",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "leo_218": {
+    "slot": 193,
+    "singer": "leo",
+    "source_work": "李白·行路难",
+    "source_id": "tang_xingluzhan",
+    "style_key": "acoustic",
+    "origin": "literary_new"
+  },
+  "leo_219": {
+    "slot": 116,
+    "singer": "leo",
+    "source_work": "诗经·月出",
+    "source_id": "shijing_yuechu",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "月影不安"
+  },
+  "leo_220": {
+    "slot": 444,
+    "singer": "leo",
+    "source_work": "西厢记",
+    "source_id": "zh_xixiang",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "leo_221": {
+    "slot": 347,
+    "singer": "leo",
+    "source_work": "辛弃疾·破阵子",
+    "source_id": "song_pochengzi",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "白发沙场"
+  },
+  "leo_222": {
+    "slot": 325,
+    "singer": "leo",
+    "source_work": "李白·静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "月光下的旧信"
+  },
+  "leo_223": {
+    "slot": 403,
+    "singer": "leo",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "凉夜豪饮"
+  },
+  "leo_224": {
+    "slot": 1,
+    "singer": "leo",
+    "source_work": "红楼梦·宝黛爱情线",
+    "source_id": "hlm_baoyu",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "园中旧誓"
+  },
+  "leo_225": {
+    "slot": 15,
+    "singer": "leo",
+    "source_work": "inspired by 庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "leo_226": {
+    "slot": 107,
+    "singer": "leo",
+    "source_work": "李白·将进酒",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_227": {
+    "slot": 139,
+    "singer": "leo",
+    "source_work": "红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "算尽人间"
+  },
+  "leo_228": {
+    "slot": 382,
+    "singer": "leo",
+    "source_work": "红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "leo_229": {
+    "slot": 3,
+    "singer": "leo",
+    "source_work": "Inspired by Tao Yuanming's 'Peach Blossom Spring'",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_230": {
+    "slot": 320,
+    "singer": "leo",
+    "source_work": "诗经·关雎",
+    "source_id": "shijing_guanju",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "河洲低语"
+  },
+  "leo_231": {
+    "slot": 54,
+    "singer": "leo",
+    "source_work": "Inspired by classical Chinese essays on self-cultivation and study",
+    "source_id": "zh_sanzijing_skip",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_232": {
+    "slot": 436,
+    "singer": "leo",
+    "source_work": "诗经·关雎",
+    "source_id": "shijing_guanju",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "leo_233": {
+    "slot": 40,
+    "singer": "leo",
+    "source_work": "牡丹亭",
+    "source_id": "zh_mudanting",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "牡丹残梦"
+  },
+  "leo_234": {
+    "slot": 191,
+    "singer": "leo",
+    "source_work": "枫桥夜泊",
+    "source_id": "tang_fengqiao",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "枫桥旧钟"
+  },
+  "leo_235": {
+    "slot": 22,
+    "singer": "leo",
+    "source_work": "Su Shi - Jiang Cheng Zi",
+    "source_id": "song_jiangchengzi",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "十年夜雨"
+  },
+  "leo_236": {
+    "slot": 346,
+    "singer": "leo",
+    "source_work": "Su Shi - Chi Bi Fu",
+    "source_id": "guwen_chibi",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "leo_237": {
+    "slot": 227,
+    "singer": "leo",
+    "source_work": "杜甫·登高",
+    "source_id": "tang_denggao",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "秋风蚀骨"
+  },
+  "leo_238": {
+    "slot": 478,
+    "singer": "leo",
+    "source_work": "水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_239": {
+    "slot": 120,
+    "singer": "leo",
+    "source_work": "望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "leo_240": {
+    "slot": 50,
+    "singer": "leo",
+    "source_work": "苏轼前身关联·但用唐诗刘禹锡乌衣巷",
+    "source_id": "tang_lushishan",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "leo_241": {
+    "slot": 394,
+    "singer": "leo",
+    "source_work": "琵琶记",
+    "source_id": "zh_pipaji",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "糟糠之约"
+  },
+  "leo_242": {
+    "slot": 428,
+    "singer": "leo",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "leo_243": {
+    "slot": 305,
+    "singer": "leo",
+    "source_work": "静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "月照长路"
+  },
+  "leo_244": {
+    "slot": 481,
+    "singer": "leo",
+    "source_work": "Li Qingzhao - Sheng Sheng Man",
+    "source_id": "song_shengshengman",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "声声慢"
+  },
+  "leo_245": {
+    "slot": 206,
+    "singer": "leo",
+    "source_work": "Inspired by Dream of the Red Chamber",
+    "source_id": "hlm_shijiamu",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "宴散曲"
+  },
+  "leo_246": {
+    "slot": 57,
+    "singer": "leo",
+    "source_work": "牡丹亭",
+    "source_id": "zh_mudanting",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "梦园寻卿"
+  },
+  "leo_247": {
+    "slot": 477,
+    "singer": "leo",
+    "source_work": "楚辞·九歌",
+    "source_id": "chuci_jiuge",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "rewrite_tries": 2,
+    "mood_rewritten": true,
+    "old_title": "山鬼余音"
+  },
+  "leo_248": {
+    "slot": 363,
+    "singer": "leo",
+    "source_work": "苏轼·赤壁赋",
+    "source_id": "guwen_chibi",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_249": {
+    "slot": 13,
+    "singer": "leo",
+    "source_work": "Romance of the Three Kingdoms",
+    "source_id": "sg_caocao",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "leo_250": {
+    "slot": 186,
+    "singer": "leo",
+    "source_work": "Climbing High by Du Fu",
+    "source_id": "tang_denggao",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "高处秋风"
+  },
+  "leo_251": {
+    "slot": 36,
+    "singer": "leo",
+    "source_work": "西游记·孙悟空",
+    "source_id": "xyj_wukong",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "箍中月"
+  },
+  "leo_252": {
+    "slot": 350,
+    "singer": "leo",
+    "source_work": "水浒传",
+    "source_id": "shz_songjiang",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "leo_253": {
+    "slot": 427,
+    "singer": "leo",
+    "source_work": "三国演义",
+    "source_id": "sg_chibi_battle",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "leo_254": {
+    "slot": 334,
+    "singer": "leo",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "未酬之志"
+  },
+  "leo_255": {
+    "slot": 407,
+    "singer": "leo",
+    "source_work": "杜牧·清明",
+    "source_id": "tang_qingming",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "leo_256": {
+    "slot": 86,
+    "singer": "leo",
+    "source_work": "Xixiang Ji",
+    "source_id": "zh_xixiang",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "leo_257": {
+    "slot": 463,
+    "singer": "leo",
+    "source_work": "三国演义·赤壁之战",
+    "source_id": "sg_chibi_battle",
+    "style_key": "acoustic",
+    "origin": "literary_new"
+  },
+  "leo_258": {
+    "slot": 205,
+    "singer": "leo",
+    "source_work": "Inspired by Dream of the Red Chamber - Baoyu and Daiyu arc",
+    "source_id": "hlm_baoyu",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "leo_259": {
+    "slot": 340,
+    "singer": "leo",
+    "source_work": "红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "与落红对话"
+  },
+  "leo_260": {
+    "slot": 242,
+    "singer": "leo",
+    "source_work": "王维·送元二使安西",
+    "source_id": "tang_songbie",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "渭城今雨"
+  },
+  "leo_261": {
+    "slot": 47,
+    "singer": "leo",
+    "source_work": "诗经·桃夭",
+    "source_id": "shijing_taoyao",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "leo_262": {
+    "slot": 296,
+    "singer": "leo",
+    "source_work": "Inspired by 诗经·桃夭",
+    "source_id": "shijing_taoyao",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "leo_263": {
+    "slot": 391,
+    "singer": "leo",
+    "source_work": "Li Bai - Jiang Jin Jiu",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "与李白对饮"
+  },
+  "leo_264": {
+    "slot": 20,
+    "singer": "leo",
+    "source_work": "Yue Fei - Man Jiang Hong",
+    "source_id": "song_manjianghong",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "渡江的誓"
+  },
+  "leo_265": {
+    "slot": 311,
+    "singer": "leo",
+    "source_work": "Inspired by 诗经·蒹葭",
+    "source_id": "shijing_jianjia",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "leo_266": {
+    "slot": 238,
+    "singer": "leo",
+    "source_work": "琵琶记",
+    "source_id": "zh_pipaji",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "尘路糟糠"
+  },
+  "leo_267": {
+    "slot": 397,
+    "singer": "leo",
+    "source_work": "杜甫·春望",
+    "source_id": "tang_chunwang",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "春望残城"
+  },
+  "leo_268": {
+    "slot": 349,
+    "singer": "leo",
+    "source_work": "诗经·蒹葭",
+    "source_id": "shijing_jianjia",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "leo_269": {
+    "slot": 10003,
+    "singer": "leo",
+    "source_work": "柳永·雨霖铃",
+    "source_id": "song_yulinling",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_270": {
+    "slot": 10015,
+    "singer": "leo",
+    "source_work": "红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_271": {
+    "slot": 10017,
+    "singer": "leo",
+    "source_work": "红楼梦·贾府盛衰",
+    "source_id": "hlm_shijiamu",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_272": {
+    "slot": 10018,
+    "singer": "leo",
+    "source_work": "西游记·孙悟空",
+    "source_id": "xyj_wukong",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_273": {
+    "slot": 10010,
+    "singer": "leo",
+    "source_work": "苏轼·赤壁赋",
+    "source_id": "guwen_chibi",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_274": {
+    "slot": 10013,
+    "singer": "leo",
+    "source_work": "庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_275": {
+    "slot": 10023,
+    "singer": "leo",
+    "source_work": "三国演义·曹操",
+    "source_id": "sg_caocao",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_276": {
+    "slot": 10034,
+    "singer": "leo",
+    "source_work": "诗经·桃夭",
+    "source_id": "shijing_taoyao",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_277": {
+    "slot": 10035,
+    "singer": "leo",
+    "source_work": "诗经·月出",
+    "source_id": "shijing_yuechu",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_278": {
+    "slot": 10047,
+    "singer": "leo",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_279": {
+    "slot": 10057,
+    "singer": "leo",
+    "source_work": "辛弃疾·破阵子",
+    "source_id": "song_pochengzi",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_280": {
+    "slot": 10052,
+    "singer": "leo",
+    "source_work": "苏轼·江城子·乙卯正月二十日夜记梦",
+    "source_id": "song_jiangchengzi",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_281": {
+    "slot": 10054,
+    "singer": "leo",
+    "source_work": "李清照·声声慢",
+    "source_id": "song_shengshengman",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_282": {
+    "slot": 10041,
+    "singer": "leo",
+    "source_work": "杜甫·望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_283": {
+    "slot": 10077,
+    "singer": "leo",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_284": {
+    "slot": 10065,
+    "singer": "leo",
+    "source_work": "红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_285": {
+    "slot": 10066,
+    "singer": "leo",
+    "source_work": "红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_286": {
+    "slot": 10092,
+    "singer": "leo",
+    "source_work": "杜甫·春望",
+    "source_id": "tang_chunwang",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_287": {
+    "slot": 10094,
+    "singer": "leo",
+    "source_work": "杜牧·清明",
+    "source_id": "tang_qingming",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_288": {
+    "slot": 10084,
+    "singer": "leo",
+    "source_work": "诗经",
+    "source_id": "shijing_taoyao",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_289": {
+    "slot": 10086,
+    "singer": "leo",
+    "source_work": "楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_290": {
+    "slot": 10105,
+    "singer": "leo",
+    "source_work": "李清照·一剪梅",
+    "source_id": "song_yizhuanmei",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_291": {
+    "slot": 10100,
+    "singer": "leo",
+    "source_work": "苏轼·水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_292": {
+    "slot": 10115,
+    "singer": "leo",
+    "source_work": "红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_293": {
+    "slot": 10119,
+    "singer": "leo",
+    "source_work": "西游记·西天取经",
+    "source_id": "xyj_tangseng",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_294": {
+    "slot": 10135,
+    "singer": "leo",
+    "source_work": "诗经·月出",
+    "source_id": "shijing_yuechu",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_295": {
+    "slot": 10137,
+    "singer": "leo",
+    "source_work": "楚辞·九歌",
+    "source_id": "chuci_jiuge",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_296": {
+    "slot": 10138,
+    "singer": "leo",
+    "source_work": "李白·静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_297": {
+    "slot": 10130,
+    "singer": "leo",
+    "source_work": "琵琶记",
+    "source_id": "zh_pipaji",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_298": {
+    "slot": 10131,
+    "singer": "leo",
+    "source_work": "古文观止",
+    "source_id": "zh_sanzijing_skip",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_299": {
+    "slot": 10122,
+    "singer": "leo",
+    "source_work": "水浒传·武松",
+    "source_id": "shz_wusong",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_300": {
+    "slot": 10123,
+    "singer": "leo",
+    "source_work": "三国演义·曹操",
+    "source_id": "sg_caocao",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_301": {
+    "slot": 10150,
+    "singer": "leo",
+    "source_work": "苏轼·水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_302": {
+    "slot": 10154,
+    "singer": "leo",
+    "source_work": "李清照·声声慢",
+    "source_id": "song_shengshengman",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_303": {
+    "slot": 10156,
+    "singer": "leo",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_304": {
+    "slot": 10168,
+    "singer": "leo",
+    "source_work": "西游记·孙悟空",
+    "source_id": "xyj_wukong",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_305": {
+    "slot": 10177,
+    "singer": "leo",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_306": {
+    "slot": 10162,
+    "singer": "leo",
+    "source_work": "欧阳修 醉翁亭记 (public domain)",
+    "source_id": "guwen_aitang",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_307": {
+    "slot": 10163,
+    "singer": "leo",
+    "source_work": "庄子 逍遥游 (public domain)",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_308": {
+    "slot": 10196,
+    "singer": "leo",
+    "source_work": "王之涣·登鹳雀楼",
+    "source_id": "tang_huanghe",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_309": {
+    "slot": 10197,
+    "singer": "leo",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_310": {
+    "slot": 10186,
+    "singer": "leo",
+    "source_work": "楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_311": {
+    "slot": 10187,
+    "singer": "leo",
+    "source_work": "楚辞·九歌",
+    "source_id": "chuci_jiuge",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_312": {
+    "slot": 10191,
+    "singer": "leo",
+    "source_work": "望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_313": {
+    "slot": 10192,
+    "singer": "leo",
+    "source_work": "春望",
+    "source_id": "tang_chunwang",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "leo_314": {
+    "slot": 10194,
+    "singer": "leo",
+    "source_work": "清明",
+    "source_id": "tang_qingming",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_201": {
+    "slot": 353,
+    "singer": "mandy",
+    "source_work": "水浒传·武松",
+    "source_id": "shz_wusong",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "江湖夜路"
+  },
+  "mandy_202": {
+    "slot": 173,
+    "singer": "mandy",
+    "source_work": "李清照·声声慢",
+    "source_id": "song_shengshengman",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "寻寻觅觅"
+  },
+  "mandy_203": {
+    "slot": 379,
+    "singer": "mandy",
+    "source_work": "苏轼·江城子·乙卯正月二十日夜记梦",
+    "source_id": "song_jiangchengzi",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "梦中十年"
+  },
+  "mandy_204": {
+    "slot": 16,
+    "singer": "mandy",
+    "source_work": "Inspired by Peach Blossom Spring",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "mandy_205": {
+    "slot": 306,
+    "singer": "mandy",
+    "source_work": "Inspired by Peach Blossom Spring",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "mandy_206": {
+    "slot": 440,
+    "singer": "mandy",
+    "source_work": "西游记·西天取经",
+    "source_id": "xyj_tangseng",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "八十一重雨"
+  },
+  "mandy_207": {
+    "slot": 184,
+    "singer": "mandy",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "征途血影"
+  },
+  "mandy_208": {
+    "slot": 482,
+    "singer": "mandy",
+    "source_work": "Inspired by 楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "mandy_209": {
+    "slot": 55,
+    "singer": "mandy",
+    "source_work": "Inspired by 西游记·猪八戒",
+    "source_id": "xyj_bajie",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "mandy_210": {
+    "slot": 178,
+    "singer": "mandy",
+    "source_work": "李白·静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "mandy_211": {
+    "slot": 456,
+    "singer": "mandy",
+    "source_work": "诗经·蒹葭",
+    "source_id": "shijing_jianjia",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "mandy_212": {
+    "slot": 230,
+    "singer": "mandy",
+    "source_work": "李白·将进酒",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "mandy_213": {
+    "slot": 9,
+    "singer": "mandy",
+    "source_work": "范仲淹·岳阳楼记",
+    "source_id": "guwen_yueyang",
+    "style_key": "acoustic",
+    "origin": "literary_new"
+  },
+  "mandy_214": {
+    "slot": 266,
+    "singer": "mandy",
+    "source_work": "西厢记",
+    "source_id": "zh_xixiang",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "mandy_215": {
+    "slot": 211,
+    "singer": "mandy",
+    "source_work": "柳永·雨霖铃",
+    "source_id": "song_yulinling",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "寒蝉雨别"
+  },
+  "mandy_216": {
+    "slot": 110,
+    "singer": "mandy",
+    "source_work": "杜甫·望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "mandy_217": {
+    "slot": 12,
+    "singer": "mandy",
+    "source_work": "欧阳修·醉翁亭记",
+    "source_id": "guwen_aitang",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "mandy_218": {
+    "slot": 412,
+    "singer": "mandy",
+    "source_work": "李白·将进酒",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "mandy_219": {
+    "slot": 338,
+    "singer": "mandy",
+    "source_work": "庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "mandy_220": {
+    "slot": 18,
+    "singer": "mandy",
+    "source_work": "琵琶记",
+    "source_id": "zh_pipaji",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "糟糠路"
+  },
+  "mandy_221": {
+    "slot": 370,
+    "singer": "mandy",
+    "source_work": "inspired by 牡丹亭",
+    "source_id": "zh_mudanting",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "深夜牡丹"
+  },
+  "mandy_222": {
+    "slot": 198,
+    "singer": "mandy",
+    "source_work": "杜甫·登高",
+    "source_id": "tang_denggao",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "与秋风对答"
+  },
+  "mandy_223": {
+    "slot": 310,
+    "singer": "mandy",
+    "source_work": "三国演义·赤壁之战",
+    "source_id": "sg_chibi_battle",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "mandy_224": {
+    "slot": 244,
+    "singer": "mandy",
+    "source_work": "三国演义·曹操",
+    "source_id": "sg_caocao",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "mandy_225": {
+    "slot": 269,
+    "singer": "mandy",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "凉州夜话"
+  },
+  "mandy_226": {
+    "slot": 277,
+    "singer": "mandy",
+    "source_work": "Chu Ci - Jiu Ge",
+    "source_id": "chuci_jiuge",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "湘水祭"
+  },
+  "mandy_227": {
+    "slot": 235,
+    "singer": "mandy",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "mandy_228": {
+    "slot": 470,
+    "singer": "mandy",
+    "source_work": "Inspired by 西游记·西天取经",
+    "source_id": "xyj_tangseng",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "mandy_229": {
+    "slot": 88,
+    "singer": "mandy",
+    "source_work": "Inspired by 楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "香草信笺"
+  },
+  "mandy_230": {
+    "slot": 207,
+    "singer": "mandy",
+    "source_work": "三国演义",
+    "source_id": "sg_chibi_battle",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "mandy_231": {
+    "slot": 496,
+    "singer": "mandy",
+    "source_work": "Su Shi - Former Rhyme on the Red Cliffs",
+    "source_id": "guwen_chibi",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "mandy_232": {
+    "slot": 448,
+    "singer": "mandy",
+    "source_work": "水浒传·武松",
+    "source_id": "shz_wusong",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "刀影江湖"
+  },
+  "mandy_233": {
+    "slot": 309,
+    "singer": "mandy",
+    "source_work": "苏轼·定风波",
+    "source_id": "song_dingfengbo",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "mandy_234": {
+    "slot": 491,
+    "singer": "mandy",
+    "source_work": "Romance of the Three Kingdoms",
+    "source_id": "sg_caocao",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "魏武遗风"
+  },
+  "mandy_235": {
+    "slot": 445,
+    "singer": "mandy",
+    "source_work": "乌衣巷",
+    "source_id": "tang_lushishan",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "mandy_236": {
+    "slot": 416,
+    "singer": "mandy",
+    "source_work": "庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "mandy_237": {
+    "slot": 467,
+    "singer": "mandy",
+    "source_work": "李清照·一剪梅",
+    "source_id": "song_yizhuanmei",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "mandy_238": {
+    "slot": 83,
+    "singer": "mandy",
+    "source_work": "李白·行路难",
+    "source_id": "tang_xingluzhan",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "mandy_239": {
+    "slot": 106,
+    "singer": "mandy",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "mandy_240": {
+    "slot": 34,
+    "singer": "mandy",
+    "source_work": "苏轼·赤壁赋",
+    "source_id": "guwen_chibi",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "mandy_241": {
+    "slot": 273,
+    "singer": "mandy",
+    "source_work": "诗经·关雎",
+    "source_id": "shijing_guanju",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "mandy_242": {
+    "slot": 437,
+    "singer": "mandy",
+    "source_work": "三国演义",
+    "source_id": "sg_liubei",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "mandy_243": {
+    "slot": 248,
+    "singer": "mandy",
+    "source_work": "古文观止名篇集合",
+    "source_id": "zh_sanzijing_skip",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "夜窗自省"
+  },
+  "mandy_244": {
+    "slot": 419,
+    "singer": "mandy",
+    "source_work": "古文观止名篇集合",
+    "source_id": "zh_sanzijing_skip",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "mandy_245": {
+    "slot": 181,
+    "singer": "mandy",
+    "source_work": "inspired by Xin Qiji's Pozhenzi",
+    "source_id": "song_pochengzi",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "白发沙场梦"
+  },
+  "mandy_246": {
+    "slot": 11,
+    "singer": "mandy",
+    "source_work": "inspired by Journey to the West - Zhu Bajie",
+    "source_id": "xyj_bajie",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "八戒人间曲"
+  },
+  "mandy_247": {
+    "slot": 228,
+    "singer": "mandy",
+    "source_work": "春望",
+    "source_id": "tang_chunwang",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "山河行路"
+  },
+  "mandy_248": {
+    "slot": 486,
+    "singer": "mandy",
+    "source_work": "水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "城市中秋"
+  },
+  "mandy_249": {
+    "slot": 331,
+    "singer": "mandy",
+    "source_work": "Inspired by Du Fu's Ascending the Heights",
+    "source_id": "tang_denggao",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "风卷残叶"
+  },
+  "mandy_250": {
+    "slot": 179,
+    "singer": "mandy",
+    "source_work": "Inspired by Chu Ci Nine Songs",
+    "source_id": "chuci_jiuge",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "风祭"
+  },
+  "mandy_251": {
+    "slot": 174,
+    "singer": "mandy",
+    "source_work": "Inspired by Wang Han Liangzhou Ci",
+    "source_id": "tang_liangzhou",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "凉风残酒"
+  },
+  "mandy_252": {
+    "slot": 232,
+    "singer": "mandy",
+    "source_work": "Su Shi - Ding Feng Bo",
+    "source_id": "song_dingfengbo",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "mandy_253": {
+    "slot": 464,
+    "singer": "mandy",
+    "source_work": "Dream of the Red Chamber",
+    "source_id": "hlm_shijiamu",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "mandy_254": {
+    "slot": 348,
+    "singer": "mandy",
+    "source_work": "Inspired by Wang Zhihuan's Ascending the Stork Tower",
+    "source_id": "tang_huanghe",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "登高不尽"
+  },
+  "mandy_255": {
+    "slot": 254,
+    "singer": "mandy",
+    "source_work": "Inspired by Dream of the Red Chamber - Daiyu Buries Flowers",
+    "source_id": "hlm_daiyu",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "花落谁家"
+  },
+  "mandy_256": {
+    "slot": 316,
+    "singer": "mandy",
+    "source_work": "Inspired by the Book of Songs - Moonrise",
+    "source_id": "shijing_yuechu",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "mandy_257": {
+    "slot": 10016,
+    "singer": "mandy",
+    "source_work": "李清照·声声慢",
+    "source_id": "song_shengshengman",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_258": {
+    "slot": 10005,
+    "singer": "mandy",
+    "source_work": "杜甫·登高",
+    "source_id": "tang_denggao",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_259": {
+    "slot": 10014,
+    "singer": "mandy",
+    "source_work": "苏轼·江城子·乙卯正月二十日夜记梦",
+    "source_id": "song_jiangchengzi",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_260": {
+    "slot": 10025,
+    "singer": "mandy",
+    "source_work": "庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_261": {
+    "slot": 10027,
+    "singer": "mandy",
+    "source_work": "红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_262": {
+    "slot": 10032,
+    "singer": "mandy",
+    "source_work": "西游记·猪八戒",
+    "source_id": "xyj_bajie",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_263": {
+    "slot": 10039,
+    "singer": "mandy",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_264": {
+    "slot": 10045,
+    "singer": "mandy",
+    "source_work": "诗经·蒹葭",
+    "source_id": "shijing_jianjia",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_265": {
+    "slot": 10058,
+    "singer": "mandy",
+    "source_work": "王之涣·登鹳雀楼",
+    "source_id": "tang_huanghe",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_266": {
+    "slot": 10059,
+    "singer": "mandy",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_267": {
+    "slot": 10040,
+    "singer": "mandy",
+    "source_work": "西厢记",
+    "source_id": "zh_xixiang",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_268": {
+    "slot": 10043,
+    "singer": "mandy",
+    "source_work": "古文观止",
+    "source_id": "zh_sanzijing_skip",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_269": {
+    "slot": 10044,
+    "singer": "mandy",
+    "source_work": "诗经·关雎",
+    "source_id": "shijing_guanju",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_270": {
+    "slot": 10060,
+    "singer": "mandy",
+    "source_work": "王维·送元二使安西",
+    "source_id": "tang_songbie",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_271": {
+    "slot": 10063,
+    "singer": "mandy",
+    "source_work": "苏轼·定风波",
+    "source_id": "song_dingfengbo",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_272": {
+    "slot": 10073,
+    "singer": "mandy",
+    "source_work": "范仲淹·岳阳楼记",
+    "source_id": "guwen_yueyang",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_273": {
+    "slot": 10078,
+    "singer": "mandy",
+    "source_work": "红楼梦",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_274": {
+    "slot": 10079,
+    "singer": "mandy",
+    "source_work": "红楼梦",
+    "source_id": "hlm_shijiamu",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_275": {
+    "slot": 10068,
+    "singer": "mandy",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_276": {
+    "slot": 10098,
+    "singer": "mandy",
+    "source_work": "楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_277": {
+    "slot": 10081,
+    "singer": "mandy",
+    "source_work": "西游记",
+    "source_id": "xyj_tangseng",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_278": {
+    "slot": 10108,
+    "singer": "mandy",
+    "source_work": "王之涣·登鹳雀楼",
+    "source_id": "tang_huanghe",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_279": {
+    "slot": 10110,
+    "singer": "mandy",
+    "source_work": "王维·送元二使安西",
+    "source_id": "tang_songbie",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_280": {
+    "slot": 10112,
+    "singer": "mandy",
+    "source_work": "苏轼·水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_281": {
+    "slot": 10114,
+    "singer": "mandy",
+    "source_work": "苏轼·江城子·乙卯正月二十日夜记梦",
+    "source_id": "song_jiangchengzi",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_282": {
+    "slot": 10117,
+    "singer": "mandy",
+    "source_work": "李清照·一剪梅",
+    "source_id": "song_yizhuanmei",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_283": {
+    "slot": 10118,
+    "singer": "mandy",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_284": {
+    "slot": 10134,
+    "singer": "mandy",
+    "source_work": "水浒传",
+    "source_id": "shz_wusong",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_285": {
+    "slot": 10129,
+    "singer": "mandy",
+    "source_work": "红楼梦",
+    "source_id": "hlm_shijiamu",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_286": {
+    "slot": 10121,
+    "singer": "mandy",
+    "source_work": "陶渊明·桃花源记",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_287": {
+    "slot": 10152,
+    "singer": "mandy",
+    "source_work": "李白·行路难",
+    "source_id": "tang_xingluzhan",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_288": {
+    "slot": 10146,
+    "singer": "mandy",
+    "source_work": "诗经·桃夭",
+    "source_id": "shijing_taoyao",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_289": {
+    "slot": 10149,
+    "singer": "mandy",
+    "source_work": "楚辞·九歌",
+    "source_id": "chuci_jiuge",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_290": {
+    "slot": 10157,
+    "singer": "mandy",
+    "source_work": "张继·枫桥夜泊",
+    "source_id": "tang_fengqiao",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_291": {
+    "slot": 10165,
+    "singer": "mandy",
+    "source_work": "柳永·雨霖铃",
+    "source_id": "song_yulinling",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_292": {
+    "slot": 10175,
+    "singer": "mandy",
+    "source_work": "庄子·逍遥游",
+    "source_id": "guwen_xiaoyaoyou",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_293": {
+    "slot": 10179,
+    "singer": "mandy",
+    "source_work": "红楼梦·贾府盛衰",
+    "source_id": "hlm_shijiamu",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_294": {
+    "slot": 10172,
+    "singer": "mandy",
+    "source_work": "苏轼·赤壁赋",
+    "source_id": "guwen_chibi",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_295": {
+    "slot": 10161,
+    "singer": "mandy",
+    "source_work": "刘禹锡 乌衣巷 (public domain)",
+    "source_id": "tang_lushishan",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "mandy_296": {
+    "slot": 10190,
+    "singer": "mandy",
+    "source_work": "西厢记",
+    "source_id": "zh_xixiang",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_201": {
+    "slot": 28,
+    "singer": "summer",
+    "source_work": "inspired by Du Fu's Spring View",
+    "source_id": "tang_chunwang",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "春望归途"
+  },
+  "summer_202": {
+    "slot": 468,
+    "singer": "summer",
+    "source_work": "Inspired by Romance of the Three Kingdoms - Zhuge Liang",
+    "source_id": "sg_zhuge",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "鞠躬尽瘁路"
+  },
+  "summer_203": {
+    "slot": 411,
+    "singer": "summer",
+    "source_work": "Inspired by Wang Wei's Seeing Yuan Er Off to Anxi",
+    "source_id": "tang_songbie",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "summer_204": {
+    "slot": 224,
+    "singer": "summer",
+    "source_work": "红楼梦·宝黛爱情线",
+    "source_id": "hlm_baoyu",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "大观园的雨"
+  },
+  "summer_205": {
+    "slot": 278,
+    "singer": "summer",
+    "source_work": "陶渊明·桃花源记",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "summer_206": {
+    "slot": 308,
+    "singer": "summer",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "深夜凉州"
+  },
+  "summer_207": {
+    "slot": 318,
+    "singer": "summer",
+    "source_work": "西游记·猪八戒",
+    "source_id": "xyj_bajie",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "summer_208": {
+    "slot": 487,
+    "singer": "summer",
+    "source_work": "Inspired by Journey to the West",
+    "source_id": "xyj_tangseng",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "暴雨八十一"
+  },
+  "summer_209": {
+    "slot": 460,
+    "singer": "summer",
+    "source_work": "Inspired by Book of Songs",
+    "source_id": "shijing_yuechu",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "summer_210": {
+    "slot": 81,
+    "singer": "summer",
+    "source_work": "Inspired by 水浒传·武松",
+    "source_id": "shz_wusong",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "江湖冷刃"
+  },
+  "summer_211": {
+    "slot": 271,
+    "singer": "summer",
+    "source_work": "西游记·西天取经",
+    "source_id": "xyj_tangseng",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "八十一程雪"
+  },
+  "summer_212": {
+    "slot": 405,
+    "singer": "summer",
+    "source_work": "红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "夜雨葬花吟"
+  },
+  "summer_213": {
+    "slot": 375,
+    "singer": "summer",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "满江血色"
+  },
+  "summer_214": {
+    "slot": 125,
+    "singer": "summer",
+    "source_work": "王维·送元二使安西",
+    "source_id": "tang_songbie",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "渭城朝雨"
+  },
+  "summer_215": {
+    "slot": 462,
+    "singer": "summer",
+    "source_work": "古文观止名篇集合",
+    "source_id": "zh_sanzijing_skip",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_216": {
+    "slot": 150,
+    "singer": "summer",
+    "source_work": "红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_217": {
+    "slot": 418,
+    "singer": "summer",
+    "source_work": "苏轼·赤壁赋",
+    "source_id": "guwen_chibi",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_218": {
+    "slot": 137,
+    "singer": "summer",
+    "source_work": "定风波",
+    "source_id": "song_dingfengbo",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "summer_219": {
+    "slot": 180,
+    "singer": "summer",
+    "source_work": "三国演义",
+    "source_id": "sg_caocao",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "乱世疑云"
+  },
+  "summer_220": {
+    "slot": 483,
+    "singer": "summer",
+    "source_work": "刘禹锡·乌衣巷",
+    "source_id": "tang_lushishan",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "summer_221": {
+    "slot": 395,
+    "singer": "summer",
+    "source_work": "辛弃疾·青玉案·元夕",
+    "source_id": "song_qingyu",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "灯影尽头"
+  },
+  "summer_222": {
+    "slot": 188,
+    "singer": "summer",
+    "source_work": "张继·枫桥夜泊",
+    "source_id": "tang_fengqiao",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "夜泊钟声"
+  },
+  "summer_223": {
+    "slot": 475,
+    "singer": "summer",
+    "source_work": "范仲淹·岳阳楼记",
+    "source_id": "guwen_yueyang",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "岳阳秋思"
+  },
+  "summer_224": {
+    "slot": 323,
+    "singer": "summer",
+    "source_work": "Inspired by Li Bai's 'Bring in the Wine'",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "夜酒长歌"
+  },
+  "summer_225": {
+    "slot": 345,
+    "singer": "summer",
+    "source_work": "Inspired by Xin Qiji's 'Breaking the Array'",
+    "source_id": "song_pochengzi",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "summer_226": {
+    "slot": 172,
+    "singer": "summer",
+    "source_work": "Inspired by Li Bai's 'Hard Is the Road to Travel'",
+    "source_id": "tang_xingluzhan",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "山重水复"
+  },
+  "summer_227": {
+    "slot": 380,
+    "singer": "summer",
+    "source_work": "Inspired by the Battle of Red Cliffs in Romance of the Three Kingdoms",
+    "source_id": "sg_chibi_battle",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "summer_228": {
+    "slot": 257,
+    "singer": "summer",
+    "source_work": "Inspired by 诗经·蒹葭",
+    "source_id": "shijing_jianjia",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "summer_229": {
+    "slot": 221,
+    "singer": "summer",
+    "source_work": "李白·将进酒",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_230": {
+    "slot": 182,
+    "singer": "summer",
+    "source_work": "水浒传·梁山聚义",
+    "source_id": "shz_songjiang",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "梁山夜语"
+  },
+  "summer_231": {
+    "slot": 122,
+    "singer": "summer",
+    "source_work": "西游记",
+    "source_id": "xyj_wukong",
+    "style_key": "metal_lite",
+    "origin": "literary_new"
+  },
+  "summer_232": {
+    "slot": 240,
+    "singer": "summer",
+    "source_work": "红楼梦",
+    "source_id": "hlm_shijiamu",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_233": {
+    "slot": 279,
+    "singer": "summer",
+    "source_work": "西厢记",
+    "source_id": "zh_xixiang",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "summer_234": {
+    "slot": 361,
+    "singer": "summer",
+    "source_work": "苏轼·江城子·乙卯正月二十日夜记梦",
+    "source_id": "song_jiangchengzi",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "梦十年"
+  },
+  "summer_235": {
+    "slot": 367,
+    "singer": "summer",
+    "source_work": "楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "summer_236": {
+    "slot": 234,
+    "singer": "summer",
+    "source_work": "Inspired by 诗经·关雎",
+    "source_id": "shijing_guanju",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "江岸寻声"
+  },
+  "summer_237": {
+    "slot": 154,
+    "singer": "summer",
+    "source_work": "Inspired by 张继·枫桥夜泊",
+    "source_id": "tang_fengqiao",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "枫桥残梦"
+  },
+  "summer_238": {
+    "slot": 369,
+    "singer": "summer",
+    "source_work": "诗经·桃夭",
+    "source_id": "shijing_taoyao",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "summer_239": {
+    "slot": 89,
+    "singer": "summer",
+    "source_work": "李白·静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "异乡月"
+  },
+  "summer_240": {
+    "slot": 368,
+    "singer": "summer",
+    "source_work": "inspired by 欧阳修·醉翁亭记",
+    "source_id": "guwen_aitang",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "summer_241": {
+    "slot": 287,
+    "singer": "summer",
+    "source_work": "inspired by 红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "summer_242": {
+    "slot": 7,
+    "singer": "summer",
+    "source_work": "Romance of the Three Kingdoms - Peach Garden Oath",
+    "source_id": "sg_liubei",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_243": {
+    "slot": 396,
+    "singer": "summer",
+    "source_work": "Li Qingzhao - Yi Jian Mei",
+    "source_id": "song_yizhuanmei",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "云间信"
+  },
+  "summer_244": {
+    "slot": 102,
+    "singer": "summer",
+    "source_work": "Inspired by Li Qingzhao's Sheng Sheng Man",
+    "source_id": "song_shengshengman",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "秋窗低语"
+  },
+  "summer_245": {
+    "slot": 61,
+    "singer": "summer",
+    "source_work": "Inspired by the Nine Songs from Chu Ci",
+    "source_id": "chuci_jiuge",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "山鬼秋梦"
+  },
+  "summer_246": {
+    "slot": 136,
+    "singer": "summer",
+    "source_work": "王翰·凉州词",
+    "source_id": "tang_liangzhou",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "边关烈酒"
+  },
+  "summer_247": {
+    "slot": 133,
+    "singer": "summer",
+    "source_work": "诗经·桃夭",
+    "source_id": "shijing_taoyao",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "summer_248": {
+    "slot": 422,
+    "singer": "summer",
+    "source_work": "Inspired by Su Shi's Ding Feng Bo",
+    "source_id": "song_dingfengbo",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "summer_249": {
+    "slot": 432,
+    "singer": "summer",
+    "source_work": "Inspired by Du Fu's Chun Wang",
+    "source_id": "tang_chunwang",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "春望新城"
+  },
+  "summer_250": {
+    "slot": 362,
+    "singer": "summer",
+    "source_work": "Inspired by The Peony Pavilion",
+    "source_id": "zh_mudanting",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "梦里寻君"
+  },
+  "summer_251": {
+    "slot": 62,
+    "singer": "summer",
+    "source_work": "王之涣·登鹳雀楼",
+    "source_id": "tang_huanghe",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "summer_252": {
+    "slot": 189,
+    "singer": "summer",
+    "source_work": "杜牧·清明",
+    "source_id": "tang_qingming",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "清明细雨"
+  },
+  "summer_253": {
+    "slot": 126,
+    "singer": "summer",
+    "source_work": "李白·静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "summer_254": {
+    "slot": 233,
+    "singer": "summer",
+    "source_work": "Inspired by 苏轼·水调歌头",
+    "source_id": "song_shuidiao",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "中秋狂潮"
+  },
+  "summer_255": {
+    "slot": 431,
+    "singer": "summer",
+    "source_work": "Inspired by 红楼梦·黛玉葬花",
+    "source_id": "hlm_daiyu",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "落花吟"
+  },
+  "summer_256": {
+    "slot": 459,
+    "singer": "summer",
+    "source_work": "Journey to the West - Sun Wukong",
+    "source_id": "xyj_wukong",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "summer_257": {
+    "slot": 39,
+    "singer": "summer",
+    "source_work": "Xin Qiji - Qing Yu An - Yuan Xi",
+    "source_id": "song_qingyu",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "summer_258": {
+    "slot": 92,
+    "singer": "summer",
+    "source_work": "诗经·关雎",
+    "source_id": "shijing_guanju",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "summer_259": {
+    "slot": 10000,
+    "singer": "summer",
+    "source_work": "李白·行路难",
+    "source_id": "tang_xingluzhan",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_260": {
+    "slot": 10004,
+    "singer": "summer",
+    "source_work": "杜牧·清明",
+    "source_id": "tang_qingming",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_261": {
+    "slot": 10019,
+    "singer": "summer",
+    "source_work": "陶渊明·桃花源记",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_262": {
+    "slot": 10021,
+    "singer": "summer",
+    "source_work": "范仲淹·岳阳楼记",
+    "source_id": "guwen_yueyang",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_263": {
+    "slot": 10022,
+    "singer": "summer",
+    "source_work": "欧阳修·醉翁亭记",
+    "source_id": "guwen_aitang",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_264": {
+    "slot": 10026,
+    "singer": "summer",
+    "source_work": "红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_265": {
+    "slot": 10030,
+    "singer": "summer",
+    "source_work": "西游记·猪八戒",
+    "source_id": "xyj_bajie",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_266": {
+    "slot": 10037,
+    "singer": "summer",
+    "source_work": "聊斋志异",
+    "source_id": "zh_liaozhai",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_267": {
+    "slot": 10038,
+    "singer": "summer",
+    "source_work": "西厢记",
+    "source_id": "zh_xixiang",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_268": {
+    "slot": 10046,
+    "singer": "summer",
+    "source_work": "楚辞·离骚",
+    "source_id": "chuci_lisao",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_269": {
+    "slot": 10051,
+    "singer": "summer",
+    "source_work": "杜甫·望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_270": {
+    "slot": 10053,
+    "singer": "summer",
+    "source_work": "杜甫·登高",
+    "source_id": "tang_denggao",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_271": {
+    "slot": 10061,
+    "singer": "summer",
+    "source_work": "苏轼·定风波",
+    "source_id": "song_dingfengbo",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_272": {
+    "slot": 10076,
+    "singer": "summer",
+    "source_work": "红楼梦",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_273": {
+    "slot": 10069,
+    "singer": "summer",
+    "source_work": "陶渊明·桃花源记",
+    "source_id": "guwen_taohuayuan",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_274": {
+    "slot": 10090,
+    "singer": "summer",
+    "source_work": "琵琶记（公有领域）",
+    "source_id": "zh_pipaji",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_275": {
+    "slot": 10099,
+    "singer": "summer",
+    "source_work": "李白·将进酒",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_276": {
+    "slot": 10082,
+    "singer": "summer",
+    "source_work": "水浒传",
+    "source_id": "shz_wusong",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_277": {
+    "slot": 10083,
+    "singer": "summer",
+    "source_work": "三国演义",
+    "source_id": "sg_caocao",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_278": {
+    "slot": 10106,
+    "singer": "summer",
+    "source_work": "王之涣·登鹳雀楼",
+    "source_id": "tang_huanghe",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_279": {
+    "slot": 10101,
+    "singer": "summer",
+    "source_work": "杜甫·望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_280": {
+    "slot": 10113,
+    "singer": "summer",
+    "source_work": "柳永·雨霖铃",
+    "source_id": "song_yulinling",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_281": {
+    "slot": 10116,
+    "singer": "summer",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_282": {
+    "slot": 10136,
+    "singer": "summer",
+    "source_work": "三国演义·赤壁之战",
+    "source_id": "sg_chibi_battle",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_283": {
+    "slot": 10132,
+    "singer": "summer",
+    "source_work": "水浒传",
+    "source_id": "shz_wusong",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_284": {
+    "slot": 10133,
+    "singer": "summer",
+    "source_work": "三国演义",
+    "source_id": "sg_caocao",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_285": {
+    "slot": 10151,
+    "singer": "summer",
+    "source_work": "杜甫·望岳",
+    "source_id": "tang_wangyue",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_286": {
+    "slot": 10153,
+    "singer": "summer",
+    "source_work": "杜甫·登高",
+    "source_id": "tang_denggao",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_287": {
+    "slot": 10148,
+    "singer": "summer",
+    "source_work": "李白·静夜思",
+    "source_id": "tang_jingye",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_288": {
+    "slot": 10159,
+    "singer": "summer",
+    "source_work": "刘禹锡·乌衣巷",
+    "source_id": "tang_lushishan",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_289": {
+    "slot": 10166,
+    "singer": "summer",
+    "source_work": "岳飞·满江红",
+    "source_id": "song_manjianghong",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_290": {
+    "slot": 10176,
+    "singer": "summer",
+    "source_work": "红楼梦·王熙凤治家",
+    "source_id": "hlm_wangxifeng",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_291": {
+    "slot": 10171,
+    "singer": "summer",
+    "source_work": "范仲淹·岳阳楼记",
+    "source_id": "guwen_yueyang",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_292": {
+    "slot": 10195,
+    "singer": "summer",
+    "source_work": "诗经·月出",
+    "source_id": "shijing_yuechu",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "summer_293": {
+    "slot": 10199,
+    "singer": "summer",
+    "source_work": "李白·将进酒",
+    "source_id": "tang_jiangjinjiu",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_201": {
+    "slot": 95,
+    "singer": "kelly",
+    "source_work": "Inspired by Jane Austen's Pride and Prejudice",
+    "source_id": "en_pride",
+    "style_key": "metal_lite",
+    "origin": "literary_new"
+  },
+  "kelly_202": {
+    "slot": 72,
+    "singer": "kelly",
+    "source_work": "Homer Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "kelly_203": {
+    "slot": 223,
+    "singer": "kelly",
+    "source_work": "Melville Moby-Dick",
+    "source_id": "en_moby",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "White Shadow"
+  },
+  "kelly_204": {
+    "slot": 210,
+    "singer": "kelly",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "kelly_205": {
+    "slot": 307,
+    "singer": "kelly",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "kelly_206": {
+    "slot": 438,
+    "singer": "kelly",
+    "source_work": "Shakespeare Sonnet 18",
+    "source_id": "en_sonnet18",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "kelly_207": {
+    "slot": 176,
+    "singer": "kelly",
+    "source_work": "Carroll Alice in Wonderland",
+    "source_id": "en_alice",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "kelly_208": {
+    "slot": 442,
+    "singer": "kelly",
+    "source_work": "Bronte Wuthering Heights",
+    "source_id": "en_wuthering",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "kelly_209": {
+    "slot": 14,
+    "singer": "kelly",
+    "source_work": "Shakespeare Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Crown of Static"
+  },
+  "kelly_210": {
+    "slot": 499,
+    "singer": "kelly",
+    "source_work": "Chaucer Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "kelly_211": {
+    "slot": 10,
+    "singer": "kelly",
+    "source_work": "Inspired by Ovid Metamorphoses",
+    "source_id": "en_metamorphoses",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "kelly_212": {
+    "slot": 498,
+    "singer": "kelly",
+    "source_work": "Milton Paradise Lost themes",
+    "source_id": "en_paradise_lost",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Neon Garden Fallen"
+  },
+  "kelly_213": {
+    "slot": 314,
+    "singer": "kelly",
+    "source_work": "Homer Iliad",
+    "source_id": "en_iliad",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Quiet Cost"
+  },
+  "kelly_214": {
+    "slot": 469,
+    "singer": "kelly",
+    "source_work": "Twain Huckleberry Finn",
+    "source_id": "en_huck",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "kelly_215": {
+    "slot": 115,
+    "singer": "kelly",
+    "source_work": "Melville Moby-Dick",
+    "source_id": "en_moby",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "White Horizon"
+  },
+  "kelly_216": {
+    "slot": 300,
+    "singer": "kelly",
+    "source_work": "Dante Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Guided Through Ash"
+  },
+  "kelly_217": {
+    "slot": 315,
+    "singer": "kelly",
+    "source_work": "Milton Paradise Lost themes",
+    "source_id": "en_paradise_lost",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "kelly_218": {
+    "slot": 149,
+    "singer": "kelly",
+    "source_work": "Bronte Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "kelly_219": {
+    "slot": 258,
+    "singer": "kelly",
+    "source_work": "Shelley Frankenstein",
+    "source_id": "en_frank",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Quiet Creation"
+  },
+  "kelly_220": {
+    "slot": 366,
+    "singer": "kelly",
+    "source_work": "Les Misérables",
+    "source_id": "en_lesmis_hugo",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Bread and Mercy"
+  },
+  "kelly_221": {
+    "slot": 319,
+    "singer": "kelly",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "kelly_222": {
+    "slot": 494,
+    "singer": "kelly",
+    "source_work": "Baum Wizard of Oz",
+    "source_id": "en_wizard_oz",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "kelly_223": {
+    "slot": 79,
+    "singer": "kelly",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "kelly_224": {
+    "slot": 141,
+    "singer": "kelly",
+    "source_work": "inspired by Dumas' The Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "Waves After the Storm"
+  },
+  "kelly_225": {
+    "slot": 117,
+    "singer": "kelly",
+    "source_work": "inspired by Homer's Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "kelly_226": {
+    "slot": 374,
+    "singer": "kelly",
+    "source_work": "Inspired by Shakespeare's Sonnet 18",
+    "source_id": "en_sonnet18",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "kelly_227": {
+    "slot": 170,
+    "singer": "kelly",
+    "source_work": "Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "kelly_228": {
+    "slot": 216,
+    "singer": "kelly",
+    "source_work": "Inspired by Dante's Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "kelly_229": {
+    "slot": 435,
+    "singer": "kelly",
+    "source_work": "Inspired by Bronte Wuthering Heights",
+    "source_id": "en_wuthering",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Moorlight Obsession"
+  },
+  "kelly_230": {
+    "slot": 404,
+    "singer": "kelly",
+    "source_work": "Inspired by Shakespeare Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Blood on the Crown"
+  },
+  "kelly_231": {
+    "slot": 237,
+    "singer": "kelly",
+    "source_work": "Inspired by Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Orbit of Stars"
+  },
+  "kelly_232": {
+    "slot": 328,
+    "singer": "kelly",
+    "source_work": "Inspired by Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "kelly_233": {
+    "slot": 151,
+    "singer": "kelly",
+    "source_work": "Baum Wizard of Oz",
+    "source_id": "en_wizard_oz",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "kelly_234": {
+    "slot": 231,
+    "singer": "kelly",
+    "source_work": "Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "kelly_235": {
+    "slot": 329,
+    "singer": "kelly",
+    "source_work": "Dracula",
+    "source_id": "en_dracula",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "kelly_236": {
+    "slot": 195,
+    "singer": "kelly",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Waves Forgive the Crown"
+  },
+  "kelly_237": {
+    "slot": 386,
+    "singer": "kelly",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "kelly_238": {
+    "slot": 291,
+    "singer": "kelly",
+    "source_work": "Alice in Wonderland",
+    "source_id": "en_alice",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "kelly_239": {
+    "slot": 352,
+    "singer": "kelly",
+    "source_work": "Iliad",
+    "source_id": "en_iliad",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Concrete Achilles"
+  },
+  "kelly_240": {
+    "slot": 267,
+    "singer": "kelly",
+    "source_work": "Hugo Les Miserables",
+    "source_id": "en_lesmis_hugo",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "kelly_241": {
+    "slot": 410,
+    "singer": "kelly",
+    "source_work": "Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "kelly_242": {
+    "slot": 335,
+    "singer": "kelly",
+    "source_work": "Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "ballad",
+    "origin": "literary_new"
+  },
+  "kelly_243": {
+    "slot": 152,
+    "singer": "kelly",
+    "source_work": "Bronte Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "kelly_244": {
+    "slot": 390,
+    "singer": "kelly",
+    "source_work": "Dumas Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Thirteen Years"
+  },
+  "kelly_245": {
+    "slot": 75,
+    "singer": "kelly",
+    "source_work": "Austen Pride and Prejudice",
+    "source_id": "en_pride",
+    "style_key": "metal_lite",
+    "origin": "literary_new"
+  },
+  "kelly_246": {
+    "slot": 51,
+    "singer": "kelly",
+    "source_work": "The Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "kelly_247": {
+    "slot": 56,
+    "singer": "kelly",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "kelly_248": {
+    "slot": 225,
+    "singer": "kelly",
+    "source_work": "Dumas Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Dust Road Mercy"
+  },
+  "kelly_249": {
+    "slot": 472,
+    "singer": "kelly",
+    "source_work": "Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Grendel's Shadow"
+  },
+  "kelly_250": {
+    "slot": 401,
+    "singer": "kelly",
+    "source_work": "Metamorphoses",
+    "source_id": "en_metamorphoses",
+    "style_key": "metal_lite",
+    "origin": "literary_new"
+  },
+  "kelly_251": {
+    "slot": 201,
+    "singer": "kelly",
+    "source_work": "Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "chamber",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Mirror in the Glass"
+  },
+  "kelly_252": {
+    "slot": 447,
+    "singer": "kelly",
+    "source_work": "Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "kelly_253": {
+    "slot": 449,
+    "singer": "kelly",
+    "source_work": "Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Winter in the Crown"
+  },
+  "kelly_254": {
+    "slot": 495,
+    "singer": "kelly",
+    "source_work": "Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Mirror in the Kitchen"
+  },
+  "kelly_255": {
+    "slot": 90,
+    "singer": "kelly",
+    "source_work": "Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Neon Delay"
+  },
+  "kelly_256": {
+    "slot": 42,
+    "singer": "kelly",
+    "source_work": "Alice in Wonderland",
+    "source_id": "en_alice",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "kelly_257": {
+    "slot": 118,
+    "singer": "kelly",
+    "source_work": "Dracula",
+    "source_id": "en_dracula",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "kelly_258": {
+    "slot": 212,
+    "singer": "kelly",
+    "source_work": "Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Steps to Morning"
+  },
+  "kelly_259": {
+    "slot": 301,
+    "singer": "kelly",
+    "source_work": "Virgil Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "kelly_260": {
+    "slot": 119,
+    "singer": "kelly",
+    "source_work": "Bronte Jane Eyre (public domain)",
+    "source_id": "en_jane_eyre",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "kelly_261": {
+    "slot": 85,
+    "singer": "kelly",
+    "source_work": "Shakespeare Sonnet 18 themes",
+    "source_id": "en_sonnet18",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "kelly_262": {
+    "slot": 383,
+    "singer": "kelly",
+    "source_work": "Virgil Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "kelly_263": {
+    "slot": 252,
+    "singer": "kelly",
+    "source_work": "Pride and Prejudice",
+    "source_id": "en_pride",
+    "style_key": "electronic",
+    "origin": "literary_new"
+  },
+  "kelly_264": {
+    "slot": 59,
+    "singer": "kelly",
+    "source_work": "Dracula",
+    "source_id": "en_dracula",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "kelly_265": {
+    "slot": 312,
+    "singer": "kelly",
+    "source_work": "Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "kelly_266": {
+    "slot": 66,
+    "singer": "kelly",
+    "source_work": "Chaucer Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "kelly_267": {
+    "slot": 111,
+    "singer": "kelly",
+    "source_work": "Shakespeare Sonnet 18 themes",
+    "source_id": "en_sonnet18",
+    "style_key": "chinese_style",
+    "origin": "literary_new"
+  },
+  "kelly_268": {
+    "slot": 356,
+    "singer": "kelly",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "kelly_269": {
+    "slot": 197,
+    "singer": "kelly",
+    "source_work": "Wuthering Heights",
+    "source_id": "en_wuthering",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Neon Moors"
+  },
+  "kelly_270": {
+    "slot": 359,
+    "singer": "kelly",
+    "source_work": "Inspired by Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Hall of Shadows"
+  },
+  "kelly_271": {
+    "slot": 426,
+    "singer": "kelly",
+    "source_work": "Inspired by Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "jazz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Night's Verdict"
+  },
+  "kelly_272": {
+    "slot": 293,
+    "singer": "kelly",
+    "source_work": "Inspired by Homer Iliad",
+    "source_id": "en_iliad",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Price of Glory"
+  },
+  "kelly_273": {
+    "slot": 304,
+    "singer": "kelly",
+    "source_work": "Inspired by Homer's Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "kelly_274": {
+    "slot": 342,
+    "singer": "kelly",
+    "source_work": "Homer - Iliad",
+    "source_id": "en_iliad",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "Cost of the Blade"
+  },
+  "kelly_275": {
+    "slot": 218,
+    "singer": "kelly",
+    "source_work": "Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "kelly_276": {
+    "slot": 10001,
+    "singer": "kelly",
+    "source_work": "Stoker Dracula (public domain)",
+    "source_id": "en_dracula",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_277": {
+    "slot": 10006,
+    "singer": "kelly",
+    "source_work": "Shakespeare Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_278": {
+    "slot": 10009,
+    "singer": "kelly",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_279": {
+    "slot": 10012,
+    "singer": "kelly",
+    "source_work": "Homer Iliad",
+    "source_id": "en_iliad",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_280": {
+    "slot": 10020,
+    "singer": "kelly",
+    "source_work": "Milton Paradise Lost",
+    "source_id": "en_paradise_lost",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_281": {
+    "slot": 10024,
+    "singer": "kelly",
+    "source_work": "Bronte Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_282": {
+    "slot": 10028,
+    "singer": "kelly",
+    "source_work": "Stoker Dracula (public domain)",
+    "source_id": "en_dracula",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_283": {
+    "slot": 10029,
+    "singer": "kelly",
+    "source_work": "Carroll Alice in Wonderland (public domain)",
+    "source_id": "en_alice",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_284": {
+    "slot": 10048,
+    "singer": "kelly",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_285": {
+    "slot": 10049,
+    "singer": "kelly",
+    "source_work": "Hugo Les Miserables",
+    "source_id": "en_lesmis_hugo",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_286": {
+    "slot": 10050,
+    "singer": "kelly",
+    "source_work": "Dumas Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_287": {
+    "slot": 10042,
+    "singer": "kelly",
+    "source_work": "Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_288": {
+    "slot": 10062,
+    "singer": "kelly",
+    "source_work": "Shakespeare Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_289": {
+    "slot": 10070,
+    "singer": "kelly",
+    "source_work": "Virgil Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_290": {
+    "slot": 10074,
+    "singer": "kelly",
+    "source_work": "Milton Paradise Lost",
+    "source_id": "en_paradise_lost",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_291": {
+    "slot": 10075,
+    "singer": "kelly",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_292": {
+    "slot": 10091,
+    "singer": "kelly",
+    "source_work": "Shakespeare Sonnet 18 themes",
+    "source_id": "en_sonnet18",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_293": {
+    "slot": 10095,
+    "singer": "kelly",
+    "source_work": "Dante Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_294": {
+    "slot": 10087,
+    "singer": "kelly",
+    "source_work": "Shakespeare Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_295": {
+    "slot": 10088,
+    "singer": "kelly",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_296": {
+    "slot": 10102,
+    "singer": "kelly",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_297": {
+    "slot": 10111,
+    "singer": "kelly",
+    "source_work": "Baum Wizard of Oz",
+    "source_id": "en_wizard_oz",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_298": {
+    "slot": 10139,
+    "singer": "kelly",
+    "source_work": "Melville Moby-Dick",
+    "source_id": "en_moby",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_299": {
+    "slot": 10126,
+    "singer": "kelly",
+    "source_work": "Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_300": {
+    "slot": 10128,
+    "singer": "kelly",
+    "source_work": "Paradise Lost",
+    "source_id": "en_paradise_lost",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_301": {
+    "slot": 10142,
+    "singer": "kelly",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_302": {
+    "slot": 10144,
+    "singer": "kelly",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_303": {
+    "slot": 10167,
+    "singer": "kelly",
+    "source_work": "Twain Huckleberry Finn",
+    "source_id": "en_huck",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_304": {
+    "slot": 10169,
+    "singer": "kelly",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_305": {
+    "slot": 10178,
+    "singer": "kelly",
+    "source_work": "Virgil Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_306": {
+    "slot": 10173,
+    "singer": "kelly",
+    "source_work": "Homer Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_307": {
+    "slot": 10160,
+    "singer": "kelly",
+    "source_work": "Bronte Wuthering Heights (public domain)",
+    "source_id": "en_wuthering",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_308": {
+    "slot": 10164,
+    "singer": "kelly",
+    "source_work": "Carroll Alice in Wonderland (public domain)",
+    "source_id": "en_alice",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "kelly_309": {
+    "slot": 10189,
+    "singer": "kelly",
+    "source_work": "Shelley Frankenstein",
+    "source_id": "en_frank",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_201": {
+    "slot": 490,
+    "singer": "alex",
+    "source_work": "inspired by Baum's The Wizard of Oz",
+    "source_id": "en_wizard_oz",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "alex_202": {
+    "slot": 103,
+    "singer": "alex",
+    "source_work": "inspired by Stoker's Dracula",
+    "source_id": "en_dracula",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "alex_203": {
+    "slot": 385,
+    "singer": "alex",
+    "source_work": "Bronte Wuthering Heights",
+    "source_id": "en_wuthering",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "alex_204": {
+    "slot": 264,
+    "singer": "alex",
+    "source_work": "Ovid Metamorphoses",
+    "source_id": "en_metamorphoses",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "alex_205": {
+    "slot": 424,
+    "singer": "alex",
+    "source_work": "Ovid Metamorphoses",
+    "source_id": "en_metamorphoses",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "alex_206": {
+    "slot": 341,
+    "singer": "alex",
+    "source_work": "Dumas Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "alex_207": {
+    "slot": 108,
+    "singer": "alex",
+    "source_work": "Dante Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "alex_208": {
+    "slot": 94,
+    "singer": "alex",
+    "source_work": "Inspired by The Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "acoustic",
+    "origin": "literary_new"
+  },
+  "alex_209": {
+    "slot": 251,
+    "singer": "alex",
+    "source_work": "Carroll Alice in Wonderland",
+    "source_id": "en_alice",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Down the Autumn Tunnel"
+  },
+  "alex_210": {
+    "slot": 275,
+    "singer": "alex",
+    "source_work": "Inspired by Ovid Metamorphoses",
+    "source_id": "en_metamorphoses",
+    "style_key": "rnb",
+    "origin": "literary_new"
+  },
+  "alex_211": {
+    "slot": 384,
+    "singer": "alex",
+    "source_work": "Shakespeare The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "alex_212": {
+    "slot": 17,
+    "singer": "alex",
+    "source_work": "Milton Paradise Lost themes",
+    "source_id": "en_paradise_lost",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "alex_213": {
+    "slot": 484,
+    "singer": "alex",
+    "source_work": "Homer Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Echoes on the Tide"
+  },
+  "alex_214": {
+    "slot": 303,
+    "singer": "alex",
+    "source_work": "Virgil Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Anchors of Fate"
+  },
+  "alex_215": {
+    "slot": 457,
+    "singer": "alex",
+    "source_work": "Shelley Frankenstein",
+    "source_id": "en_frank",
+    "style_key": "ballad",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Winter's Creation"
+  },
+  "alex_216": {
+    "slot": 450,
+    "singer": "alex",
+    "source_work": "Baum Wizard of Oz",
+    "source_id": "en_wizard_oz",
+    "style_key": "jazz",
+    "origin": "literary_new"
+  },
+  "alex_217": {
+    "slot": 283,
+    "singer": "alex",
+    "source_work": "Hugo Les Miserables",
+    "source_id": "en_lesmis_hugo",
+    "style_key": "metal_lite",
+    "origin": "literary_new"
+  },
+  "alex_218": {
+    "slot": 241,
+    "singer": "alex",
+    "source_work": "Shakespeare Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "To Be Or Not"
+  },
+  "alex_219": {
+    "slot": 100,
+    "singer": "alex",
+    "source_work": "Dumas Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "classical_crossover",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Mercy in the Tower"
+  },
+  "alex_220": {
+    "slot": 219,
+    "singer": "alex",
+    "source_work": "Homer Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "alex_221": {
+    "slot": 67,
+    "singer": "alex",
+    "source_work": "The Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Pilgrim Songs"
+  },
+  "alex_222": {
+    "slot": 143,
+    "singer": "alex",
+    "source_work": "Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "folk",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Blood on the Sheets"
+  },
+  "alex_223": {
+    "slot": 87,
+    "singer": "alex",
+    "source_work": "Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Star-Crossed Lullaby"
+  },
+  "alex_224": {
+    "slot": 98,
+    "singer": "alex",
+    "source_work": "Baum Wizard of Oz",
+    "source_id": "en_wizard_oz",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "alex_225": {
+    "slot": 371,
+    "singer": "alex",
+    "source_work": "Shakespeare Sonnet 18",
+    "source_id": "en_sonnet18",
+    "style_key": "rock",
+    "origin": "literary_new"
+  },
+  "alex_226": {
+    "slot": 226,
+    "singer": "alex",
+    "source_work": "inspired by Dante's Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Steps in the Ash"
+  },
+  "alex_227": {
+    "slot": 5,
+    "singer": "alex",
+    "source_work": "Inspired by Homer's Iliad",
+    "source_id": "en_iliad",
+    "style_key": "synth",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Gods and Dust"
+  },
+  "alex_228": {
+    "slot": 313,
+    "singer": "alex",
+    "source_work": "Bronte Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "alex_229": {
+    "slot": 336,
+    "singer": "alex",
+    "source_work": "Inspired by Shakespeare's The Tempest",
+    "source_id": "en_tempest",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "alex_230": {
+    "slot": 38,
+    "singer": "alex",
+    "source_work": "Shakespeare Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Autumn Guilt"
+  },
+  "alex_231": {
+    "slot": 101,
+    "singer": "alex",
+    "source_work": "Frankenstein",
+    "source_id": "en_frank",
+    "style_key": "country",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "What I Built"
+  },
+  "alex_232": {
+    "slot": 99,
+    "singer": "alex",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "synth",
+    "origin": "literary_new"
+  },
+  "alex_233": {
+    "slot": 270,
+    "singer": "alex",
+    "source_work": "Paradise Lost",
+    "source_id": "en_paradise_lost",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "alex_234": {
+    "slot": 71,
+    "singer": "alex",
+    "source_work": "Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "alex_235": {
+    "slot": 372,
+    "singer": "alex",
+    "source_work": "Carroll Alice in Wonderland",
+    "source_id": "en_alice",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "alex_236": {
+    "slot": 260,
+    "singer": "alex",
+    "source_work": "Inspired by Pride and Prejudice",
+    "source_id": "en_pride",
+    "style_key": "folk",
+    "origin": "literary_new"
+  },
+  "alex_237": {
+    "slot": 389,
+    "singer": "alex",
+    "source_work": "Chaucer Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "acoustic",
+    "origin": "literary_new"
+  },
+  "alex_238": {
+    "slot": 458,
+    "singer": "alex",
+    "source_work": "Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Gales and Granite"
+  },
+  "alex_239": {
+    "slot": 58,
+    "singer": "alex",
+    "source_work": "inspired by Carroll Alice in Wonderland",
+    "source_id": "en_alice",
+    "style_key": "pop",
+    "origin": "literary_new"
+  },
+  "alex_240": {
+    "slot": 302,
+    "singer": "alex",
+    "source_work": "inspired by Homer Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "pop",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "October Sail"
+  },
+  "alex_241": {
+    "slot": 489,
+    "singer": "alex",
+    "source_work": "Shakespeare - Macbeth",
+    "source_id": "en_macbeth",
+    "style_key": "rnb",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Tomorrow's Crown"
+  },
+  "alex_242": {
+    "slot": 209,
+    "singer": "alex",
+    "source_work": "Inspired by Shakespeare's Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "gospel_soul",
+    "origin": "literary_new"
+  },
+  "alex_243": {
+    "slot": 377,
+    "singer": "alex",
+    "source_work": "Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Stars in Motion"
+  },
+  "alex_244": {
+    "slot": 290,
+    "singer": "alex",
+    "source_work": "Dante Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "metal_lite",
+    "origin": "literary_new"
+  },
+  "alex_245": {
+    "slot": 358,
+    "singer": "alex",
+    "source_work": "Moby-Dick",
+    "source_id": "en_moby",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "White Abyss"
+  },
+  "alex_246": {
+    "slot": 204,
+    "singer": "alex",
+    "source_work": "Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "alex_247": {
+    "slot": 183,
+    "singer": "alex",
+    "source_work": "Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "country",
+    "origin": "literary_new"
+  },
+  "alex_248": {
+    "slot": 6,
+    "singer": "alex",
+    "source_work": "Dante Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "classical_crossover",
+    "origin": "literary_new"
+  },
+  "alex_249": {
+    "slot": 70,
+    "singer": "alex",
+    "source_work": "Inspired by Shakespeare's Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Fractured Mirror"
+  },
+  "alex_250": {
+    "slot": 281,
+    "singer": "alex",
+    "source_work": "Inspired by Mark Twain's Huckleberry Finn",
+    "source_id": "en_huck",
+    "style_key": "waltz",
+    "origin": "literary_new"
+  },
+  "alex_251": {
+    "slot": 236,
+    "singer": "alex",
+    "source_work": "inspired by Charlotte Bronte's Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "alex_252": {
+    "slot": 393,
+    "singer": "alex",
+    "source_work": "inspired by Alexandre Dumas' The Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Thirteen Years Waltz"
+  },
+  "alex_253": {
+    "slot": 158,
+    "singer": "alex",
+    "source_work": "Inspired by Dante's Purgatorio",
+    "source_id": "en_dante_purgatorio",
+    "style_key": "waltz",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "Steps Toward Dawn"
+  },
+  "alex_254": {
+    "slot": 466,
+    "singer": "alex",
+    "source_work": "Inspired by Victor Hugo's Les Misérables",
+    "source_id": "en_lesmis_hugo",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": true,
+    "old_title": "Bread and Second Chances"
+  },
+  "alex_255": {
+    "slot": 355,
+    "singer": "alex",
+    "source_work": "Inspired by Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "hiphop_soft",
+    "origin": "literary_new"
+  },
+  "alex_256": {
+    "slot": 229,
+    "singer": "alex",
+    "source_work": "Inspired by Shakespeare Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "chinese_style",
+    "origin": "literary_new",
+    "rewrite_tries": 1,
+    "mood_rewritten": true,
+    "old_title": "Ghosts in the Mirror"
+  },
+  "alex_257": {
+    "slot": 185,
+    "singer": "alex",
+    "source_work": "Shakespeare - Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "blues",
+    "origin": "literary_new"
+  },
+  "alex_258": {
+    "slot": 474,
+    "singer": "alex",
+    "source_work": "Inspired by Bram Stoker's Dracula",
+    "source_id": "en_dracula",
+    "style_key": "acoustic",
+    "origin": "literary_new"
+  },
+  "alex_259": {
+    "slot": 286,
+    "singer": "alex",
+    "source_work": "Odyssey",
+    "source_id": "en_odyssey",
+    "style_key": "chamber",
+    "origin": "literary_new"
+  },
+  "alex_260": {
+    "slot": 10002,
+    "singer": "alex",
+    "source_work": "Dante Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_261": {
+    "slot": 10007,
+    "singer": "alex",
+    "source_work": "Beowulf",
+    "source_id": "en_beowulf",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_262": {
+    "slot": 10008,
+    "singer": "alex",
+    "source_work": "Chaucer Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_263": {
+    "slot": 10011,
+    "singer": "alex",
+    "source_work": "Hugo Les Miserables",
+    "source_id": "en_lesmis_hugo",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_264": {
+    "slot": 10031,
+    "singer": "alex",
+    "source_work": "Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_265": {
+    "slot": 10036,
+    "singer": "alex",
+    "source_work": "Paradise Lost",
+    "source_id": "en_paradise_lost",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_266": {
+    "slot": 10055,
+    "singer": "alex",
+    "source_work": "Homer Iliad",
+    "source_id": "en_iliad",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_267": {
+    "slot": 10056,
+    "singer": "alex",
+    "source_work": "Dante Inferno",
+    "source_id": "en_dante_inferno",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_268": {
+    "slot": 10064,
+    "singer": "alex",
+    "source_work": "Goethe Faust",
+    "source_id": "en_faust_goethe",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_269": {
+    "slot": 10071,
+    "singer": "alex",
+    "source_work": "Stoker Dracula",
+    "source_id": "en_dracula",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_270": {
+    "slot": 10067,
+    "singer": "alex",
+    "source_work": "Bronte Jane Eyre",
+    "source_id": "en_jane_eyre",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_271": {
+    "slot": 10096,
+    "singer": "alex",
+    "source_work": "Austen Pride and Prejudice",
+    "source_id": "en_pride",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_272": {
+    "slot": 10085,
+    "singer": "alex",
+    "source_work": "Dante Paradiso",
+    "source_id": "en_dante_paradiso",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_273": {
+    "slot": 10107,
+    "singer": "alex",
+    "source_work": "Shakespeare Sonnet 18",
+    "source_id": "en_sonnet18",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_274": {
+    "slot": 10109,
+    "singer": "alex",
+    "source_work": "Homer Iliad",
+    "source_id": "en_iliad",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_275": {
+    "slot": 10103,
+    "singer": "alex",
+    "source_work": "Shakespeare Hamlet",
+    "source_id": "en_hamlet",
+    "style_key": "electronic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_276": {
+    "slot": 10104,
+    "singer": "alex",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_277": {
+    "slot": 10120,
+    "singer": "alex",
+    "source_work": "Dumas Count of Monte Cristo (public domain)",
+    "source_id": "en_montecristo",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_278": {
+    "slot": 10124,
+    "singer": "alex",
+    "source_work": "Shelley Frankenstein (public domain)",
+    "source_id": "en_frank",
+    "style_key": "metal_lite",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_279": {
+    "slot": 10140,
+    "singer": "alex",
+    "source_work": "Virgil Aeneid",
+    "source_id": "en_aeneid",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_280": {
+    "slot": 10141,
+    "singer": "alex",
+    "source_work": "Ovid Metamorphoses",
+    "source_id": "en_metamorphoses",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_281": {
+    "slot": 10143,
+    "singer": "alex",
+    "source_work": "Chaucer Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_282": {
+    "slot": 10147,
+    "singer": "alex",
+    "source_work": "The Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "acoustic",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_283": {
+    "slot": 10155,
+    "singer": "alex",
+    "source_work": "Melville Moby-Dick",
+    "source_id": "en_moby",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_284": {
+    "slot": 10158,
+    "singer": "alex",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_285": {
+    "slot": 10170,
+    "singer": "alex",
+    "source_work": "Chaucer Canterbury Tales",
+    "source_id": "en_canterbury",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_286": {
+    "slot": 10174,
+    "singer": "alex",
+    "source_work": "Dumas Count of Monte Cristo",
+    "source_id": "en_montecristo",
+    "style_key": "rock",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_287": {
+    "slot": 10185,
+    "singer": "alex",
+    "source_work": "Shakespeare Romeo and Juliet",
+    "source_id": "en_romeo",
+    "style_key": "gospel_soul",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  },
+  "alex_288": {
+    "slot": 10188,
+    "singer": "alex",
+    "source_work": "Shakespeare Sonnet 18",
+    "source_id": "en_sonnet18",
+    "style_key": "blues",
+    "origin": "literary_new",
+    "mood_rewritten": false
+  }
+}

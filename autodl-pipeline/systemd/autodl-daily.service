@@ -1,0 +1,17 @@
+[Unit]
+Description=OpenDoremi daily AutoDL song pipeline orchestrator (script0)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/opendoremi-autodl-pipeline
+# 默认 dry-run：不会真实 create/power_on/power_off/发布/钉钉
+Environment=DRY_RUN=1
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=-/home/ubuntu/opendoremi-autodl-pipeline/secrets/env
+ExecStart=/usr/bin/python3 scripts/00_daily_orchestrator.py --config /home/ubuntu/opendoremi-autodl-pipeline/config.yaml --once
+Nice=10
+MemoryMax=200M
+# 不重启旧 Oracle；失败不连环重试抢卡

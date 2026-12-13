@@ -81,6 +81,17 @@ class AutoDLClient:
             body["start_command"] = start_command
         return self.request("POST", "/api/v1/dev/instance/pro/power_on", json_body=body)
 
+    def power_off(self, instance_uuid: str) -> Any:
+        """关机实例（释放 GPU / 停止按量计费的有卡运行）。
+
+        官方文档：https://www.autodl.com/docs/instance_pro_api/
+        POST /api/v1/dev/instance/pro/power_off
+        Body: {"instance_uuid": "pro-..."}
+        成功仅表示请求被接受；应用 GET status 确认已停止后再 release（本流水线默认只 power_off，不 release）。
+        """
+        body = {"instance_uuid": instance_uuid}
+        return self.request("POST", "/api/v1/dev/instance/pro/power_off", json_body=body)
+
     def status(self, instance_uuid: str) -> str:
         data = self.request("GET", "/api/v1/dev/instance/pro/status", params={"instance_uuid": instance_uuid})
         return str(data)
@@ -119,7 +130,41 @@ def build_create_body(cfg_autodl: dict[str, Any]) -> dict[str, Any]:
     return body
 
 
-def gpu_matches(alias: str | None, expected_substring: str = "3090") -> bool:
+def gpu_candidates(cfg_autodl: dict[str, Any]) -> list[dict[str, str]]:
+    """抢卡候选：优先 3090-48G，其次 4090-48G。配置 autodl.gpu_candidates 可覆盖。"""
+    raw = cfg_autodl.get("gpu_candidates")
+    out: list[dict[str, str]] = []
+    if isinstance(raw, list):
+        for item in raw:
+            if not isinstance(item, dict):
+                continue
+            spec = str(item.get("gpu_spec_uuid") or "").strip()
+            if not spec:
+                continue
+            out.append(
+                {
+                    "name": str(item.get("name") or spec),
+                    "gpu_spec_uuid": spec,
+                    "expected_gpu_substring": str(item.get("expected_gpu_substring") or "").strip(),
+                }
+            )
+    if out:
+        return out
+    spec = str(cfg_autodl.get("gpu_spec_uuid") or "").strip()
+    expected = str(cfg_autodl.get("expected_gpu_substring") or "3090").strip()
+    if spec:
+        return [{"name": spec, "gpu_spec_uuid": spec, "expected_gpu_substring": expected}]
+    return []
+
+
+def gpu_matches(alias: str | None, expected_substring: str | list[str] = "3090") -> bool:
     if not alias:
         return False
-    return expected_substring.lower() in alias.lower()
+    alias_l = alias.lower()
+    if isinstance(expected_substring, (list, tuple)):
+        needles = [str(x).strip().lower() for x in expected_substring if str(x).strip()]
+    else:
+        needles = [str(expected_substring).strip().lower()] if str(expected_substring).strip() else []
+    if not needles:
+        return False
+    return any(n in alias_l for n in needles)

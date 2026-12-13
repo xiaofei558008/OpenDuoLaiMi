@@ -1,0 +1,228 @@
+# Literary sources (inspiration only)
+
+Public-domain works informed themes only. Lyrics are original, cheerful, and new.
+No long passages copied. Mood rule: bright / happy / fun.
+
+## Chinese
+- Chu Ci - Jiu Ge
+- Climbing High by Du Fu
+- Dream of the Red Chamber
+- Inspired by Book of Songs
+- Inspired by Chu Ci Nine Songs
+- Inspired by Dream of the Red Chamber
+- Inspired by Dream of the Red Chamber - Baoyu and Daiyu arc
+- Inspired by Dream of the Red Chamber - Daiyu Buries Flowers
+- Inspired by Du Fu's Ascending the Heights
+- Inspired by Du Fu's Chun Wang
+- Inspired by Journey to the West
+- Inspired by Li Bai's 'Bring in the Wine'
+- Inspired by Li Bai's 'Hard Is the Road to Travel'
+- Inspired by Li Qingzhao's Sheng Sheng Man
+- Inspired by Peach Blossom Spring
+- Inspired by Romance of the Three Kingdoms - Zhuge Liang
+- Inspired by Su Shi's Ding Feng Bo
+- Inspired by Tao Yuanming's 'Peach Blossom Spring'
+- Inspired by The Peony Pavilion
+- Inspired by Wang Han Liangzhou Ci
+- Inspired by Wang Wei's Seeing Yuan Er Off to Anxi
+- Inspired by Wang Zhihuan's Ascending the Stork Tower
+- Inspired by Xin Qiji's 'Breaking the Array'
+- Inspired by classical Chinese essays on self-cultivation and study
+- Inspired by the Battle of Red Cliffs in Romance of the Three Kingdoms
+- Inspired by the Book of Songs - Jian Jia
+- Inspired by the Book of Songs - Moonrise
+- Inspired by the Nine Songs from Chu Ci
+- Inspired by 张继·枫桥夜泊
+- Inspired by 楚辞·离骚
+- Inspired by 水浒传·武松
+- Inspired by 红楼梦·黛玉葬花
+- Inspired by 苏轼·水调歌头
+- Inspired by 西游记·猪八戒
+- Inspired by 西游记·西天取经
+- Inspired by 诗经·关雎
+- Inspired by 诗经·桃夭
+- Inspired by 诗经·蒹葭
+- Journey to the West - Sun Wukong
+- Li Bai - Jiang Jin Jiu
+- Li Qingzhao - Sheng Sheng Man
+- Li Qingzhao - Yi Jian Mei
+- Romance of the Three Kingdoms
+- Romance of the Three Kingdoms - Peach Garden Oath
+- Su Shi - Chi Bi Fu
+- Su Shi - Ding Feng Bo
+- Su Shi - Former Rhyme on the Red Cliffs
+- Su Shi - Jiang Cheng Zi
+- Xin Qiji - Qing Yu An - Yuan Xi
+- Xixiang Ji
+- Yue Fei - Man Jiang Hong
+- inspired by Du Fu's Spring View
+- inspired by Journey to the West - Zhu Bajie
+- inspired by Li Bai's Quiet Night Thoughts
+- inspired by Liu Yong's Rain Bell
+- inspired by Xin Qiji's Pozhenzi
+- inspired by 庄子·逍遥游
+- inspired by 欧阳修·醉翁亭记
+- inspired by 牡丹亭
+- inspired by 红楼梦·王熙凤治家
+- 三国演义
+- 三国演义·曹操
+- 三国演义·桃园结义
+- 三国演义·赤壁之战
+- 乌衣巷
+- 刘禹锡 乌衣巷 (public domain)
+- 刘禹锡·乌衣巷
+- 古文观止
+- 古文观止名篇集合
+- 定风波
+- 岳飞·满江红
+- 庄子 逍遥游 (public domain)
+- 庄子·逍遥游
+- 张继·枫桥夜泊
+- 春望
+- 望岳
+- 李清照·一剪梅
+- 李清照·声声慢
+- 李白·将进酒
+- 李白·行路难
+- 李白·静夜思
+- 杜牧·清明
+- 杜甫·春望
+- 杜甫·望岳
+- 杜甫·登高
+- 枫桥夜泊
+- 柳永·雨霖铃
+- 楚辞·九歌
+- 楚辞·离骚
+- 欧阳修 醉翁亭记 (public domain)
+- 欧阳修·醉翁亭记
+- 水浒传
+- 水浒传·梁山聚义
+- 水浒传·武松
+- 水调歌头
+- 清明
+- 牡丹亭
+- 王之涣·登鹳雀楼
+- 王维·送元二使安西
+- 王翰·凉州词
+- 琵琶记
+- 琵琶记（公有领域）
+- 红楼梦
+- 红楼梦·宝黛爱情线
+- 红楼梦·王熙凤治家
+- 红楼梦·贾府盛衰
+- 红楼梦·黛玉葬花
+- 聊斋志异
+- 苏轼·定风波
+- 苏轼·水调歌头
+- 苏轼·江城子·乙卯正月二十日夜记梦
+- 苏轼·赤壁赋
+- 苏轼前身关联·但用唐诗刘禹锡乌衣巷
+- 范仲淹·岳阳楼记
+- 西厢记
+- 西游记
+- 西游记·孙悟空
+- 西游记·猪八戒
+- 西游记·西天取经
+- 诗经
+- 诗经·关雎
+- 诗经·月出
+- 诗经·桃夭
+- 诗经·蒹葭
+- 辛弃疾·破阵子
+- 辛弃疾·青玉案·元夕
+- 陶渊明·桃花源记
+- 静夜思
+
+## World classics (public-domain inspiration)
+
+- Aeneid
+- Alice in Wonderland
+- Austen Pride and Prejudice
+- Baum Wizard of Oz
+- Beowulf
+- Bronte Jane Eyre
+- Bronte Jane Eyre (public domain)
+- Bronte Wuthering Heights
+- Bronte Wuthering Heights (public domain)
+- Carroll Alice in Wonderland
+- Carroll Alice in Wonderland (public domain)
+- Chaucer Canterbury Tales
+- Dante Inferno
+- Dante Paradiso
+- Dante Purgatorio
+- Dracula
+- Dumas Count of Monte Cristo
+- Dumas Count of Monte Cristo (public domain)
+- Frankenstein
+- Goethe Faust
+- Hamlet
+- Homer - Iliad
+- Homer Iliad
+- Homer Odyssey
+- Hugo Les Miserables
+- Iliad
+- Inferno
+- Inspired by Beowulf
+- Inspired by Bram Stoker's Dracula
+- Inspired by Bronte Wuthering Heights
+- Inspired by Dante Paradiso
+- Inspired by Dante's Inferno
+- Inspired by Dante's Purgatorio
+- Inspired by Homer Iliad
+- Inspired by Homer's Iliad
+- Inspired by Homer's Odyssey
+- Inspired by Jane Austen's Pride and Prejudice
+- Inspired by Mark Twain's Huckleberry Finn
+- Inspired by Ovid Metamorphoses
+- Inspired by Pride and Prejudice
+- Inspired by Shakespeare Hamlet
+- Inspired by Shakespeare Macbeth
+- Inspired by Shakespeare Romeo and Juliet
+- Inspired by Shakespeare's Hamlet
+- Inspired by Shakespeare's Romeo and Juliet
+- Inspired by Shakespeare's Sonnet 18
+- Inspired by Shakespeare's The Tempest
+- Inspired by The Canterbury Tales
+- Inspired by Victor Hugo's Les Misérables
+- Jane Eyre
+- Les Misérables
+- Macbeth
+- Melville Moby-Dick
+- Metamorphoses
+- Milton Paradise Lost
+- Milton Paradise Lost themes
+- Moby-Dick
+- Odyssey
+- Ovid Metamorphoses
+- Paradise Lost
+- Pride and Prejudice
+- Purgatorio
+- Romeo and Juliet
+- Shakespeare - Macbeth
+- Shakespeare - Romeo and Juliet
+- Shakespeare Hamlet
+- Shakespeare Macbeth
+- Shakespeare Romeo and Juliet
+- Shakespeare Sonnet 18
+- Shakespeare Sonnet 18 themes
+- Shakespeare The Tempest
+- Shelley Frankenstein
+- Shelley Frankenstein (public domain)
+- Stoker Dracula
+- Stoker Dracula (public domain)
+- The Canterbury Tales
+- The Count of Monte Cristo
+- Twain Huckleberry Finn
+- Virgil Aeneid
+- Wuthering Heights
+- inspired by Alexandre Dumas' The Count of Monte Cristo
+- inspired by Baum's The Wizard of Oz
+- inspired by Carroll Alice in Wonderland
+- inspired by Charlotte Bronte's Jane Eyre
+- inspired by Dante's Purgatorio
+- inspired by Dumas' The Count of Monte Cristo
+- inspired by Homer Odyssey
+- inspired by Homer's Odyssey
+- inspired by Stoker's Dracula
+
+Prepared: 500 jobs on 2026-12-12 (Asia/Shanghai). Mood-rewritten: 137.
