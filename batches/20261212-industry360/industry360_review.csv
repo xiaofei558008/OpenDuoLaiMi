@@ -1,0 +1,361 @@
+id,singer,industry_zh,industry_en,title,language,category
+alex_601,alex,农民,Farmer,Golden Row Morning,en,agriculture
+alex_602,alex,陶艺师,Potter,Clay Rising Kindly,en,arts
+alex_603,alex,化妆师,Makeup Artist,Lashes Lift The Mood,en,beauty
+alex_604,alex,人力资源,HR Specialist,First Day Softening,en,business
+alex_605,alex,教师,Teacher,Chalk Dust Glow,en,education
+alex_606,alex,新能源工程师,Renewable Energy Engineer,Renewable Rhythm,en,energy
+alex_607,alex,土木工程师,Civil Engineer,Civil In Color,en,engineering
+alex_608,alex,时装设计师,Fashion Designer,Fashion Designer Morning,en,fashion
+alex_609,alex,银行柜员,Bank Teller,Neat Trust Stacks,en,finance
+alex_610,alex,烘焙师,Baker,Warm Loaf Sunrise,en,food
+alex_611,alex,酒店前台,Hotel Receptionist,Welcome Drink Sun,en,hospitality
+alex_612,alex,仓库管理员,Warehouse Keeper,Aisles Of Morning Light,en,logistics
+alex_613,alex,印刷工,Printer,Bright Printer Day,en,manufacturing
+alex_614,alex,兽医,Veterinarian,Tails Tapping Thanks,en,medicine
+alex_615,alex,消防员,Firefighter,Through The Heat,en,public
+alex_616,alex,店员,Retail Clerk,Sunny Retail Hours,en,retail
+alex_617,alex,气象预报员,Meteorologist,Umbrella High Five,en,science
+alex_618,alex,客服专员,Call Center Agent,Password Tastes Like Freedom,en,service
+alex_619,alex,运动员,Athlete,Athlete On Purpose,en,sports
+alex_620,alex,软件工程师,Software Engineer,Green Lights Tonight,en,tech
+alex_621,alex,木匠,Carpenter,Pine And New Rooms,en,trades
+alex_622,alex,卡车司机,Truck Driver,Highway Dawn Mirror,en,transport
+alex_623,alex,稻农,Rice Farmer,Rice On Purpose,en,agriculture
+alex_624,alex,摄影师,Photographer,Golden Hour Truth,en,arts
+alex_625,alex,发型师,Hairstylist,Standing Taller Leaving,en,beauty
+alex_626,alex,招聘专员,Recruiter,Recruiter Rhythm,en,business
+alex_627,alex,幼师,Kindergarten Teacher,Glitter Survives,en,education
+alex_628,alex,电力调度员,Power Grid Dispatcher,The Power Glow,en,energy
+alex_629,alex,建筑师,Architect,Light As Material,en,engineering
+alex_630,alex,模特,Model,Sunny Model Hours,en,fashion
+alex_631,alex,会计,Accountant,Month-End Finish Line,en,finance
+alex_632,alex,咖啡师,Barista,First Cup Bright,en,food
+alex_633,alex,客房服务员,Housekeeper,Housekeeper Morning,en,hospitality
+alex_634,alex,快递员,Courier,Doorbell Thank You,en,logistics
+alex_635,alex,工厂工人,Factory Worker,Sunny Factory Hours,en,manufacturing
+alex_636,alex,护士,Nurse,Soft Steps Soft Light,en,medicine
+alex_637,alex,警察,Police Officer,Bright Police Day,en,public
+alex_638,alex,收银员,Cashier,Cashier On Purpose,en,retail
+alex_639,alex,天文学家,Astronomer,The Astronomer Glow,en,science
+alex_640,alex,技术支持专员,Help Desk Agent,Help Desk Agent Morning,en,service
+alex_641,alex,健身教练,Fitness Trainer,Fitness Trainer Morning,en,sports
+alex_642,alex,前端开发,Frontend Developer,Happy Frontend Light,en,tech
+alex_643,alex,电工,Electrician,First Lamp On,en,trades
+alex_644,alex,公交司机,Bus Driver,Route In The Muscle,en,transport
+alex_645,alex,果农,Orchardist,Orchardist In Color,en,agriculture
+alex_646,alex,摄像师,Videographer,Videographer Morning,en,arts
+alex_647,alex,美甲师,Nail Technician,Tiny Florals On Pinky,en,beauty
+alex_648,alex,市场专员,Marketer,Marketer In Color,en,business
+alex_649,alex,家教,Tutor,Happy Tutor Light,en,education
+alex_650,alex,光伏安装工,Solar Installer,Panels Drinking Noon,en,energy
+alex_651,alex,结构工程师,Structural Engineer,Sunny Structural Hours,en,engineering
+alex_652,alex,造型师,Stylist,Bright Stylist Day,en,fashion
+alex_653,alex,审计师,Auditor,Auditor Morning,en,finance
+alex_654,alex,厨师,Chef,Ticket Window Pride,en,food
+alex_655,alex,礼宾,Concierge,Concierge On Purpose,en,hospitality
+alex_656,alex,外卖骑手,Delivery Rider,Soup Still Steaming,en,logistics
+alex_657,alex,数控操作工,CNC Operator,Chips Like Silver Ribbon,en,manufacturing
+alex_658,alex,医生,Doctor,Listening For Hope,en,medicine
+alex_659,alex,急救医护,Paramedic,Vitals Climbing Back,en,public
+alex_660,alex,店主,Shop Owner,Bright Shop Day,en,retail
+alex_661,alex,生物学家,Biologist,Bright Biologist Day,en,science
+alex_662,alex,前台接待,Office Receptionist,Bright Office Day,en,service
+alex_663,alex,瑜伽教练,Yoga Instructor,Breath Braids The Room,en,sports
+alex_664,alex,后端开发,Backend Developer,Happy Backend Light,en,tech
+alex_665,alex,水管工,Plumber,Water Learns Manners,en,trades
+alex_666,alex,出租车司机,Taxi Driver,Sunny Taxi Hours,en,transport
+alex_667,alex,养蜂人,Beekeeper,Jars Of Summer,en,agriculture
+alex_668,alex,剪辑师,Film Editor,Happy Film Light,en,arts
+alex_669,alex,美容师,Esthetician,Sunny Esthetician Hours,en,beauty
+alex_670,alex,销售,Salesperson,Salesperson Morning,en,business
+alex_671,alex,大学教授,Professor,Professor In Color,en,education
+alex_672,alex,风电运维,Wind Turbine Tech,Nacelle View,en,energy
+kelly_601,kelly,测量员,Surveyor,Measuring Sunshine,en,engineering
+kelly_602,kelly,理财顾问,Financial Advisor,Bright Financial Day,en,finance
+kelly_603,kelly,面点师,Pastry Chef,Pastry Chef Morning,en,food
+kelly_604,kelly,导游,Tour Guide,History In Comfortable Shoes,en,hospitality
+kelly_605,kelly,调度员,Dispatcher,Dispatcher On Purpose,en,logistics
+kelly_606,kelly,装配工,Assembler,Happy Assembler Light,en,manufacturing
+kelly_607,kelly,药师,Pharmacist,Pills Like Tidy Planets,en,medicine
+kelly_608,kelly,军人,Soldier,The Soldier Glow,en,public
+kelly_609,kelly,超市理货员,Supermarket Stock Clerk,Supermarket In Color,en,retail
+kelly_610,kelly,化学家,Chemist,Chemist Rhythm,en,science
+kelly_611,kelly,保洁员,Cleaner,The Cleaner Glow,en,service
+kelly_612,kelly,游泳教练,Swim Coach,Swim Rhythm,en,sports
+kelly_613,kelly,数据分析师,Data Analyst,Trendline Learning Manners,en,tech
+kelly_614,kelly,焊工,Welder,Beads Neat As Handwriting,en,trades
+kelly_615,kelly,列车长,Train Conductor,Happy Train Light,en,transport
+kelly_616,kelly,渔民,Fisher,Sunny Fisher Hours,en,agriculture
+kelly_617,kelly,动画师,Animator,Blink Sells The Soul,en,arts
+kelly_618,kelly,理发师,Barber,Bay Rum Morning,en,beauty
+kelly_619,kelly,公关专员,PR Specialist,The PR Glow,en,business
+kelly_620,kelly,体育教练,Sports Coach,Timeout Rewrites Courage,en,education
+kelly_621,kelly,石油工人,Oil Worker,Oil Rhythm,en,energy
+kelly_622,kelly,室内设计师,Interior Designer,Bright Interior Day,en,engineering
+kelly_623,kelly,保险顾问,Insurance Agent,Storm Plan Ready,en,finance
+kelly_624,kelly,肉铺师傅,Butcher,Butcher Rhythm,en,food
+kelly_625,kelly,旅行顾问,Travel Agent,Bright Travel Day,en,hospitality
+kelly_626,kelly,物流规划师,Logistics Planner,Logistics Planner Morning,en,logistics
+kelly_627,kelly,质检员,QA Inspector,QA Inspector Morning,en,manufacturing
+kelly_628,kelly,牙医,Dentist,Mint And Comeback Smiles,en,medicine
+kelly_629,kelly,海巡队员,Coast Guard,Bright Coast Day,en,public
+kelly_630,kelly,眼镜配制,Optician,Optician On Purpose,en,retail
+kelly_631,kelly,物理学家,Physicist,Physicist Morning,en,science
+kelly_632,kelly,擦窗工,Window Cleaner,Sunny Window Hours,en,service
+kelly_633,kelly,裁判,Referee,Happy Referee Light,en,sports
+kelly_634,kelly,数据科学家,Data Scientist,Data On Purpose,en,tech
+kelly_635,kelly,泥瓦工,Mason,Wall Rising Plumb,en,trades
+kelly_636,kelly,飞行员,Pilot,Above The Weather,en,transport
+kelly_637,kelly,牧民,Herder,The Herder Glow,en,agriculture
+kelly_638,kelly,插画师,Illustrator,Illustrator Rhythm,en,arts
+kelly_639,kelly,管理咨询顾问,Management Consultant,Management In Color,en,business
+kelly_640,kelly,音乐老师,Music Teacher,Bright Music Day,en,education
+kelly_641,kelly,矿工,Miner,Miner In Color,en,energy
+kelly_642,kelly,景观设计师,Landscape Architect,Sunny Landscape Hours,en,engineering
+kelly_643,kelly,精算师,Actuary,Sunny Actuary Hours,en,finance
+kelly_644,kelly,鱼贩,Fishmonger,The Fishmonger Glow,en,food
+kelly_645,kelly,服务员,Waiter,Bright Waiter Day,en,hospitality
+kelly_646,kelly,港口工人,Port Worker,Happy Port Light,en,logistics
+kelly_647,kelly,包装工,Packer,Happy Packer Light,en,manufacturing
+kelly_648,kelly,理疗师,Physiotherapist,Stairs Ordinary Again,en,medicine
+kelly_649,kelly,海关关员,Customs Officer,Stamps Snap Like Applause,en,public
+kelly_650,kelly,地质学家,Geologist,Geologist Rhythm,en,science
+kelly_651,kelly,灭虫员,Pest Control Operator,Pest Rhythm,en,service
+kelly_652,kelly,电竞选手,Esports Player,Clean Ace Lights Chat,en,sports
+kelly_653,kelly,机器学习工程师,ML Engineer,ML Rhythm,en,tech
+kelly_654,kelly,油漆工,House Painter,Happy House Light,en,trades
+kelly_655,kelly,空乘,Flight Attendant,Cabin Full Of Care,en,transport
+kelly_656,kelly,奶农,Dairy Farmer,Dairy Rhythm,en,agriculture
+kelly_657,kelly,平面设计师,Graphic Designer,Happy Graphic Light,en,arts
+kelly_658,kelly,翻译,Translator,The Translator Glow,en,business
+kelly_659,kelly,美术老师,Art Teacher,The Art Glow,en,education
+kelly_660,kelly,自来水工人,Water Utility Worker,Bright Water Day,en,energy
+kelly_661,kelly,电气工程师,Electrical Engineer,Sunny Electrical Hours,en,engineering
+kelly_662,kelly,交易员,Trader,The Trader Glow,en,finance
+kelly_663,kelly,水果摊主,Fruit Vendor,Fruit On Purpose,en,food
+kelly_664,kelly,调酒师,Bartender,Bartender On Purpose,en,hospitality
+kelly_665,kelly,邮递员,Postal Carrier,The Postal Glow,en,logistics
+kelly_666,kelly,纺织工,Textile Worker,Textile Worker Morning,en,manufacturing
+kelly_667,kelly,助产士,Midwife,First Cry Rewrites Air,en,medicine
+kelly_668,kelly,交警,Traffic Police,The Traffic Glow,en,public
+kelly_669,kelly,考古学家,Archaeologist,Archaeologist Rhythm,en,science
+kelly_670,kelly,万能修理工,Handyman,Handyman Morning,en,service
+kelly_671,kelly,攀岩教练,Climbing Coach,Happy Climbing Light,en,sports
+kelly_672,kelly,运维工程师,DevOps Engineer,Sunny DevOps Hours,en,tech
+leo_601,leo,屋顶工,Roofer,屋脊上的晴天,zh,trades
+leo_602,leo,船长,Ship Captain,穿越到港湾,zh,transport
+leo_603,leo,花艺师,Florist,花桶在聊天,zh,agriculture
+leo_604,leo,音乐人,Musician,副歌落进胸口,zh,arts
+leo_605,leo,口译员,Interpreter,语言顺畅谈,zh,business
+leo_606,leo,驾校教练,Driving Instructor,方向盘交接,zh,education
+leo_607,leo,燃气检修工,Gas Technician,阀门旁的安心,zh,energy
+leo_608,leo,机械工程师,Mechanical Engineer,运动成可靠,zh,engineering
+leo_609,leo,房产经纪人,Real Estate Agent,钥匙在阳光里交接,zh,finance
+leo_610,leo,小吃摊主,Street Food Vendor,街头热乎味,zh,food
+leo_611,leo,酒店经理,Hotel Manager,酒店暖运行,zh,hospitality
+leo_612,leo,分拣员,Mail Sorter,信件找对路,zh,logistics
+leo_613,leo,印染工,Dyer,布料穿上色,zh,manufacturing
+leo_614,leo,急救员,EMT,稳稳接住你,zh,medicine
+leo_615,leo,社区工作者,Community Worker,邻里事办妥,zh,public
+leo_616,leo,生态学家,Ecologist,守护那平衡,zh,science
+leo_617,leo,搬家工人,Mover,新地址学会说话,zh,service
+leo_618,leo,武术教练,Martial Arts Coach,力与礼合一,zh,sports
+leo_619,leo,测试工程师,QA Engineer,问题先拦住,zh,tech
+leo_620,leo,瓷砖工,Tiler,瓷砖上的日光,zh,trades
+leo_621,leo,水手,Sailor,港灯练习欢迎,zh,transport
+leo_622,leo,园丁,Gardener,绿意慢慢长,zh,agriculture
+leo_623,leo,歌手,Singer,唱进心里去,zh,arts
+leo_624,leo,行政秘书,Secretary,日子有序转,zh,business
+leo_625,leo,图书管理员,Librarian,书页间的亮,zh,education
+leo_626,leo,核电运维,Nuclear Plant Tech,严谨守能量,zh,energy
+leo_627,leo,化工工程师,Chemical Engineer,反应成安全,zh,engineering
+leo_628,leo,冰激凌师,Ice Cream Maker,一勺夏天,zh,food
+leo_629,leo,SPA理疗师,Spa Therapist,疲惫揉成轻,zh,hospitality
+leo_630,leo,炼钢工人,Steelworker,炼成脊梁,zh,manufacturing
+leo_631,leo,影像技师,Radiologic Technologist,阴影被轻轻叫出名字,zh,medicine
+leo_632,leo,社工,Social Worker,再多一个办法,zh,public
+leo_633,leo,海洋学家,Oceanographer,听懂大海语,zh,science
+leo_634,leo,家电维修,Appliance Repair Tech,家电再乖乖,zh,service
+leo_635,leo,滑雪教练,Ski Instructor,雪上画弧线,zh,sports
+leo_636,leo,产品经理,Product Manager,发布清单全绿,zh,tech
+leo_637,leo,锁匠,Locksmith,钥匙交回你,zh,trades
+leo_638,leo,地铁司机,Subway Driver,隧道灯一串,zh,transport
+leo_639,leo,树艺师,Arborist,树冠里的风,zh,agriculture
+leo_640,leo,舞蹈演员,Dancer,身体画流动,zh,arts
+leo_641,leo,行政专员,Office Admin,琐事打理妥,zh,business
+leo_642,leo,校长,School Principal,撑起一片晴,zh,education
+leo_643,leo,环境工程师,Environmental Engineer,水离开时更清,zh,engineering
+leo_644,leo,巧克力师,Chocolatier,可可小心意,zh,food
+leo_645,leo,模具工,Toolmaker,想法进精确,zh,manufacturing
+leo_646,leo,检验技师,Lab Technician,数字里的安心,zh,medicine
+leo_647,leo,公务员,Civil Servant,真的能办事的窗口,zh,public
+leo_648,leo,植物学家,Botanist,叶子有名字,zh,science
+leo_649,leo,手机维修,Phone Repair Tech,碎屏再能亮,zh,service
+leo_650,leo,高尔夫教练,Golf Coach,挥杆练得准,zh,sports
+leo_651,leo,用户体验设计师,UX Designer,少点三次就好,zh,tech
+leo_652,leo,玻璃工,Glazier,阳光请进门,zh,trades
+leo_653,leo,机场地勤,Airport Ground Crew,平安起又落,zh,transport
+leo_654,leo,酿酒农,Winemaker,阳光装进瓶,zh,agriculture
+leo_655,leo,演员,Actor,追光里的灰尘,zh,arts
+leo_656,leo,项目经理,Project Manager,推到完成去,zh,business
+leo_657,leo,档案管理员,Archivist,记忆安放久,zh,education
+leo_658,leo,茶艺师,Tea Master,一盏清欢,zh,food
+leo_659,leo,注塑工,Injection Molder,颗粒变有用,zh,manufacturing
+leo_660,leo,验光师,Optometrist,世界找回边缘,zh,medicine
+leo_661,leo,法官,Judge,公正不靠表演,zh,public
+leo_662,leo,动物学家,Zoologist,动物世界规,zh,science
+leo_663,leo,相机维修,Camera Repair Tech,快门再抓瞬,zh,service
+leo_664,leo,界面设计师,UI Designer,按钮想被按下,zh,tech
+leo_665,leo,暖通技师,HVAC Technician,四季刚刚好,zh,trades
+leo_666,leo,温室管理员,Greenhouse Keeper,四季都新鲜,zh,agriculture
+leo_667,leo,导演,Director,拧成一部戏,zh,arts
+leo_668,leo,创业者,Entrepreneur,点子变可走,zh,business
+leo_669,leo,哲学教师,Philosophy Teacher,问题想更深,zh,education
+leo_670,leo,侍酒师,Sommelier,杯中小旅行,zh,food
+leo_671,leo,电子装配工,Electronics Assembler,芯片醒过来,zh,manufacturing
+leo_672,leo,营养师,Nutritionist,吃出好气色,zh,medicine
+mandy_601,mandy,律师,Lawyer,条文里的暖光,zh,public
+mandy_602,mandy,制图员,Cartographer,世界画成图,zh,science
+mandy_603,mandy,修表师傅,Watch Repairer,时间准准走,zh,service
+mandy_604,mandy,网络安全工程师,Cybersecurity Engineer,数字守门人,zh,tech
+mandy_605,mandy,汽修技师,Auto Mechanic,引擎找回老歌,zh,trades
+mandy_606,mandy,育种员,Seed Breeder,更好种子交,zh,agriculture
+mandy_607,mandy,编剧,Screenwriter,故事有心跳,zh,arts
+mandy_608,mandy,自由职业者,Freelancer,灵活成品牌,zh,business
+mandy_609,mandy,特殊教育老师,Special Ed Teacher,合身的方法,zh,education
+mandy_610,mandy,酿酒师,Brewer,气泡里的耐心,zh,food
+mandy_611,mandy,心理咨询师,Counselor,沉默也在帮忙,zh,medicine
+mandy_612,mandy,公证员,Notary,约定有凭据,zh,public
+mandy_613,mandy,统计师,Statistician,数字讲现实,zh,science
+mandy_614,mandy,配钥匙,Key Cutter,新钥开旧烦,zh,service
+mandy_615,mandy,网络管理员,Network Administrator,连接不断线,zh,tech
+mandy_616,mandy,自行车修理工,Bike Mechanic,两轮再轻快,zh,trades
+mandy_617,mandy,灌溉技师,Irrigation Tech,垄地喝够水,zh,agriculture
+mandy_618,mandy,诗人,Poet,日常炼成句,zh,arts
+mandy_619,mandy,可持续发展专员,Sustainability Officer,绿色写决策,zh,business
+mandy_620,mandy,盲文制作,Braille Transcriber,文字可触摸,zh,education
+mandy_621,mandy,菜市场摊主,Market Stall Owner,鲜送到手里,zh,food
+mandy_622,mandy,言语治疗师,Speech Therapist,声音变清晰,zh,medicine
+mandy_623,mandy,城市规划师,Urban Planner,城市未来路,zh,public
+mandy_624,mandy,经济学家,Economist,看清成本益,zh,science
+mandy_625,mandy,干洗店员,Dry Cleaner,衣服整整齐,zh,service
+mandy_626,mandy,系统管理员,System Administrator,地基打得牢,zh,tech
+mandy_627,mandy,家具木工,Furniture Maker,坐卧都舒服,zh,trades
+mandy_628,mandy,植保员,Pest Control Tech,庄稼少侵扰,zh,agriculture
+mandy_629,mandy,小说家,Novelist,造一座可读城,zh,arts
+mandy_630,mandy,循环经济专员,Circular Economy Specialist,废料也在发光,zh,business
+mandy_631,mandy,书法老师,Calligraphy Teacher,字写得端正,zh,education
+mandy_632,mandy,拉面师傅,Noodle Maker,热汤暖整街,zh,food
+mandy_633,mandy,作业治疗师,Occupational Therapist,日常再顺手,zh,medicine
+mandy_634,mandy,环卫工人,Sanitation Worker,黎明前的干净,zh,public
+mandy_635,mandy,历史学家,Historian,日记打开街名,zh,science
+mandy_636,mandy,洗衣工,Laundry Worker,干净回日常,zh,service
+mandy_637,mandy,游戏开发,Game Developer,快乐可游玩,zh,tech
+mandy_638,mandy,软包师傅,Upholsterer,旧沙发新温柔,zh,trades
+mandy_639,mandy,水产养殖员,Aquaculture Farmer,水面养成丰,zh,agriculture
+mandy_640,mandy,记者,Journalist,给公众一扇窗,zh,arts
+mandy_641,mandy,棋类教练,Chess Coach,思考成布局,zh,education
+mandy_642,mandy,饺子师傅,Dumpling Maker,团圆捏进褶,zh,food
+mandy_643,mandy,临床营养师,Clinical Dietitian,盘子涂上目标色,zh,medicine
+mandy_644,mandy,垃圾分类员,Waste Sorter,废弃变再用,zh,public
+mandy_645,mandy,语言学家,Linguist,词语把门打开,zh,science
+mandy_646,mandy,熨烫工,Ironer,褶皱抚平了,zh,service
+mandy_647,mandy,移动应用开发,App Developer,便利进口袋,zh,tech
+mandy_648,mandy,鞋匠,Shoemaker,鞋底去新里程,zh,trades
+mandy_649,mandy,食用菌栽培,Mushroom Grower,暗处培鲜香,zh,agriculture
+mandy_650,mandy,新闻主播,News Anchor,稳稳告诉你,zh,arts
+mandy_651,mandy,辩论教练,Debate Coach,观点说清楚,zh,education
+mandy_652,mandy,烧烤师傅,BBQ Chef,烟火成欢聚,zh,food
+mandy_653,mandy,公卫人员,Public Health Worker,健康防线筑,zh,medicine
+mandy_654,mandy,公园管理员,Park Ranger,绿意好好处,zh,public
+mandy_655,mandy,人类学家,Anthropologist,走近那日常,zh,science
+mandy_656,mandy,擦鞋匠,Shoe Shiner,旧鞋再有神,zh,service
+mandy_657,mandy,云计算工程师,Cloud Engineer,算力像水电,zh,tech
+mandy_658,mandy,裁缝,Tailor,合身就是自信,zh,trades
+mandy_659,mandy,花卉批发,Flower Wholesaler,花市清晨到,zh,agriculture
+mandy_660,mandy,电台主持,Radio Host,电波陪一段,zh,arts
+mandy_661,mandy,科学老师,Science Teacher,好奇变动手,zh,education
+mandy_662,mandy,寿司师傅,Sushi Chef,鲜握成一口,zh,food
+mandy_663,mandy,流行病学家,Epidemiologist,看清传播路,zh,medicine
+mandy_664,mandy,救生员,Lifeguard,泳道线在晃,zh,public
+mandy_665,mandy,社会学家,Sociologist,看见结构人,zh,science
+mandy_666,mandy,修伞师傅,Umbrella Repairer,伞再挡一次,zh,service
+mandy_667,mandy,数据库管理员,Database Administrator,数据放妥妥,zh,tech
+mandy_668,mandy,缝纫工,Seamstress,蒸汽抚平皱,zh,trades
+mandy_669,mandy,绿化工人,Landscaper,马路旁补绿,zh,agriculture
+mandy_670,mandy,播客主播,Podcast Host,波形像天际线,zh,arts
+mandy_671,mandy,数学老师,Math Teacher,抽象变通途,zh,education
+mandy_672,mandy,披萨师傅,Pizza Maker,圆形快乐来,zh,food
+summer_601,summer,遗传咨询师,Genetic Counselor,读懂基因信,zh,medicine
+summer_602,summer,保安,Security Guard,收工清单的平静,zh,public
+summer_603,summer,轮椅技师,Wheelchair Tech,辅助更合身,zh,service
+summer_604,summer,IT支持,IT Support,卡顿变畅通,zh,tech
+summer_605,summer,绣娘,Embroiderer,布上开出花,zh,trades
+summer_606,summer,植树员,Tree Planter,种下明阴凉,zh,agriculture
+summer_607,summer,内容创作者,Content Creator,灵感分给你,zh,arts
+summer_608,summer,语文老师,Language Teacher,语言美打开,zh,education
+summer_609,summer,裱花师,Cake Decorator,祝福写奶油,zh,food
+summer_610,summer,外科医生,Surgeon,精密里守护,zh,medicine
+summer_611,summer,志愿者,Volunteer,爱心变可见,zh,public
+summer_612,summer,手语翻译,Sign Language Interpreter,无声也顺畅,zh,service
+summer_613,summer,人工智能研究员,AI Researcher,机器更懂人,zh,tech
+summer_614,summer,铁匠,Blacksmith,火花像小星星,zh,trades
+summer_615,summer,玩具设计师,Toy Designer,快乐成手形,zh,arts
+summer_616,summer,英语老师,English Teacher,开口变自信,zh,education
+summer_617,summer,果汁吧调配,Juice Bar Maker,鲜榨唤醒力,zh,food
+summer_618,summer,麻醉医生,Anesthesiologist,疼痛安静下,zh,medicine
+summer_619,summer,公益机构职员,NGO Worker,善意可持续,zh,public
+summer_620,summer,无人机飞手,Drone Pilot,空中看得清,zh,tech
+summer_621,summer,珠宝匠,Jeweler,细小心意闪,zh,trades
+summer_622,summer,游戏策划,Game Designer,好玩成关卡,zh,arts
+summer_623,summer,历史老师,History Teacher,过去连今天,zh,education
+summer_624,summer,儿科医生,Pediatrician,不安化成笑,zh,medicine
+summer_625,summer,红十字会工作人员,Red Cross Worker,需要处出现,zh,public
+summer_626,summer,机器人工程师,Robotics Engineer,机器学会帮,zh,tech
+summer_627,summer,钟表匠,Watchmaker,精确的心跳,zh,trades
+summer_628,summer,漫画家,Comic Artist,格子装故事,zh,arts
+summer_629,summer,地理老师,Geography Teacher,认识脚世界,zh,education
+summer_630,summer,眼科医生,Ophthalmologist,世界再清晰,zh,medicine
+summer_631,summer,殡葬服务,Funeral Director,庄重送别行,zh,public
+summer_632,summer,物联网工程师,IoT Engineer,设备连聪明,zh,tech
+summer_633,summer,皮具工匠,Leatherworker,皮革成耐美,zh,trades
+summer_634,summer,书法家,Calligrapher,笔画走气韵,zh,arts
+summer_635,summer,体育老师,PE Teacher,操场上的阳光,zh,education
+summer_636,summer,皮肤科医生,Dermatologist,困扰轻轻解,zh,medicine
+summer_637,summer,公墓管理员,Cemetery Keeper,思念有静地,zh,public
+summer_638,summer,区块链工程师,Blockchain Engineer,信任写进码,zh,tech
+summer_639,summer,雕塑家,Sculptor,石头让出肩膀,zh,arts
+summer_640,summer,心内科医生,Cardiologist,守护心跳奏,zh,medicine
+summer_641,summer,XR开发者,XR Developer,虚拟可走进,zh,tech
+summer_642,summer,陶艺创作者,Ceramic Artist,触感烧进器,zh,arts
+summer_643,summer,骨科医生,Orthopedist,重新走得稳,zh,medicine
+summer_644,summer,科技伦理顾问,Tech Ethics Advisor,创新负责任,zh,tech
+summer_645,summer,吹玻璃师,Glassblower,玻璃变成星球,zh,arts
+summer_646,summer,临床药师,Clinical Pharmacist,用药更安全,zh,medicine
+summer_647,summer,无障碍设计师,Accessibility Designer,人人能顺利,zh,tech
+summer_648,summer,乐器制作师,Instrument Maker,木头会唱歌,zh,arts
+summer_649,summer,放疗技师,Radiation Therapist,精确对抗病,zh,medicine
+summer_650,summer,文物修复师,Art Restorer,岁月损伤修,zh,arts
+summer_651,summer,透析护士,Dialysis Nurse,陪过每次疗,zh,medicine
+summer_652,summer,博物馆策展人,Museum Curator,展品遇观众,zh,arts
+summer_653,summer,接种护士,Vaccination Nurse,预防扎进臂,zh,medicine
+summer_654,summer,字幕员,Captioner,声音写成字,zh,arts
+summer_655,summer,校医,School Nurse,校园小健康,zh,medicine
+summer_656,summer,配音演员,Voice Actor,声音注生命,zh,arts
+summer_657,summer,口腔卫生员,Dental Hygienist,牙齿亮长久,zh,medicine
+summer_658,summer,音响师,Sound Engineer,好听送到耳,zh,arts
+summer_659,summer,助听器验配,Hearing Aid Specialist,声音重新回,zh,medicine
+summer_660,summer,灯光师,Lighting Technician,光给台画情,zh,arts
+summer_661,summer,假肢矫形师,Prosthetist,步伐再稳落,zh,medicine
+summer_662,summer,舞台工作人员,Stagehand,看不见的工作收获喝彩,zh,arts
+summer_663,summer,道具师,Prop Master,细节说圆故事,zh,arts
+summer_664,summer,服装师,Costume Designer,衣服帮站稳,zh,arts
+summer_665,summer,特效化妆,SFX Makeup Artist,想象贴成真,zh,arts
+summer_666,summer,3D建模师,3D Modeler,想象建成体,zh,arts
+summer_667,summer,视效师,VFX Artist,画面加不可思,zh,arts
+summer_668,summer,调色师,Colorist,情绪用色说,zh,arts
+summer_669,summer,母带工程师,Mastering Engineer,各处都好听,zh,arts
+summer_670,summer,音乐制作人,Music Producer,灵感成完整,zh,arts
+summer_671,summer,DJ,DJ,低音抱住肋骨,zh,arts
+summer_672,summer,街头艺人,Street Performer,广场变舞台,zh,arts

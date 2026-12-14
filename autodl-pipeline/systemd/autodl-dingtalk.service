@@ -1,0 +1,14 @@
+[Unit]
+Description=OpenDoremi AutoDL progress DingTalk report (script6)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/opendoremi-autodl-pipeline
+Environment=DRY_RUN=1
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=-/home/ubuntu/opendoremi-autodl-pipeline/secrets/env
+ExecStart=/usr/bin/python3 scripts/06_dingtalk_progress.py --config /home/ubuntu/opendoremi-autodl-pipeline/config.yaml
+Nice=10
+MemoryMax=120M

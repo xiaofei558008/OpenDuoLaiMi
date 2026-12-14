@@ -1,0 +1,217 @@
+===== leo_242 | 雨后残灯 | zh | chamber pop, 92 bpm, F major, cello, viola, muted piano, brushes, warm clear male vocal, mandarin
+# judge: Ghostly romance, fleeting dreams, separation by life/death, lingering sorrow and remnants after loss.
+[intro] 夜雨敲窗后
+[verse] 书生独坐青灯下
+窗外柳絮随风飘
+忽闻轻叩朱门响
+[pre-chorus] 她身披月色而来
+眉间藏着前世缘
+[chorus] 雨后残灯照幽魂
+一缕情丝绕心间
+人间难留三秋梦
+醒来唯剩墨痕斑
+[verse] 笔落惊起满纸字
+诉说前朝未了情
+[pre-chorus] 烛火摇曳影成双
+却知天明各一方
+[chorus] 雨后残灯照幽魂
+一缕情丝绕心间
+人间难留三秋梦
+醒来唯剩墨痕斑
+[bridge] 风暴已息唯余凉
+鬼与人本隔阴阳
+[chorus] 雨后残灯照幽魂
+一缕情丝绕心间
+人间难留三秋梦
+醒来唯剩墨痕斑
+[outro] 夜雨敲窗后
+
+===== leo_249 | 与枭雄对语 | zh | chinese traditional fusion, 92 bpm, B minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Paranoid hero in chaotic times, suspicion, isolation, fear of betrayal and inescapable heavy burden.
+[intro] 风吹旌旗影摇曳
+[verse] 乱世烽烟又起 胸中志向未息
+手中剑指天涯 心却藏着千重疑
+[pre-chorus] 英雄路 布满荆棘
+每一步 都问自己
+[chorus] 天下谁能懂我意 雄心化作暮云低
+疑心如影随形 权谋里独舞不息
+[verse] 煮酒论英雄时 笑中藏着刀锋利
+青梅煮酒话当年 却怕明日成仇敌
+[pre-chorus] 梦里常闻马蹄急
+醒来只剩空城寂
+[chorus] 天下谁能懂我意 雄心化作暮云低
+疑心如影随形 权谋里独舞不息
+[bridge] 若能重来一局棋 我愿卸下这身甲
+可乱世不容软弱 只能向前无退路
+[outro] 风吹旌旗影摇曳 枭雄梦永不灭
+
+===== leo_252 | 逼到山前 | zh | classical crossover, 76 bpm, D major, string quartet, piano, light timpani, warm clear male vocal, mandarin
+# judge: Overall heavy and mournful: regret, forced choices, uncertain fate, dust-covered heroism, and reflective 'what if' sadness.
+[intro]
+夜风吹过旧时痕
+[verse]
+官逼民反路已断
+兄弟义气重如山
+手中刀刃为谁寒
+一念落下万重关
+[pre-chorus]
+聚义厅前灯火摇
+谁知代价有多高
+[chorus]
+梁山聚义一声啸
+江湖从此路迢迢
+忠义二字成枷锁
+热血换来一世飘
+[verse]
+曾经田园梦已碎
+如今只能战风雷
+一杯浊酒敬兄弟
+明日不知归何处
+[pre-chorus]
+天道无情人难料
+逼上绝路也得笑
+[chorus]
+梁山聚义一声啸
+江湖从此路迢迢
+忠义二字成枷锁
+热血换来一世飘
+[bridge]
+若能重来选一次
+是否还走这条路
+山河无声月如钩
+照我满身是尘土
+[outro]
+夜风吹过旧时痕
+梁山依旧在心中
+
+===== leo_255 | 雨巷清明 | zh | emotional ballad, 78 bpm, F# minor, piano, strings, soft pads, warm clear male vocal, mandarin
+# judge: Mournful Qingming atmosphere of rain, loss, fatigue, lingering heart matters, and lingering grayness.
+[intro] 细雨轻轻落 伞影在街头
+[verse] 手机地图转了三圈 还是认不得这路口
+[pre-chorus] 纸钱飞上半空 像未说出口的问候
+[chorus] 清明时节雨纷纷 路上行人欲断魂
+谁在高楼替我烧一炷香 让心事慢慢沉
+[verse] 外卖小哥擦肩过 口罩遮不住疲惫神
+[pre-chorus] 霓虹灯下我忽然懂了 先人留下的那份钝
+[chorus] 清明时节雨纷纷 路上行人欲断魂
+谁在高楼替我烧一炷香 让心事慢慢沉
+[bridge] 也许不必找到答案 雨停了就往前走
+[chorus] 清明时节雨纷纷 路上行人欲断魂
+下一场雨我替你问路 让来生不再迷途
+[outro] 雨停了 天还是灰的
+
+===== leo_257 | 炉边余烬 | zh | intimate acoustic, 92 bpm, Bb major, fingerstyle guitar, room mic, soft shaker, warm clear male vocal, mandarin
+# judge: Reflective post-heroic weariness, cooled embers, faded dreams, and quiet acceptance of lost glory.
+[intro] 夜色沉沉 烛影轻晃
+[verse] 窗外风停了 桌上剩半壶酒
+你低声说起 那年江边的事
+火光映在脸上 像旧日的烽烟
+[pre-chorus] 盟约写在竹简上 命运却翻脸
+[chorus] 一场火烧掉半壁江山
+我们守着这间小屋 守着余生的平安
+[verse] 孩子睡在里屋 呼吸匀长
+你把旧信折好 藏进木匣
+[pre-chorus] 英雄梦醒来 只剩一缕青烟
+[chorus] 一场火烧掉半壁江山
+我们守着这间小屋 守着余生的平安
+[bridge] 假如重来一次 你还会点那把火吗
+我握紧你的手 答案已不必回答
+[outro] 炉边余烬 慢慢冷却
+明天又是寻常一天
+
+===== leo_258 | 大观余音 | zh | modern pop, 122 bpm, C minor, synth keys, punchy drums, bass, warm clear male vocal, mandarin
+# judge: Nostalgic sadness over faded youth, lost friendships, and inevitable parting with lingering regret.
+[intro] 窗外竹影晃动如当年
+[verse] 我把日记写在手机备忘
+朋友圈里藏着不敢说的想念
+青春像大观园的灯火
+明明亮着 却随时会灭
+[pre-chorus] 你发来的语音还留着
+听一遍就回到那年夏天
+[chorus] 知己一场 命运却要拆散
+大观园的青春一转眼
+手心的温度还没凉
+心却已被风吹远
+[verse] 我们讨论诗词到深夜
+现在只剩表情包敷衍
+[pre-chorus] 现实像无形的围墙
+把当年的誓言慢慢拆解
+[chorus] 知己一场 命运却要拆散
+大观园的青春一转眼
+手心的温度还没凉
+心却已被风吹远
+[bridge] 如果时间能倒流一次
+我只想多看你一眼
+[chorus] 知己一场 命运却要拆散
+大观园的青春一转眼
+哪怕结局早已写完
+我仍感谢相遇那一天
+[outro] 窗外竹影晃动如当年
+余音绕梁 久久不散
+
+===== leo_265 | 雾里蒹葭 | zh | acoustic folk, 88 bpm, E minor, acoustic guitar, light percussion, harmonica, warm clear male vocal, mandarin
+# judge: Overall wistful longing, separation, misty pursuit, and reflective melancholy despite final warmth
+[intro] 清晨薄雾笼罩河湾
+[verse] 露水打湿了青草鞋
+秋风吹过芦苇荡
+心事随水声摇摆
+[pre-chorus] 那一岸身影若隐若现
+脚步却被晨光牵绊
+[chorus] 蒹葭苍苍 思念悠长
+隔岸相望 心在徜徉
+追寻的目光穿透雾霜
+却只剩秋水茫茫
+[verse] 昨夜梦里曾携手
+如今醒来只余霜
+河畔石子被手握烫
+期待下一缕阳光
+[pre-chorus] 季节轮转 叶落成霜
+思念却不曾退让
+[chorus] 蒹葭苍苍 思念悠长
+隔岸相望 心在徜徉
+追寻的目光穿透雾霜
+却只剩秋水茫茫
+[bridge] 若能化作一叶扁舟
+渡过这层层迷雾
+[chorus] 蒹葭苍苍 思念悠长
+隔岸相望 心在徜徉
+追寻的目光穿透雾霜
+终于靠近你身旁
+[outro] 雾渐散 心渐暖
+河水依旧轻轻唱
+
+===== mandy_204 | 霓虹桃源 | zh | synthwave, 110 bpm, D minor, arpeggiated synth, gated reverb drums, warm mature female vocal, mandarin
+# judge: Overall wistful and reflective: lost in dream, forgetting troubles, questioning return, drifting in reality, and farewell to the paradise.
+[intro] 霓虹映照旧山河
+[verse] 渔舟划破时光线 误入一片粉色雾
+高楼林立却不见 尘世的喧嚣与追逐
+[pre-chorus] 你问我归途在何处 我笑说早已迷路
+[chorus] 桃花源 藏在梦里 霓虹下依然安静
+忘掉纷扰 卸下枷锁 让心重新呼吸
+[verse] 竹林深处有回音 诉说千年前故事
+我与古人对话里 听见自己迷失的心
+[pre-chorus] 春去秋来花不谢 时间在这里停驻
+[chorus] 桃花源 藏在梦里 霓虹下依然安静
+忘掉纷扰 卸下枷锁 让心重新呼吸
+[bridge] 如果能永远留在这里 要不要回去
+那片熟悉却陌生的天地 是否还有我的位置
+[outro] 渔舟又划向远方 身后桃花依旧香
+我带着那段对话 继续漂在现实的海上
+
+===== mandy_205 | 四季桃源 | zh | chinese traditional fusion, 90 bpm, C major, guzheng, dizi, erhu, soft frame drum, warm mature female vocal, mandarin
+# judge: Dominant tone of sighing, unreachable dream, fear of change, farewell, drifting between source and end, and melancholy reflection on lost time.
+[intro] 春风又绿旧山川
+[verse] 桃花开遍溪水边 渔人误入忘归期
+四季轮转不惊心 世外人家笑语闲
+[pre-chorus] 我问先人何处去 他们指着云和烟
+[chorus] 桃源梦 随季节轮转 春花秋月总相伴
+归去来 却寻不到路 心在迷雾里打转
+[verse] 夏蝉鸣 冬雪落 竹林深处琴声远
+古今交错一瞬间 仿佛听见自己叹
+[pre-chorus] 想要留下却又怕 外面的世界已变迁
+[chorus] 桃源梦 随季节轮转 春花秋月总相伴
+归去来 却寻不到路 心在迷雾里打转
+[bridge] 花瓣随风飘零时 带走我的旧名字
+山还是那座山 水却不再是旧时
+[outro] 桃花谢了又开 季节依旧在轮回
+我站在源头与尽头之间 轻轻道别

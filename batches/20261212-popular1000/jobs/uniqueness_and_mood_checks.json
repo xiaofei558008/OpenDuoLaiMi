@@ -1,0 +1,40 @@
+{
+  "jobs_count": 1000,
+  "unique_ids": 1000,
+  "unique_titles": 1000,
+  "unique_lyrics": 1000,
+  "overlap_titles_vs_existing": [],
+  "overlap_titles_count": 0,
+  "overlap_ids_vs_existing": [],
+  "bad_mood_ids": [],
+  "singer_counts": {
+    "alex": 200,
+    "kelly": 200,
+    "leo": 200,
+    "mandy": 200,
+    "summer": 200
+  },
+  "id_ranges": {
+    "leo": "leo_401..leo_600",
+    "mandy": "mandy_401..mandy_600",
+    "summer": "summer_401..summer_600",
+    "kelly": "kelly_401..kelly_600",
+    "alex": "alex_401..alex_600"
+  },
+  "style_guess_counts": {
+    "bright dance-pop": 140,
+    "hip-hop pop": 50,
+    "holiday cheer pop": 30,
+    "contemporary R&B": 90,
+    "k-pop dance": 100,
+    "synth-pop": 70,
+    "electronic pop": 80,
+    "country-pop": 60,
+    "pop-rock": 90,
+    "mandopop": 160,
+    "indie pop": 80,
+    "latin-pop energy": 50
+  },
+  "generation_started": false,
+  "ready_after_literary_500": true
+}

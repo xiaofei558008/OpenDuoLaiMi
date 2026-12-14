@@ -1,0 +1,76 @@
+software_engineer|软件工程师|Software Engineer|tech|键盘 显示器 代码|编写 调试 上线|把想法写成能跑的程序|键盘声 屏幕光|代码跑起来|Code Starts Running
+frontend_dev|前端开发|Frontend Developer|tech|浏览器 组件库 设计稿|布局 交互 优化|把页面做得又好看又好用|色彩 点击|页面又好看|Page Looks Good
+backend_dev|后端开发|Backend Developer|tech|服务器 数据库 API|架构 接口 运维|把复杂稳稳托在背后|机房 日志|背后托得稳|Steady Behind Scenes
+data_analyst|数据分析师|Data Analyst|tech|表格 图表 脚本|清洗 分析 可视化|从数字里找出有用的故事|图表 光标|数字里的故事|Story In The Numbers
+data_scientist|数据科学家|Data Scientist|tech|模型 笔记本 服务器|建模 训练 评估|让数据学会帮人做决定|算法 曲线|数据会帮忙|Data Learns To Help
+ml_engineer|机器学习工程师|ML Engineer|tech|GPU 模型文件 流水线|训练 部署 监控|把智能送进日常工具|风扇 指标|智能进日常|Smart Into Daily
+devops|运维工程师|DevOps Engineer|tech|终端 监控面板 容器|部署 扩容 排障|让系统在夜里也安稳|告警灯 终端|夜里也安稳|Steady Through Night
+qa_software|测试工程师|QA Engineer|tech|用例 自动化脚本 缺陷单|测试 回归 报告|把问题拦在用户前面|勾选 专注|问题先拦住|Catch Bugs First
+product_manager|产品经理|Product Manager|tech|原型 需求文档 白板|调研 规划 协调|把用户需要变成好产品|便签 讨论|需要变产品|Needs Become Product
+ux_designer|用户体验设计师|UX Designer|tech|线框图 用户访谈 原型|调研 设计 迭代|让每一次点击都顺手|草图 流程|点击都顺手|Clicks Feel Easy
+ui_designer|界面设计师|UI Designer|tech|设计工具 色板 图标|视觉设计 规范 交付|把屏幕装点得清爽好看|色块 像素|屏幕清爽好看|Screen Looks Fresh
+cybersecurity|网络安全工程师|Cybersecurity Engineer|tech|防火墙 日志 漏洞扫描|防护 监测 响应|给数字世界守门|警报 冷静|数字守门人|Digital Gatekeeper
+network_admin|网络管理员|Network Administrator|tech|交换机 网线 机柜|配置 巡检 修复|让连接不断线|指示灯 机房|连接不断线|Stay Connected
+sysadmin|系统管理员|System Administrator|tech|服务器 备份 脚本|维护 升级 备份|把后台地基打牢|机架 风扇|地基打得牢|Foundation Held Firm
+game_dev|游戏开发|Game Developer|tech|引擎 关卡编辑器 手柄|编程 关卡 调优|把快乐做成可玩的世界|像素 音效|快乐可游玩|Joy You Can Play
+app_dev|移动应用开发|App Developer|tech|手机 模拟器 IDE|开发 适配 发布|把便利装进口袋|触屏 图标|便利进口袋|Convenience In Pocket
+cloud_engineer|云计算工程师|Cloud Engineer|tech|云控制台 脚本 集群|部署 扩缩 优化|让算力像水电一样可用|仪表盘 弹性|算力像水电|Compute Like Water
+dbadmin|数据库管理员|Database Administrator|tech|数据库 备份 索引|优化 备份 迁移|把数据安放得妥妥的|查询 稳|数据放妥妥|Data Settled Safe
+it_support|IT支持|IT Support|tech|远程桌面 工单 键盘|排障 安装 指导|帮你把卡顿变成畅通|电话 微笑|卡顿变畅通|Lag Turns Smooth
+ai_researcher|人工智能研究员|AI Researcher|tech|论文 实验 算力|研究 实验 发表|探索机器如何更懂人|实验室 公式|机器更懂人|Machines Understand More
+photographer|摄影师|Photographer|arts|相机 镜头 灯光|构图 抓拍 修图|把瞬间定格成记得住|快门 光影|瞬间定格住|Freeze The Moment
+videographer|摄像师|Videographer|arts|摄像机 稳定器 麦克风|跟拍 构图 剪辑素材|用画面讲出动人故事|画面 运动|画面讲故事|Frames Tell Stories
+film_editor|剪辑师|Film Editor|arts|时间线 素材库 耳机|剪辑 调色 配乐|把碎片剪成流畅情绪|键盘快捷键 屏幕|碎片成流畅|Cuts Become Flow
+animator|动画师|Animator|arts|绘图板 时间轴 角色|关键帧 绑定 渲染|让静止的画动起来|帧 线条|画动起来了|Drawings Start Moving
+illustrator|插画师|Illustrator|arts|数位板 画笔 色板|构思 勾线 上色|用画把想象铺开|笔触 色彩|想象铺开来|Imagination Unrolls
+graphic_designer|平面设计师|Graphic Designer|arts|设计软件 字体 海报|排版 配色 出图|把信息变成好看的形|色块 字体|信息变好看|Info Looks Beautiful
+musician|音乐人|Musician|arts|吉他 麦克风 谱|创作 演奏 录制|用旋律把心情说出来|琴弦 节拍|旋律说心情|Melody Speaks Mood
+singer_job|歌手|Singer|arts|麦克风 耳返 舞台|练声 演唱 互动|把故事唱进听众心里|声线 掌声|唱进心里去|Sing Into Hearts
+dancer|舞蹈演员|Dancer|arts|练功房 镜面 音响|排练 表演 创作|用身体画出流动的诗|脚步 呼吸|身体画流动|Body Draws The Flow
+actor|演员|Actor|arts|剧本 舞台 摄影机|排练 表演 塑造|把角色活成真实的人|灯光 情绪|角色活过来|Character Comes Alive
+director|导演|Director|arts|场记板 监视器 剧本|调度 说戏 定镜|把众人的力拧成一部作品|片场 监视器|拧成一部戏|Twist Into One Film
+screenwriter|编剧|Screenwriter|arts|笔记本 大纲 剧本软件|构思 改稿 打磨|给故事安上骨头和心跳|键盘 夜灯|故事有心跳|Story Gets Heartbeat
+poet|诗人|Poet|arts|笔记本 钢笔 窗边|观察 推敲 朗读|把日常炼成可念的句|纸页 风|日常炼成句|Days Into Lines
+novelist|小说家|Novelist|arts|电脑 大纲墙 咖啡杯|写作 修改 构思|造一座读者可入住的城|字数 台灯|造一座可读城|Build A Readable City
+journalist|记者|Journalist|arts|录音笔 笔记本 相机|采访 核实 写稿|把真相及时送到公众面前|现场 笔快|真相及时到|Truth Arrives Fast
+news_anchor|新闻主播|News Anchor|arts|提词器 演播厅 麦克风|播报 串联 临场|用稳稳的声音告诉世界|镜头 冷静|稳稳告诉你|Steady Tell The World
+radio_host|电台主持|Radio Host|arts|话筒 调音台 歌单|主持 连线 选曲|在电波里陪你一整段路|电波 声音|电波陪一段|Waves Keep You Company
+podcast_host|播客主播|Podcast Host|arts|麦克风 耳机 剪辑软件|访谈 录制 发布|把好聊的话题拉近耳边|耳机 对话|话题拉近耳|Topics Close To Ear
+influencer|内容创作者|Content Creator|arts|手机 灯光 剪辑App|拍摄 剪辑 互动|把灵感分享给更多人|镜头 点赞|灵感分给你|Share The Spark
+makeup_artist|化妆师|Makeup Artist|beauty|化妆刷 粉底 镜子|上妆 修容 造型|把自信画在脸上|粉质 镜光|自信画脸上|Paint On Confidence
+hairstylist|发型师|Hairstylist|beauty|剪刀 吹风机 染膏|修剪 造型 护理|给每一天一个好开头|发香 镜前|好开头发型|Hair For A Good Start
+nail_tech|美甲师|Nail Technician|beauty|甲油胶 光疗灯 锉|修甲 涂色 装饰|把小心思点在指尖|亮色 光疗|指尖小心思|Tips Of Tiny Joy
+esthetician|美容师|Esthetician|beauty|面膜 按摩床 精华|护理 清洁 放松|让皮肤和心情一起放松|清香 温热|皮肤心情松|Skin And Mood Ease
+barber|理发师|Barber|beauty|推子 剪刀 围布|修剪 造型 刮胡|干净利落迎接新一天|推子声 须后水|利落迎新天|Clean Cut New Day
+fashion_designer|时装设计师|Fashion Designer|fashion|画稿 面料 人台|设计 打版 走秀|把穿衣变成表达自己|面料垂感 色|穿出自己来|Wear Your Own Self
+model|模特|Model|fashion|T台 相机 服装|走秀 拍摄 造型|用身姿把设计说清楚|灯光 步伐|身姿说设计|Stride Speaks Design
+stylist|造型师|Stylist|fashion|衣架 配饰 灵感板|搭配 试衣 调整|帮你找到最像自己的样子|衣料 镜子|最像你自己|Most Like Yourself
+retail_clerk|店员|Retail Clerk|retail|收银机 货架 购物袋|接待 推荐 收银|用笑脸把购物变成愉快|铃声 货架|笑脸变愉快|Smile Makes It Fun
+cashier|收银员|Cashier|retail|收银机 扫码枪 小票|扫码 找零 招呼|把每一次结账变得顺畅|扫码声 礼貌|结账也顺畅|Checkout Flows Easy
+shop_owner|店主|Shop Owner|retail|钥匙 货架 账本|进货 陈列 经营|把一家小店经营成温暖|开门铃 灯|小店成温暖|Shop Becomes Warm
+supermarket|超市理货员|Supermarket Stock Clerk|retail|推车 货架 标签|上架 整理 补货|让需要的东西好找得到|整齐 标签|好找就好买|Easy Find Easy Buy
+warehouse|仓库管理员|Warehouse Keeper|logistics|扫码枪 货架 叉车|入库 盘点 出库|把货品安顿得井井有条|货架高 效率|货品安顿好|Stock Settled Right
+courier|快递员|Courier|logistics|电动车 包裹 扫描枪|取件 派送 签收|把远方的心意送到门口|车铃声 包裹|心意到门口|Care To Your Door
+delivery|外卖骑手|Delivery Rider|logistics|保温箱 电动车 导航|取餐 配送 交接|趁热把美味送到你手|风 保温箱|趁热送到你|Hot Right To You
+truck_driver|卡车司机|Truck Driver|transport|方向盘 仪表 高速|驾驶 装卸 守时|把城市需要的东西运到|引擎 公路|运到你需要|Haul What You Need
+bus_driver|公交司机|Bus Driver|transport|方向盘 报站器 刷卡机|驾驶 停靠 安全|载着整条线的日常前行|刹车 报站|载着日常走|Carry Daily Along
+taxi_driver|出租车司机|Taxi Driver|transport|计价器 导航 后视镜|接单 驾驶 送达|把乘客安全送到目的地|城市夜 计程|安全送到那|Safe To The Spot
+train_conductor|列车长|Train Conductor|transport|对讲机 时刻表 制服|调度 巡视 服务|让一趟列车准时又安心|汽笛 轨道|准时又安心|On Time At Ease
+pilot|飞行员|Pilot|transport|驾驶舱 航图 耳机|起飞 巡航 降落|把人送到云之上的远方|引擎 云海|送到云上远|Fly You Far Above
+flight_attendant|空乘|Flight Attendant|transport|服务车 安全带 微笑|安全演示 服务 安抚|在万米高空给你稳稳照顾|机舱 云|高空稳稳护|Care Above The Clouds
+ship_captain|船长|Ship Captain|transport|舵轮 海图 望远镜|导航 指挥 靠港|带着船队穿越风浪到港|海风 号角|穿越到港湾|Through Waves To Port
+sailor|水手|Sailor|transport|缆绳 甲板 救生衣|系缆 值班 协作|在甲板上把航程守稳|浪 盐|甲板守航程|Deck Holds The Voyage
+subway_driver|地铁司机|Subway Driver|transport|驾驶台 信号 时刻|驾驶 停站 开门|载着城市节奏准点穿梭|隧道灯 报站|准点穿梭城|On Time Through Town
+dispatcher|调度员|Dispatcher|logistics|对讲机 大屏 工单|调度 协调 应急|把每辆车安到该去的路|大屏 指令|车走该走路|Cars On Right Roads
+logistics_planner|物流规划师|Logistics Planner|logistics|地图 表格 系统|规划 优化 对接|让货物走最短最稳的路|路线图 效率|最短最稳路|Shortest Steady Way
+port_worker|港口工人|Port Worker|logistics|吊车 集装箱 安全帽|装卸 指挥 固定|让集装箱在潮汐间交接|吊臂 汽笛|潮汐间接货|Tide Side Handoff
+airport_ground|机场地勤|Airport Ground Crew|transport|对讲 牵引车 行李车|引导 装卸 保障|让飞机平安起飞降落|跑道 反光背心|平安起又落|Safe Up And Down
+hotel_receptionist|酒店前台|Hotel Receptionist|hospitality|前台电脑 房卡 微笑|入住 推荐 解决问题|把远方的人安顿成宾至|大堂灯 钥匙卡|安顿成宾至|Settle Like Guests
+housekeeper|客房服务员|Housekeeper|hospitality|清洁车 床单 毛巾|整理 清洁 补给|让每个房间干净如新|清香 整洁|房间干净新|Room Fresh Anew
+concierge|礼宾|Concierge|hospitality|电话 地图 记事本|推荐 预约 协助|帮旅客把陌生城变熟悉|大厅 叮嘱|陌生变熟悉|Strange Turns Familiar
+tour_guide|导游|Tour Guide|hospitality|小旗 麦克风 行程单|讲解 带队 照顾|把风景讲成记得住的故事|景点 笑声|风景成故事|Sights Become Stories
+travel_agent|旅行顾问|Travel Agent|hospitality|电脑 行程表 机票|规划 预订 建议|帮你把假期拼成心动|地图钉 行程|假期拼心动|Trip Built With Heart
+waiter|服务员|Waiter|hospitality|托盘 菜单 围裙|点单 上菜 收拾|用周到把一餐变成享受|餐具声 招呼|周到成享受|Care Turns Enjoyment
+bartender|调酒师|Bartender|hospitality|摇酒壶 量杯 冰块|调配 摇晃 装饰|把夜晚调成一杯好心情|冰块碰 灯光|夜晚调成杯|Night Shaken Nice
+hotel_manager|酒店经理|Hotel Manager|hospitality|对讲 报表 大堂|统筹 巡视 培训|让整座酒店运行得温暖|大堂 秩序|酒店暖运行|Hotel Runs Warm
+spa_therapist|SPA理疗师|Spa Therapist|hospitality|精油 热石 安静房|按摩 放松 护理|把疲惫揉成轻盈|精油香 轻音乐|疲惫揉成轻|Knead Tired Light

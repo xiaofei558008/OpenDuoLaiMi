@@ -1,0 +1,2348 @@
+===== leo_201 | 灯下闲话 | zh | contemporary R&B, 100 bpm, F# minor, warm Rhodes, 808-lite kick, silky pads, warm clear male vocal, mandarin
+# judge: Overall reflective nostalgia about lost companionship, solitude under the lamp, memories of what is gone, and lingering warmth turned wistful.
+[intro] 夜色沉沉 桌上剩半杯茶
+[verse] 窗外雨声敲着旧木门 记忆里那张贪吃的脸又浮现
+[pre-chorus] 总说要上天揽月 却在灶台边打盹
+[chorus] 嗔怒痴缠 化作一碗热粥的温暖 人心比山高 情味比海深
+[verse] 如今灯下只剩我 回想你那句再吃一碗
+[pre-chorus] 戒指戴不上 心却早已放下
+[chorus] 嗔怒痴缠 化作一碗热粥的温暖 人心比山高 情味比海深
+[bridge] 原来取经路上 最难的不是妖 而是把日子过成诗
+[outro] 灯灭了 笑声还在 灯灭了 笑声还在
+
+===== leo_205 | 蒹葭夜雾 | zh | blues rock, 80 bpm, D major, slide guitar, organ, shuffle drums, warm clear male vocal, mandarin
+# judge: Deeply wistful longing, regret, isolation, unreachable love, and lingering sadness even as morning comes.
+[intro] (slide guitar moan)
+[verse] 午夜窗外雨打芭蕉叶
+一杯烧酒暖不热胸口
+那人身影还在水那边
+雾气模糊了所有年华
+[pre-chorus] 芦苇摇晃像心事晃动
+我独自弹着旧吉他
+[chorus] 蒹葭苍苍隔岸相望
+晨雾里追寻那道光
+溯洄从之路太长
+不如今夜把酒慢慢唱
+[verse] 街灯拉长我的影子
+酒吧钢琴重复老调
+朋友问我还在等什么
+我笑笑却说不出答案
+[pre-chorus] 烟灰缸里堆满悔意
+窗玻璃映出苍老模样
+[chorus] 蒹葭苍苍隔岸相望
+晨雾里追寻那道光
+溯洄从之路太长
+不如今夜把酒慢慢唱
+[bridge] 也许有些人注定只能远望
+有些爱只能留在梦里发光
+[chorus] 蒹葭苍苍隔岸相望
+晨雾散去天已亮
+溯洄从之我仍唱
+把这份遗憾留给时光
+[outro] (organ swell and slow fade)
+
+===== leo_207 | 今夜无眠 | zh | modern pop, 118 bpm, G major, synth keys, punchy drums, bass, warm clear male vocal, mandarin
+# judge: Loneliness on a festival night, pain from others' reunions, homesickness, and solitary guarding of memories.
+[intro] 举杯对霓虹
+[verse] 中秋的月挂在写字楼顶 手机里全是未读消息
+朋友圈里团圆的照片 刺得我眼睛微微发疼
+[pre-chorus] 酒杯空了又满
+[chorus] 但愿人长久 千里共婵娟
+今夜的城市灯火代替了故乡
+离合悲欢都交给这轮月亮
+[verse] 地铁最后班车已经开走 我站在天桥看车河奔流
+小时候爷爷讲的故事 如今只剩我一个人守候
+[pre-chorus] 酒杯空了又满
+[chorus] 但愿人长久 千里共婵娟
+今夜的城市灯火代替了故乡
+离合悲欢都交给这轮月亮
+[bridge] 如果月亮能带走思念 该多好
+[chorus] 但愿人长久
+[outro] 千里共婵娟… 共婵娟
+
+===== leo_210 | 月影低语 | zh | country folk, 106 bpm, C major, steel guitar, acoustic, fiddle, warm clear male vocal, mandarin
+# judge: Quiet, wistful longing, hesitant memories, unspoken secrets, and gentle but persistent melancholy reflection.
+[intro] 月光洒在旧窗棂
+[verse] 你从诗里走出来，带着竹林的凉
+我坐在门槛上，问那年少的慌张
+风把你的名字吹得弯弯曲曲
+[pre-chorus] 心事像河水，绕过石头不肯停
+[chorus] 月出皎兮，你可曾听见我的歌
+柔美的影子，却藏着夜的忐忑
+思念在指尖，化成露水滴落
+[verse] 过去的人影在田埂上聊天
+我把酒倒进碗里，和他们说说现在
+他们笑我痴，却又点头称是
+[pre-chorus] 时间像老狗，卧在脚边打盹
+[chorus] 月出皎兮，你可曾听见我的歌
+柔美的影子，却藏着夜的忐忑
+思念在指尖，化成露水滴落
+[bridge] 如果能再借一缕从前的风
+我会不会还敢把秘密说出口
+[chorus] 月出皎兮，你可曾听见我的歌
+柔美的影子，却藏着夜的忐忑
+思念在指尖，化成露水滴落
+[outro] 月光洒在旧窗棂
+我还在低声问
+
+===== leo_217 | 盛宴余烬 | zh | indie rock, 134 bpm, D major, electric guitar, bass, live drums, warm clear male vocal, mandarin
+# judge: Overall mournful tone of faded glory, empty banquet, scattered laughter turning to ashes, ruins and vanished prosperity
+[intro] 繁华如梦
+[verse] 雕梁画栋今犹在
+金樽玉盏已蒙尘
+笙歌散尽人何处
+只剩秋叶敲窗棂
+[pre-chorus] 昨日朱门今日草
+繁华散尽一场空
+[chorus] 盛宴将散 灯火阑珊
+笑语成灰随风远
+繁华如烟 转眼成空
+只剩残红诉旧年
+[verse] 怡红院里花犹艳
+却无人再来赏春
+大观园中月仍圆
+照着衰草没栏杆
+[pre-chorus] 昨日朱门今日草
+繁华散尽一场空
+[chorus] 盛宴将散 灯火阑珊
+笑语成灰随风远
+繁华如烟 转眼成空
+只剩残红诉旧年
+[bridge] 春去秋来几度轮回
+谁知富贵终成水
+[chorus] 盛宴将散 灯火阑珊
+笑语成灰随风远
+繁华如烟 转眼成空
+只剩残红诉旧年
+[outro] 繁华如梦
+
+===== leo_228 | 霓虹算盘 | zh | electronic dream pop, 126 bpm, Bb major, analog synths, sidechain pads, crisp electronic drums, warm clear male vocal, mandarin
+# judge: Overall oppressive feeling of emptiness, pressure, identity loss, and lonely self-confrontation despite some energetic imagery.
+[intro] 高速路上灯闪烁
+[verse] 指尖滑过数据流
+笑面背后藏锋芒
+每一步都算计久
+[pre-chorus] 城市像座玻璃牢
+我站在最高那层楼
+[chorus] 霓虹下我掌乾坤
+却掌不住心中空
+强势面具戴太久
+快要分不清真我
+[verse] 后视镜里昨日影
+前路又是新战场
+[pre-chorus] 耳机里鼓点狂跳
+心跳却越来越凉
+[chorus] 霓虹下我掌乾坤
+却掌不住心中空
+强势面具戴太久
+快要分不清真我
+[bridge] 如果能把时间停
+我想卸下这一身
+[chorus] 霓虹下我掌乾坤
+终于明白压力重
+旅途漫长灯火尽
+唯有自己与自己同行
+[outro] 自己与自己同行...
+
+===== leo_229 | 雾里桃源 | zh | chinese traditional fusion, 88 bpm, F major, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Reflective longing, wistful loss of home, confusion, and melancholic wandering; ends with white hair and falling petals.
+[intro] 春风又绿了山坡
+[verse] 沿着溪流我走入迷雾深处
+花瓣落在肩头像旧日信笺
+[pre-chorus] 身后喧嚣渐渐听不见
+心却开始轻轻颤抖
+[chorus] 桃源啊桃源你是否还在
+我已忘记回家的路
+竹林深处有人在唱歌
+歌声像故乡的炊烟
+[verse] 四季在这里轮回不惊
+我却怀念人间的烟火气
+[pre-chorus] 渔夫的船已飘远
+我站在桥头独自彷徨
+[chorus] 桃源啊桃源你是否还在
+我已忘记回家的路
+竹林深处有人在唱歌
+歌声像故乡的炊烟
+[bridge] 或许迷失才是最好的归宿
+或许归去才是最大的迷失
+[chorus] 桃源啊桃源你是否还在
+春风吹过我满头白发
+[outro] 花瓣落在肩头
+慢慢飘落…
+
+===== leo_232 | 江岸思慕 | zh | soulful gospel-tinged, 84 bpm, Bb major, organ, choir pads, clap groove, warm clear male vocal, mandarin
+# judge: Overall wistful longing, unfulfilled yearning, modern loneliness mixed with ancient imagery of separation and '求而不得'.
+[intro] 灯火映着湿漉漉的街
+[verse] 河边柳枝摇曳像从前，那姑娘低头采摘水草
+我站在霓虹闪烁的岸，思念化作夜风轻叹
+[pre-chorus] 求而不得的心跳，温柔却又灼热
+[chorus] 关关雎鸠声声唤，现代江岸一样长
+摘不完的思慕啊，藏在每盏路灯下
+[verse] 高楼代替了蒹葭苍苍，手机屏幕映着她的笑
+我学着古人吟诵诗句，却只能发一条消息
+[pre-chorus] 求而不得的心跳，温柔却又灼热
+[chorus] 关关雎鸠声声唤，现代江岸一样长
+摘不完的思慕啊，藏在每盏路灯下
+[bridge] 如果能回到水畔，放下所有喧嚣
+我愿用一生的安静，换她回头看一眼
+[outro] 雎鸠声渐渐远去，江水依旧静静流
+
+===== leo_238 | 明月几时有 | zh | chinese traditional fusion, 86 bpm, A minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Deep nostalgic longing, separation, sorrow over time and distance, with bittersweet reflection on reunion that stays wistful.
+[intro] 路灯拉长影子
+[verse] 车窗外是千里江山 我却只想问一句
+今晚的月亮可还记得 那年我们同举杯
+离合聚散像路边的灯 一盏接一盏亮起
+[pre-chorus] 把酒问天 天不答 只洒下清辉
+[chorus] 但愿人长久 千里共婵娟
+把思念揉进酒里 喝下去就变成诗
+人间多少悲欢 都抵不过这一轮月
+[verse] 高速路像一条银带 缠着故乡和明天
+我握着方向盘 像握着你的手那样轻
+[pre-chorus] 把酒问天 天不答 只洒下清辉
+[chorus] 但愿人长久 千里共婵娟
+把思念揉进酒里 喝下去就变成诗
+人间多少悲欢 都抵不过这一轮月
+[bridge] 后视镜里城市渐远 像一场旧梦慢慢合上眼
+只有月亮一路跟着我 不问来处不问归期
+[outro] 明月几时有 把酒问青天
+我唱完这句歌 继续往前开
+
+===== leo_242 | 雨后残灯 | zh | chamber pop, 92 bpm, F major, cello, viola, muted piano, brushes, warm clear male vocal, mandarin
+# judge: Ghostly romance, fleeting dreams, separation by life/death, lingering sorrow and remnants after loss.
+[intro] 夜雨敲窗后
+[verse] 书生独坐青灯下
+窗外柳絮随风飘
+忽闻轻叩朱门响
+[pre-chorus] 她身披月色而来
+眉间藏着前世缘
+[chorus] 雨后残灯照幽魂
+一缕情丝绕心间
+人间难留三秋梦
+醒来唯剩墨痕斑
+[verse] 笔落惊起满纸字
+诉说前朝未了情
+[pre-chorus] 烛火摇曳影成双
+却知天明各一方
+[chorus] 雨后残灯照幽魂
+一缕情丝绕心间
+人间难留三秋梦
+醒来唯剩墨痕斑
+[bridge] 风暴已息唯余凉
+鬼与人本隔阴阳
+[chorus] 雨后残灯照幽魂
+一缕情丝绕心间
+人间难留三秋梦
+醒来唯剩墨痕斑
+[outro] 夜雨敲窗后
+
+===== leo_249 | 与枭雄对语 | zh | chinese traditional fusion, 92 bpm, B minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Paranoid hero in chaotic times, suspicion, isolation, fear of betrayal and inescapable heavy burden.
+[intro] 风吹旌旗影摇曳
+[verse] 乱世烽烟又起 胸中志向未息
+手中剑指天涯 心却藏着千重疑
+[pre-chorus] 英雄路 布满荆棘
+每一步 都问自己
+[chorus] 天下谁能懂我意 雄心化作暮云低
+疑心如影随形 权谋里独舞不息
+[verse] 煮酒论英雄时 笑中藏着刀锋利
+青梅煮酒话当年 却怕明日成仇敌
+[pre-chorus] 梦里常闻马蹄急
+醒来只剩空城寂
+[chorus] 天下谁能懂我意 雄心化作暮云低
+疑心如影随形 权谋里独舞不息
+[bridge] 若能重来一局棋 我愿卸下这身甲
+可乱世不容软弱 只能向前无退路
+[outro] 风吹旌旗影摇曳 枭雄梦永不灭
+
+===== leo_252 | 逼到山前 | zh | classical crossover, 76 bpm, D major, string quartet, piano, light timpani, warm clear male vocal, mandarin
+# judge: Overall heavy and mournful: regret, forced choices, uncertain fate, dust-covered heroism, and reflective 'what if' sadness.
+[intro]
+夜风吹过旧时痕
+[verse]
+官逼民反路已断
+兄弟义气重如山
+手中刀刃为谁寒
+一念落下万重关
+[pre-chorus]
+聚义厅前灯火摇
+谁知代价有多高
+[chorus]
+梁山聚义一声啸
+江湖从此路迢迢
+忠义二字成枷锁
+热血换来一世飘
+[verse]
+曾经田园梦已碎
+如今只能战风雷
+一杯浊酒敬兄弟
+明日不知归何处
+[pre-chorus]
+天道无情人难料
+逼上绝路也得笑
+[chorus]
+梁山聚义一声啸
+江湖从此路迢迢
+忠义二字成枷锁
+热血换来一世飘
+[bridge]
+若能重来选一次
+是否还走这条路
+山河无声月如钩
+照我满身是尘土
+[outro]
+夜风吹过旧时痕
+梁山依旧在心中
+
+===== leo_255 | 雨巷清明 | zh | emotional ballad, 78 bpm, F# minor, piano, strings, soft pads, warm clear male vocal, mandarin
+# judge: Mournful Qingming atmosphere of rain, loss, fatigue, lingering heart matters, and lingering grayness.
+[intro] 细雨轻轻落 伞影在街头
+[verse] 手机地图转了三圈 还是认不得这路口
+[pre-chorus] 纸钱飞上半空 像未说出口的问候
+[chorus] 清明时节雨纷纷 路上行人欲断魂
+谁在高楼替我烧一炷香 让心事慢慢沉
+[verse] 外卖小哥擦肩过 口罩遮不住疲惫神
+[pre-chorus] 霓虹灯下我忽然懂了 先人留下的那份钝
+[chorus] 清明时节雨纷纷 路上行人欲断魂
+谁在高楼替我烧一炷香 让心事慢慢沉
+[bridge] 也许不必找到答案 雨停了就往前走
+[chorus] 清明时节雨纷纷 路上行人欲断魂
+下一场雨我替你问路 让来生不再迷途
+[outro] 雨停了 天还是灰的
+
+===== leo_257 | 炉边余烬 | zh | intimate acoustic, 92 bpm, Bb major, fingerstyle guitar, room mic, soft shaker, warm clear male vocal, mandarin
+# judge: Reflective post-heroic weariness, cooled embers, faded dreams, and quiet acceptance of lost glory.
+[intro] 夜色沉沉 烛影轻晃
+[verse] 窗外风停了 桌上剩半壶酒
+你低声说起 那年江边的事
+火光映在脸上 像旧日的烽烟
+[pre-chorus] 盟约写在竹简上 命运却翻脸
+[chorus] 一场火烧掉半壁江山
+我们守着这间小屋 守着余生的平安
+[verse] 孩子睡在里屋 呼吸匀长
+你把旧信折好 藏进木匣
+[pre-chorus] 英雄梦醒来 只剩一缕青烟
+[chorus] 一场火烧掉半壁江山
+我们守着这间小屋 守着余生的平安
+[bridge] 假如重来一次 你还会点那把火吗
+我握紧你的手 答案已不必回答
+[outro] 炉边余烬 慢慢冷却
+明天又是寻常一天
+
+===== leo_258 | 大观余音 | zh | modern pop, 122 bpm, C minor, synth keys, punchy drums, bass, warm clear male vocal, mandarin
+# judge: Nostalgic sadness over faded youth, lost friendships, and inevitable parting with lingering regret.
+[intro] 窗外竹影晃动如当年
+[verse] 我把日记写在手机备忘
+朋友圈里藏着不敢说的想念
+青春像大观园的灯火
+明明亮着 却随时会灭
+[pre-chorus] 你发来的语音还留着
+听一遍就回到那年夏天
+[chorus] 知己一场 命运却要拆散
+大观园的青春一转眼
+手心的温度还没凉
+心却已被风吹远
+[verse] 我们讨论诗词到深夜
+现在只剩表情包敷衍
+[pre-chorus] 现实像无形的围墙
+把当年的誓言慢慢拆解
+[chorus] 知己一场 命运却要拆散
+大观园的青春一转眼
+手心的温度还没凉
+心却已被风吹远
+[bridge] 如果时间能倒流一次
+我只想多看你一眼
+[chorus] 知己一场 命运却要拆散
+大观园的青春一转眼
+哪怕结局早已写完
+我仍感谢相遇那一天
+[outro] 窗外竹影晃动如当年
+余音绕梁 久久不散
+
+===== leo_265 | 雾里蒹葭 | zh | acoustic folk, 88 bpm, E minor, acoustic guitar, light percussion, harmonica, warm clear male vocal, mandarin
+# judge: Overall wistful longing, separation, misty pursuit, and reflective melancholy despite final warmth
+[intro] 清晨薄雾笼罩河湾
+[verse] 露水打湿了青草鞋
+秋风吹过芦苇荡
+心事随水声摇摆
+[pre-chorus] 那一岸身影若隐若现
+脚步却被晨光牵绊
+[chorus] 蒹葭苍苍 思念悠长
+隔岸相望 心在徜徉
+追寻的目光穿透雾霜
+却只剩秋水茫茫
+[verse] 昨夜梦里曾携手
+如今醒来只余霜
+河畔石子被手握烫
+期待下一缕阳光
+[pre-chorus] 季节轮转 叶落成霜
+思念却不曾退让
+[chorus] 蒹葭苍苍 思念悠长
+隔岸相望 心在徜徉
+追寻的目光穿透雾霜
+却只剩秋水茫茫
+[bridge] 若能化作一叶扁舟
+渡过这层层迷雾
+[chorus] 蒹葭苍苍 思念悠长
+隔岸相望 心在徜徉
+追寻的目光穿透雾霜
+终于靠近你身旁
+[outro] 雾渐散 心渐暖
+河水依旧轻轻唱
+
+===== mandy_204 | 霓虹桃源 | zh | synthwave, 110 bpm, D minor, arpeggiated synth, gated reverb drums, warm mature female vocal, mandarin
+# judge: Overall wistful and reflective: lost in dream, forgetting troubles, questioning return, drifting in reality, and farewell to the paradise.
+[intro] 霓虹映照旧山河
+[verse] 渔舟划破时光线 误入一片粉色雾
+高楼林立却不见 尘世的喧嚣与追逐
+[pre-chorus] 你问我归途在何处 我笑说早已迷路
+[chorus] 桃花源 藏在梦里 霓虹下依然安静
+忘掉纷扰 卸下枷锁 让心重新呼吸
+[verse] 竹林深处有回音 诉说千年前故事
+我与古人对话里 听见自己迷失的心
+[pre-chorus] 春去秋来花不谢 时间在这里停驻
+[chorus] 桃花源 藏在梦里 霓虹下依然安静
+忘掉纷扰 卸下枷锁 让心重新呼吸
+[bridge] 如果能永远留在这里 要不要回去
+那片熟悉却陌生的天地 是否还有我的位置
+[outro] 渔舟又划向远方 身后桃花依旧香
+我带着那段对话 继续漂在现实的海上
+
+===== mandy_205 | 四季桃源 | zh | chinese traditional fusion, 90 bpm, C major, guzheng, dizi, erhu, soft frame drum, warm mature female vocal, mandarin
+# judge: Dominant tone of sighing, unreachable dream, fear of change, farewell, drifting between source and end, and melancholy reflection on lost time.
+[intro] 春风又绿旧山川
+[verse] 桃花开遍溪水边 渔人误入忘归期
+四季轮转不惊心 世外人家笑语闲
+[pre-chorus] 我问先人何处去 他们指着云和烟
+[chorus] 桃源梦 随季节轮转 春花秋月总相伴
+归去来 却寻不到路 心在迷雾里打转
+[verse] 夏蝉鸣 冬雪落 竹林深处琴声远
+古今交错一瞬间 仿佛听见自己叹
+[pre-chorus] 想要留下却又怕 外面的世界已变迁
+[chorus] 桃源梦 随季节轮转 春花秋月总相伴
+归去来 却寻不到路 心在迷雾里打转
+[bridge] 花瓣随风飘零时 带走我的旧名字
+山还是那座山 水却不再是旧时
+[outro] 桃花谢了又开 季节依旧在轮回
+我站在源头与尽头之间 轻轻道别
+
+===== mandy_208 | 香草远行 | zh | blues rock, 82 bpm, B minor, slide guitar, organ, shuffle drums, warm mature female vocal, mandarin
+# judge: Overall mood of urban alienation, crushed ideals, loneliness, and melancholic escape from a polluted, false world.
+[intro] 城市霓虹代替了月光
+[verse] 会议室里笑声刺耳 我握着报告的手在抖
+理想被文件反复揉碎 镜子里那张脸好陌生
+[pre-chorus] 胸口那株兰草还在呼吸 它提醒我别忘记来路
+[chorus] 我要走 背着旧日的香草 穿过这喧闹的钢铁丛林
+就算全世界都看不懂 我也要守住心里的九天
+[verse] 地铁里人群把我推挤 耳机里老歌忽然响起
+那些美人芳草的句子 在高楼间轻轻回荡
+[pre-chorus] 手机屏幕亮了又暗掉 朋友圈全是虚假的笑
+[chorus] 我要走 背着旧日的香草 穿过这喧闹的钢铁丛林
+就算全世界都看不懂 我也要守住心里的九天
+[bridge] 行李箱滚过斑马线 身后高楼渐渐变小
+我闻到自己身上淡淡的香 那是没被污染的从前
+[chorus] 我要走 背着旧日的香草 穿过这喧闹的钢铁丛林
+就算全世界都看不懂 我也要守住心里的九天
+[outro] 火车鸣笛 夜色温柔
+香草在风里悄悄点头
+
+===== mandy_210 | 床前故月 | zh | country folk, 96 bpm, A major, steel guitar, acoustic, fiddle, warm mature female vocal, mandarin
+# judge: Deeply wistful and lonely: longing for distant homeland, faded childhood, solitary sighs, and repeated emphasis on '独自过'.
+[intro] 灯光昏黄小木桌
+[verse] 床前那轮月又圆
+照着异乡这间屋
+影子拉得老长老长
+思绪飞回儿时巷
+[pre-chorus] 母亲的手还温暖
+父亲的笑声还在耳旁
+[chorus] 故乡啊 你在多远
+月光却总能找到我
+一杯清茶 一声轻叹
+今夜又要独自过
+[verse] 窗外风吹老槐树
+叶落纷纷像当年
+孩童嬉戏声仿佛
+还在耳边轻轻响
+[pre-chorus] 如今漂泊已多年
+口音都带了别处腔
+[chorus] 故乡啊 你在多远
+月光却总能找到我
+一杯清茶 一声轻叹
+今夜又要独自过
+[bridge] 如果能乘着这月光回去
+该多好 该多好
+哪怕只看一眼也好
+[chorus] 故乡啊 你在多远
+月光却总能找到我
+一杯清茶 一声轻叹
+今夜又要独自过
+[outro] 独自过 独自过
+
+===== mandy_211 | 蒹葭雾语 | zh | emotional ballad, 78 bpm, F major, piano, strings, soft pads, warm mature female vocal, mandarin
+# judge: Classic separation lament: unreachable beloved, fading memories, sighs, cold reality, and permanent divide across misty waters.
+[intro] (轻柔钢琴)
+雾在水面缓缓升起
+
+[verse]
+蒹葭苍苍露未干
+我在岸边等了又等
+你的身影隔着秋水
+像旧信一样模糊不清
+
+[pre-chorus]
+晨光穿透层层迷雾
+心跳和波浪一同起伏
+
+[chorus]
+你在对岸我在这里
+隔水相望却无法靠近
+追寻的声音被风吹散
+只剩回忆在心底回旋
+
+[verse]
+曾经的誓言如潮水
+如今只剩空空的船
+我低声问着过去的你
+为何总在梦里出现
+
+[pre-chorus]
+芦苇摇晃像在叹息
+时光不肯为谁停息
+
+[chorus]
+你在对岸我在这里
+隔水相望却无法靠近
+追寻的声音被风吹散
+只剩回忆在心底回旋
+
+[bridge]
+如果能穿越那层雾
+我会告诉你所有思念
+可现实总是冰冷无情
+把我们永远分开两边
+
+[chorus]
+你在对岸我在这里
+隔水相望却无法靠近
+追寻的声音被风吹散
+化作晨雾飘向天际
+
+[outro]
+蒹葭苍苍... 露已干
+(钢琴渐弱)
+
+===== mandy_223 | 江边余烬 | zh | blues rock, 82 bpm, A minor, slide guitar, organ, shuffle drums, warm mature female vocal, mandarin
+# judge: Mournful widow waiting by cold ashes, lost alliance, absent husband, lingering grief and fading warmth.
+[intro] 夜风吹过旧河湾
+[verse] 炉火映着空竹篮 孩子睡在身边
+木桌上的残茶还带着他的温度
+[pre-chorus] 远处隐约传来马蹄 像命运不肯停息
+[chorus] 火光吞没千帆 联盟一夜成灰
+我在岸边守着 守着你未归的被窝
+[verse] 布鞋沾满昨夜的泥 灯油快要耗尽
+邻家妇人低声说 胜败从来不由人
+[pre-chorus] 孩子梦里喊着爹 我只能轻轻应着
+[chorus] 火光吞没千帆 联盟一夜成灰
+我在岸边守着 守着你未归的被窝
+[bridge] 如果明天仍是乱世 我愿把余生都折成纸船
+漂进你曾经站过的江心
+[chorus] 火光吞没千帆 联盟一夜成灰
+我在岸边守着 守着最后一点余温
+[outro] 江风吹 吹不散这炉灰...
+
+===== mandy_224 | 深夜权谋 | zh | contemporary R&B, 90 bpm, D minor, warm Rhodes, 808-lite kick, silky pads, warm mature female vocal, mandarin
+# judge: Oppressive regret, isolation in power, lost family, cold suspicion, and inescapable dark reflection.
+[intro] 月光落在空杯上
+[verse] 书房里只剩灯一盏 影子比人还长
+我又想起那句誓言 如今成了笑谈
+[pre-chorus] 心腹的信刚拆开 字里藏着刀光
+[chorus] 雄心像这杯冷酒 越喝越烫喉咙
+多疑是把双刃剑 伤人先伤自己
+[verse] 窗外秋风扫落叶 像战场上的残旗
+我把地图铺满桌 却看不清前路
+[pre-chorus] 儿子们的笑声远了 权力把亲情冻住
+[chorus] 雄心像这杯冷酒 越喝越烫喉咙
+多疑是把双刃剑 伤人先伤自己
+[bridge] 如果能回到当年渡河的那一晚
+我会不会放下剑 只做一个父亲
+[chorus] 雄心像这杯冷酒 越喝越烫喉咙
+多疑是把双刃剑 把我锁在深夜里
+[outro] 灯灭了 梦却醒不了...
+
+===== mandy_227 | 雨后灯影 | zh | contemporary R&B, 100 bpm, D major, warm Rhodes, 808-lite kick, silky pads, warm mature female vocal, mandarin
+# judge: Overall wistful ghost romance about fleeting encounter, loss at dawn, memories of past lives, and fading away.
+[intro] 雷声远去
+[verse] 窗外大雨刚停歇
+书桌上墨迹还未干
+忽然一阵冷风吹
+灯火晃动现红颜
+[pre-chorus] 她微笑不语
+眉间藏着千年故事
+[chorus] 这一夜人鬼相依
+风暴过后心却平静
+前世今生都化作
+指尖轻轻的温度
+[verse] 她讲那旧时山中路
+我念新写的半阕词
+[pre-chorus] 烛光照亮她的侧脸
+像梦又像真的温柔
+[chorus] 这一夜人鬼相依
+风暴过后心却平静
+前世今生都化作
+指尖轻轻的温度
+[bridge] 天亮她会随雾散去
+我却记住这场相遇
+[chorus] 这一夜人鬼相依
+风暴过后心却平静
+前世今生都化作
+指尖轻轻的温度
+[outro] 雨后灯影… 灯影…
+
+===== mandy_235 | 巷口旧梦 | zh | modern pop, 122 bpm, C major, synth keys, punchy drums, bass, warm mature female vocal, mandarin
+# judge: Mournful reflection on faded glory, lost prosperity, sighs over transience, and quiet感慨 at ruins.
+[intro] 午夜街灯闪烁
+[verse] 曾经朱门高悬今已斑驳
+燕子飞来又飞走几回
+巷子里卖花人低声叫卖
+像在诉说兴亡轮回
+[pre-chorus] 王谢堂前灯火
+如今照着谁家窗
+[chorus] 寻常巷口看潮起潮落
+百姓故事写满青石板
+繁华落尽只剩月光温柔
+照着后来人静静感慨
+[verse] 历史如风吹过旧门楣
+笑语喧哗早已成云烟
+[pre-chorus] 富贵荣华转眼空
+留下几声叹息
+[chorus] 寻常巷口看潮起潮落
+百姓故事写满青石板
+繁华落尽只剩月光温柔
+照着后来人静静感慨
+[bridge] 谁又在重复相同的轨迹
+谁又在夜里轻声问自己
+[chorus] 寻常巷口看潮起潮落
+我们都是过客一瞬间
+[Outro] 月光依旧…静静照着
+
+===== mandy_237 | 云间残笺 | zh | electronic dream pop, 126 bpm, D minor, analog synths, sidechain pads, crisp electronic drums, warm mature female vocal, mandarin
+# judge: overall mournful tone of faded memories, lost love, isolation, regret and lingering sadness
+[intro]
+夜色像墨一样晕开
+[intro]
+
+[verse]
+案上那封未寄的信
+字迹已模糊不清
+花瓣随风飘向远方
+像我散落的思念
+
+[pre-chorus]
+月光穿过薄窗纸
+照在空了的酒杯
+
+[chorus]
+云中锦书何处寻
+花自飘零水自流
+心事无人能懂
+只能留给这深夜
+
+[verse]
+灯火摇曳映孤影
+回忆像潮水涌来
+曾经的笑声还清晰
+如今只剩冷风吹
+
+[pre-chorus]
+月光穿过薄窗纸
+照在空了的酒杯
+
+[chorus]
+云中锦书何处寻
+花自飘零水自流
+心事无人能懂
+只能留给这深夜
+
+[bridge]
+如果能回到那时
+我是否还会写下那句
+如今字句成灰烬
+只剩窗外不停的雨
+
+[chorus]
+云中锦书何处寻
+花自飘零水自流
+心事无人能懂
+只能留给这深夜
+
+[outro]
+夜色像墨一样晕开
+花瓣还在飘
+
+===== mandy_241 | 水岸采荇 | zh | acoustic folk, 94 bpm, C minor, acoustic guitar, light percussion, harmonica, warm mature female vocal, mandarin
+# judge: persistent gentle longing, unfulfilled yearning and wistful reflection on endless desire
+[intro] (gentle guitar arpeggio)
+河水静静流
+[verse] 岸边荇菜摇曳在风里
+我提竹篮走过长堤
+目光越过水面寻觅
+[pre-chorus] 那身影总在远处模糊
+[chorus] 求而不得的温柔向往
+像这河水绵延不绝
+心事随采摘的手指
+轻轻落在篮底
+[verse] 晨光洒在芦苇尖上
+脚步丈量每一段旅程
+山路弯弯通向何方
+[pre-chorus] 思念化作手中露珠
+[chorus] 求而不得的温柔向往
+像这河水绵延不绝
+心事随采摘的手指
+轻轻落在篮底
+[bridge] 或许不必急于抵达
+路上的风景已足够
+[chorus] 求而不得的温柔向往
+像这河水绵延不绝
+心事随采摘的手指
+轻轻落在篮底
+[outro] (harmonica fades)
+落在篮底
+
+===== mandy_253 | 盛宴将散 | zh | chinese traditional fusion, 92 bpm, B minor, guzheng, dizi, erhu, soft frame drum, warm mature female vocal, mandarin
+# judge: Explicitly about fading glory, empty halls, loss of splendor, vanished people, and dreams turning to emptiness.
+[intro] 雕梁画栋渐斑驳
+[verse] 曾经金玉满堂 如今蛛网挂角
+[pre-chorus] 笙歌犹在耳边 却已人去楼空
+[chorus] 繁华终会散 盛宴总要收
+一曲红楼梦 醒来皆是空
+[verse] 宝玉黛玉故事 化作秋风落叶
+[pre-chorus] 十二金钗如今 何处寻芳踪
+[chorus] 繁华终会散 盛宴总要收
+一曲红楼梦 醒来皆是空
+[bridge] 叹世事无常 荣辱转头空
+唯有青山依旧 默默对苍穹
+[chorus] 繁华终会散 盛宴总要收
+一曲红楼梦 醒来皆是空
+[outro] 盛宴 将散
+
+===== mandy_256 | 月出之时 | zh | modern pop, 114 bpm, F major, synth keys, punchy drums, bass, warm mature female vocal, mandarin
+# judge: Heavy longing, silent longing for absent person, anxiety, trembling, and frozen stillness under the moon.
+[intro] (synth shimmer)
+月光又一次降临
+[verse] 秋风拂过湖面 银辉洒满小径
+思念像藤蔓缠绕心头
+你的身影在树影里若隐若现
+[pre-chorus] 心跳随着潮汐起伏
+[chorus] 月下思念如潮水涌来
+柔美的光却带来不安
+想你的时候世界都安静
+只剩下心跳和风的低语
+[verse] 夏虫早已沉默 冬雪还在等待
+季节轮转我却停在原地
+每一次抬头都看见你的轮廓
+[pre-chorus] 手指触碰冰冷的窗
+[chorus] 月下思念如潮水涌来
+柔美的光却带来不安
+想你的时候世界都安静
+只剩下心跳和风的低语
+[bridge] 如果月亮能传递消息
+就告诉它我的颤抖和温柔
+别让我在思念中枯萎
+[chorus] 月下思念如潮水涌来
+柔美的光却带来不安
+想你的时候世界都安静
+只剩下心跳和风的低语
+[outro] (synth fade) 只剩下心跳...
+
+===== summer_203 | 渭城雨后 | zh | spoken-sung soft hip-hop beat, 94 bpm, F major, lofi drums, warm bass, vinyl texture, sweet healing female vocal, mandarin
+# judge: Farewell, separation, heavy hearts, nostalgia for lost times, and wistful well-wishes dominate.
+[intro] (lofi vinyl crackle + soft beat)
+[verse] 清晨雨刚停 空气还带着湿
+我把酒杯斟满 递到你手里
+城外柳树绿得正好
+却要送你去那遥远的西
+[pre-chorus] 朋友啊 这一程山高水远
+别忘了记得写信报平安
+[chorus] 渭城朝雨浥轻尘
+劝君更尽一杯酒
+西出阳关无故人
+路上照顾好自己
+[verse] 你背着行囊 脚步有些沉
+我强颜欢笑 心里却翻腾
+昨日还一起看花饮茶
+今日就要各奔天涯路
+[pre-chorus] 雨后天空蓝得发亮
+像我们曾经的年少时光
+[chorus] 渭城朝雨浥轻尘
+劝君更尽一杯酒
+西出阳关无故人
+路上照顾好自己
+[bridge] (spoken) 如果还能再见 希望还是老样子
+笑起来眼睛弯弯的你
+[chorus] 渭城朝雨浥轻尘
+这一杯我替你喝完
+西出阳关无故人
+但愿你心里永远有春天
+[outro] (beat slows, vinyl fade with distant dizi)
+
+===== summer_205 | 桃源对话 | zh | contemporary R&B, 94 bpm, A major, warm Rhodes, 808-lite kick, silky pads, sweet healing female vocal, mandarin
+# judge: Nostalgic longing for lost paradise, irreversible change, sighs, and reflective melancholy.
+[intro]
+(soft rhodes and gentle pad swell)
+
+[verse]
+夜风吹过我问你当初为何离开
+山外的人说这里只是传说
+你笑而不语指着溪边野花
+说时间在这里从来不流动
+
+[pre-chorus]
+心跳跟着鼓点慢慢下沉
+仿佛回到千年前的黄昏
+
+[chorus]
+桃源啊你还在吗
+我迷路在钢筋水泥的梦里
+归去却找不到来时的路
+只剩记忆在耳边轻轻呢喃
+
+[verse]
+你说世人总在追逐虚妄的光
+我却在灯火阑珊处想起你
+如果能再走一次那条小径
+我会选择永远留在你的故事
+
+[pre-chorus]
+指尖划过水面泛起涟漪
+每一圈都是未完的叹息
+
+[chorus]
+桃源啊你还在吗
+我迷路在钢筋水泥的梦里
+归去却找不到来时的路
+只剩记忆在耳边轻轻呢喃
+
+[bridge]
+如果过去能与现在说说话
+它会不会劝我别再回头找它
+
+[chorus]
+桃源啊你还在吗
+就算世界早已变了模样
+归去的心却永远不会老
+我在梦里终于找到了家
+
+[outro]
+桃源... 还在吗... (fading pads)
+
+===== summer_209 | 月出思 | zh | soulful gospel-tinged, 80 bpm, C minor, organ, choir pads, clap groove, sweet healing female vocal, mandarin
+# judge: Deep longing, sorrow, trembling soul, fading moon, and unending wistful yearning.
+[intro] 月光又照在窗前
+[verse] 皎洁月出东山头 照见我心底的愁
+柔美夜色藏不安 思念如潮水涌流
+[pre-chorus] 想你的时候风也轻 却吹不散心头的影
+[chorus] 月下低声呼唤你 灵魂在轻轻颤抖
+不安与温柔交织 化作这夜的歌声
+[verse] 秋叶落下铺满地 季节把思念染红
+你的身影在月光里 若隐若现那么动容
+[pre-chorus] 想要靠近却又怕 惊扰这梦的宁静
+[chorus] 月下低声呼唤你 灵魂在轻轻颤抖
+不安与温柔交织 化作这夜的歌声
+[bridge] 当月亮慢慢西沉 我依然站在这里
+用最柔软的心跳 回应那遥远的呼吸
+[outro] 月出东山 月落西山
+思念不灭 直到天亮
+
+===== summer_215 | 夜读修身 | zh | chinese traditional fusion, 94 bpm, A minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Heavy reflective tone on diligence, regret for wasted youth, enduring hardship, and moral exhortation in a quiet night setting.
+[intro]
+灯影摇 夜已深
+
+[verse]
+古书摊开在案前
+窗外星河静静转
+修身先要正其心
+齐家方能立世间
+
+[pre-chorus]
+浮华如烟随风散
+唯有节操留心间
+
+[chorus]
+学如逆水行舟 不可片刻松懈
+身正影直无愧 方能照亮长夜
+劝君勤读古今 莫负大好时光
+一寸光阴一寸金 寸金难买寸光
+
+[verse]
+少年不知勤学苦
+老来方悔读书迟
+竹节虽弯心不折
+松柏凌霜志更直
+
+[pre-chorus]
+夜深人静思前路
+灯火伴我到天明
+
+[chorus]
+学如逆水行舟 不可片刻松懈
+身正影直无愧 方能照亮长夜
+劝君勤读古今 莫负大好时光
+一寸光阴一寸金 寸金难买寸光
+
+[bridge]
+齐家治国平天下
+先从自身做起吧
+尘世纷扰皆过眼
+唯有德行永流传
+
+[chorus]
+学如逆水行舟 不可片刻松懈
+身正影直无愧 方能照亮长夜
+劝君勤读古今 莫负大好时光
+一寸光阴一寸金 寸金难买寸光
+
+[outro]
+灯影摇 夜已深
+晨光渐起又新篇
+
+===== summer_216 | 凤印 | zh | chinese traditional fusion, 88 bpm, C minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Overall oppressive fatigue, loneliness, invisible burdens, and entrapment in a luxurious but painful cage.
+[intro] 灯火阑珊 算盘声起
+[verse] 珠帘后我执掌权柄 笑容藏着多少锋芒
+下人低头 家族兴衰 一念之间决定方向
+[pre-chorus] 夜深时分卸下妆容 肩膀压着无形山岳
+[chorus] 精明如刀 强势如火 背后却是无尽疲惫
+谁能懂这华丽牢笼 谁能解这层层枷锁
+[verse] 算尽天机算不尽人心 笑脸迎人笑里带刺
+锦衣玉食却如履薄冰 每一步都不能踏错
+[pre-chorus] 镜中女子不再年轻 眼底写满孤独故事
+[chorus] 精明如刀 强势如火 背后却是无尽疲惫
+谁能懂这华丽牢笼 谁能解这层层枷锁
+[bridge] 倘若能放下一切 做回那山间清风
+可我早已走得太远 回不去了
+[chorus] 精明如刀 强势如火 背后却是无尽疲惫
+谁能懂这华丽牢笼 谁能解这层层枷锁
+[outro] 层层枷锁 灯火阑珊
+
+===== summer_217 | 赤壁月 | zh | chinese traditional fusion, 86 bpm, E minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Wistful meditation on life's brevity, regrets, escaping worldly stress, and singing out all life's regrets under the moon.
+[intro] 江水东流
+[verse] 明月依旧悬在赤壁 照着千年不变的浪
+我却已不是当年少年 手中酒杯微微发烫
+[pre-chorus] 人生如梦 一樽还酹江月
+[chorus] 人生短暂 江月永恒 何必苦苦追逐功名
+一叶扁舟 笑看云烟 心中自有天地宽
+[verse] 城中高楼灯火通明 却比不上这江上清风
+手机里塞满未读消息 心却想逃到水天一色
+[pre-chorus] 放下算计 放下得失 让月光洗去一身尘
+[chorus] 人生短暂 江月永恒 何必苦苦追逐功名
+一叶扁舟 笑看云烟 心中自有天地宽
+[bridge] 假如明天不再醒来 我也要把这酒喝完
+对着月亮高声歌唱 唱出这一生所有遗憾
+[chorus] 人生短暂 江月永恒 何必苦苦追逐功名
+一叶扁舟 笑看云烟 心中自有天地宽
+[outro] 天地宽 江月长存
+
+===== summer_220 | 乌衣旧巷 | zh | synthwave, 116 bpm, Bb major, arpeggiated synth, gated reverb drums, sweet healing female vocal, mandarin
+# judge: Nostalgic reflection on faded glory, rise and fall, vanished prosperity, and the passage of time leaving only moonlight.
+[intro] 夕阳斜照朱雀桥
+[verse] 曾经王谢堂前燕，如今飞入百姓家
+时光像霓虹闪烁不停，兴亡故事随风吹散
+[pre-chorus] 对着旧巷轻声问一句，当年繁华今何在
+[chorus] 寻常巷陌换新颜，兴亡更替如潮来
+昨日权贵今日尘埃，唯有月光仍照来
+[verse] 对话古人隔着千年雾，笑我痴心问兴衰
+小楼昨夜又东风，百姓灯火最暖心怀
+[pre-chorus] 对着旧巷轻声问一句，当年繁华今何在
+[chorus] 寻常巷陌换新颜，兴亡更替如潮来
+昨日权贵今日尘埃，唯有月光仍照来
+[bridge] 历史车轮永不停，转过悲欢与荣枯
+[chorus] 寻常巷陌换新颜，兴亡更替如潮来
+昨日权贵今日尘埃，唯有月光仍照来
+[outro] 巷口灯火，照见今生
+
+===== summer_225 | 梦回沙场 | zh | modern pop, 120 bpm, Bb major, synth keys, punchy drums, bass, sweet healing female vocal, mandarin
+# judge: Reflective on faded youth, unfulfilled ambitions, white hair, empty hands, and lingering regret.
+[intro] 风吹过窗帘
+[verse] 枕边又响起铁马金戈声
+白发在镜中嘲笑当年的我
+[pre-chorus] 少年时挥剑指天喊破喉
+如今只剩窗前一盏灯
+[chorus] 梦里我还在沙场点兵
+醒来却只剩空空双手
+那些未酬的壮志啊
+化作夜雨敲打心头
+[verse] 你问我后悔吗走过的路
+我笑着摇头却转过脸去
+[pre-chorus] 时光最会磨平人的棱角
+却磨不掉心底那声吼
+[chorus] 梦里我还在沙场点兵
+醒来却只剩空空双手
+那些未酬的壮志啊
+化作夜雨敲打心头
+[bridge] 如果能再年轻一次
+我还是会选择那条路
+[chorus] 梦里我还在沙场点兵
+就算醒来仍是白发苍苍
+[outro] 风吹过窗帘
+一切归于平静
+
+===== summer_228 | 雾岸低语 | zh | waltz ballad, 74 bpm, Bb major, 3/4 piano, violin, soft upright bass, sweet healing female vocal, mandarin
+# judge: Longing across misty shores, separation, faded time, sighs, and unbridgeable distance.
+[intro] 晨风轻拂过河湾
+[verse] 蒹葭苍苍露未干
+我站在此岸望你
+身影隐在薄雾间
+[pre-chorus] 溯流而上心却乱
+道路崎岖梦也寒
+[chorus] 你若在彼岸呼唤
+我愿涉水去相见
+纵然秋水漫无边
+思念化作一叶船
+[verse] 往事如潮声不断
+旧诗句里藏着叹
+[pre-chorus] 时间像那白露散
+转眼就已不见面
+[chorus] 你若在彼岸呼唤
+我愿涉水去相见
+纵然秋水漫无边
+思念化作一叶船
+[bridge] 对话从前那月光
+问它为何总阻挡
+[chorus] 你若在彼岸呼唤
+我愿化作风去伴
+哪怕两岸永相望
+心却早已越过岸
+[outro] 蒹葭苍苍露未干
+我还在此岸轻唱
+
+===== summer_231 | 紧箍的低语 | zh | alternative metal, 146 bpm, A minor, distorted guitar, tight drums, bass growl, sweet healing female vocal, mandarin
+# judge: Overall reflective on lost rebellion, scars, taming of spirit, and quiet acceptance of small domestic life; heavy nostalgic melancholy.
+[intro] 夜风吹过旧窗台
+[verse] 铁链还挂在墙角 锈迹斑斑像旧伤
+我把金箍轻轻放在桌上 它不再发光
+厨房里米饭冒着热气 你低头吃饭不说话
+[pre-chorus] 曾经翻江倒海的脾气 如今只剩一声叹
+[chorus] 戴上它我学会了温柔 学会把天地缩小成一碗汤
+反叛的火烧成灰 却长出新的翅膀
+[verse] 窗外月亮还是那轮月亮 照着我笨拙的手
+洗碗时想起大闹天宫 如今只剩洗碗水在流
+[pre-chorus] 你说成长就是把刺收起 把心交给一盏灯
+[chorus] 戴上它我学会了温柔 学会把天地缩小成一碗汤
+反叛的火烧成灰 却长出新的翅膀
+[bridge] 也许神佛早知道 自由不是没有边
+而是把边放进心里 再慢慢去走完
+[outro] 紧箍静静躺在抽屉 锈迹像一道旧疤
+我笑着关上灯 明天还要早起做饭
+
+===== summer_232 | 宴散 | zh | chinese traditional fusion, 88 bpm, G major, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Core theme of banquet ending, fading glory, farewell, sighs, burying stories; pervasive wistful and mournful farewell mood.
+[intro] 烛影摇红
+[verse] 你问我当年雕梁画栋 可还记得那夜笙歌
+我低头拨弄残茶 笑说繁华本是风中烛
+院子里落花铺满石径 像谁写下的旧账
+[pre-chorus] 盛宴总有散场时 笑语成灰
+[chorus] 让它散吧 让它散吧 让金玉楼台化作云烟
+我与你对坐灯下 说一句来世再见
+[verse] 墙角那架旧琴还留着弦 却无人再弹《广陵散》
+儿孙们在门外嬉笑 不知门外已是秋天
+[pre-chorus] 盛宴总有散场时 笑语成灰
+[chorus] 让它散吧 让它散吧 让金玉楼台化作云烟
+我与你对坐灯下 说一句来世再见
+[bridge] 风吹过回廊 仿佛听见祖辈的叹息
+月光洒在残席上 像一场迟到的告别
+[outro] 烛已灭 茶已凉 明日我仍会把落花扫进土里
+把故事轻轻埋下 等下一个轮回
+
+===== summer_241 | 凤途 | zh | spoken-sung soft hip-hop beat, 92 bpm, G major, lofi drums, warm bass, vinyl texture, sweet healing female vocal, mandarin
+# judge: Overall mood is weary, lonely, burdened by responsibility, self-harm through strength, silent sighs, exhaustion, and inescapable fate.
+[intro]
+脚步声 回荡在长廊
+
+[verse]
+我走在荣府的石板路上 算计着每一步
+笑容藏锋芒 眼神却疲惫
+谁知这强势背后 压着多少夜不能寐
+
+[pre-chorus]
+账本翻过一页又一页 心事堆成山
+
+[chorus]
+精明如刀却割伤自己 强势外壳下是无声叹息
+这条路太长太陡 肩上责任如铁
+却仍要笑着走下去 直到灯火阑珊
+
+[verse]
+从早堂到后院 每一句安排都精准
+下人敬我畏我 可谁懂这孤独的权
+夜晚卸下妆容 镜中人满眼倦
+
+[pre-chorus]
+风雨欲来时 我仍站在最前
+
+[chorus]
+精明如刀却割伤自己 强势外壳下是无声叹息
+这条路太长太陡 肩上责任如铁
+却仍要笑着走下去 直到灯火阑珊
+
+[bridge]
+若能放下一切 也许能轻松些
+但命运推我向前 无法回头
+
+[chorus]
+精明如刀却割伤自己 强势外壳下是无声叹息
+这条路太长太陡 肩上责任如铁
+却仍要笑着走下去 直到灯火阑珊
+
+[outro]
+脚步声渐远... 在长廊尽头
+
+===== summer_253 | 床前明月 | zh | classical crossover, 86 bpm, C major, string quartet, piano, light timpani, sweet healing female vocal, mandarin
+# judge: Nostalgic longing for absent family/home, inability to return, wistful moonlit memories of loss and separation.
+[intro] 月光如水 洒满窗台
+[verse] 异乡的枕头 总是不够软
+今夜又想起 屋后那棵老树
+[pre-chorus] 故乡的路 还被月亮照着吗
+[chorus] 低头思故乡 心却飞不回去
+只能把月光 折成一封家书
+[verse] 母亲的白发 父亲的咳嗽
+都化作今晚 这片温柔的银辉
+[pre-chorus] 游子在远方 影子被拉得很长
+[chorus] 低头思故乡 心却飞不回去
+只能把月光 折成一封家书
+[bridge] 何时才能放下行囊 推开那扇旧门
+让月光照进堂屋 也照亮我的归途
+[outro] 月光如水 静静流淌
+静静流淌
+
+===== summer_258 | 河畔的低语 | zh | chinese traditional fusion, 90 bpm, E minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Unattainable longing, unreachable beloved, endless waiting and wistful sighs across the water.
+[intro] 风轻轻吹过水面
+[verse] 我站在岸边看芦苇摇晃
+心里的渴望像晨雾一样
+采一把荇菜却握不住思念
+[pre-chorus] 你的影子在对岸若隐若现
+温柔的目光让我无法走远
+[chorus] 求之不得的温柔向往
+在水一方却触不到肩膀
+心跳随着波纹慢慢荡漾
+这份情意藏在每一次张望
+[verse] 采摘的双手沾满水珠
+梦里总能听见你的脚步
+现实却像薄雾遮住视线
+[pre-chorus] 我低声呼唤却只剩回音
+这份等待像无尽的星辰
+[chorus] 求之不得的温柔向往
+在水一方却触不到肩膀
+心跳随着波纹慢慢荡漾
+这份情意藏在每一次张望
+[bridge] 如果时光能为我停留
+我愿化作那水边的清风
+[chorus] 求之不得的温柔向往
+在水一方却触不到肩膀
+心跳随着波纹慢慢荡漾
+这份情意化作永恒的歌
+[outro] 风轻轻吹过... 水面
+
+===== kelly_204 | Island Lullaby | en | classical crossover, 82 bpm, E minor, string quartet, piano, light timpani, bright expressive female vocal, english
+# judge: Reflective exile, fading magic, ghosts, farewell to power, quiet unwinding lullaby-like sadness and loss.
+[intro]
+(string quartet and soft piano arpeggios)
+
+[verse]
+Candles flicker on the weathered sill
+Moon paints silver on the breaking waves
+All the spells I cast have turned to dust
+Yet forgiveness tastes like coming rain
+
+[pre-chorus]
+Ghosts of kings still dance around the fire
+But their anger cools with every hour
+
+[chorus]
+This island holds me like a lullaby
+Exile taught me how to say goodbye
+Magic fades but mercy multiplies
+Under starlight, everything unwinds
+
+[verse]
+Books lie open on the wooden table
+Words of power slowly lose their hold
+Daughter's laughter echoes through the trees
+Warmer than any charm I ever spoke
+
+[pre-chorus]
+Tempests bow their heads and drift away
+Leaving quiet where the thunder played
+
+[chorus]
+This island holds me like a lullaby
+Exile taught me how to say goodbye
+Magic fades but mercy multiplies
+Under starlight, everything unwinds
+
+[bridge]
+Let the ships sail home with open hearts
+I release the past into the dark
+
+[chorus]
+This island holds its final lullaby
+Exile ends beneath forgiving skies
+Magic ends where human kindness starts
+In the silence, healing finally arrives
+
+[outro]
+Lullaby... carries me home... (strings decrescendo)
+
+===== kelly_206 | Summer's Eternal Road | en | chinese traditional fusion, 90 bpm, A major, guzheng, dizi, erhu, soft frame drum, bright expressive female vocal, english
+# judge: Nostalgic-sad remembrance of fading beauty, dying roses, storms and enduring memory of what is gone.
+[intro] Wheels turn under golden sky
+[verse] Your summer smile fades in the rearview mirror
+Time writes its cruel lines on every flower
+[pre-chorus] Yet I carry your light in every mile I drive
+[chorus] I will remember you when the roses die
+Your beauty lives inside these wandering eyes
+Through every storm and every quiet dawn
+Your name becomes the road I'm traveling on
+[verse] Years may pull the color from the leaves
+But memory keeps the garden evergreen
+[pre-chorus] I sing your name into the open wind
+[chorus] I will remember you when the roses die
+Your beauty lives inside these wandering eyes
+Through every storm and every quiet dawn
+Your name becomes the road I'm traveling on
+[bridge] Even when my hands grow tired and old
+Your voice still leads me forward down the road
+[chorus] I will remember you when the roses die
+Your beauty lives inside these wandering eyes
+Through every storm and every quiet dawn
+Your name becomes the road I'm traveling on
+[outro] The journey ends but you remain
+
+===== kelly_208 | Moorlight Static | en | synthwave, 106 bpm, F major, arpeggiated synth, gated reverb drums, bright expressive female vocal, english
+# judge: Overall mood is mournful and lonely: ghosts, obsession, empty house, lingering scent, talking to empty chairs, porch light for what’s gone.
+[intro] Static on the glass
+[verse] Kitchen lights are low, coffee going cold
+Your silhouette still moves across the floor
+I trace the same old circles on the tablecloth
+Outside the city hums but I hear the moor
+[pre-chorus] Wind rattles the window like it used to knock
+[chorus] Wild hearts don't die they just change their shape
+Obsession lingers in the aftertaste
+I keep the porch light on for ghosts that never leave
+In this quiet house built on make-believe
+[verse] Laundry folded neat, your scent still on the sheets
+I talk to empty chairs like they're listening
+The clock forgets to tick when midnight comes again
+I swear I hear your boots crossing the landing
+[pre-chorus] Thunder rolls far away like distant hooves
+[chorus] Wild hearts don't die they just change their shape
+Obsession lingers in the aftertaste
+I keep the porch light on for ghosts that never leave
+In this quiet house built on make-believe
+[bridge] Maybe love like ours was never meant to rest
+It grows in darkness, it thrives in the unrest
+[chorus] Wild hearts don't die they just change their shape
+Obsession lingers in the aftertaste
+I keep the porch light on for ghosts that never leave
+Even when the morning takes you away from me
+[outro] Static on the glass... fades slow
+
+===== kelly_217 | Garden in the Rearview | en | blues rock, 86 bpm, B minor, slide guitar, organ, shuffle drums, bright expressive female vocal, english
+# judge: Overall mournful and regretful: lost garden/light, broken pride, staring at life left behind, fallen stars, weeds winning, midnight isolation.
+[intro]
+Midnight clock is ticking slow
+Smoke is curling round the glow
+
+[verse]
+I wore that crown of pride so well
+Thought the heavens answered when I fell
+Now the garden gates are locked and chained
+And every perfect leaf is stained
+
+[pre-chorus]
+Whiskey burns but it don't lie
+Mirror shows a broken sky
+
+[chorus]
+I lost the garden, lost the light
+Chased the thunder through the night
+Pride goes walking, pride goes blind
+Now I'm staring at the life I left behind
+
+[verse]
+Used to walk where rivers sang
+Now the same road feels like pain
+Every mile marker whispers low
+This is what you chose, now you know
+
+[pre-chorus]
+Neon signs and empty bars
+Can't replace those fallen stars
+
+[chorus]
+I lost the garden, lost the light
+Chased the thunder through the night
+Pride goes walking, pride goes blind
+Now I'm staring at the life I left behind
+
+[bridge]
+If I could kneel where the fruit once grew
+Would the roots remember who I was to you
+Or have the weeds already won
+
+[chorus]
+I lost the garden, lost the light
+But the memory still burns bright
+Pride goes walking, pride goes blind
+Yet somewhere deep the heart still tries to climb
+
+[outro]
+Midnight clock is ticking slow
+Smoke is curling round the glow
+
+===== kelly_221 | Autumn Constellation | en | jazz pop, 96 bpm, A major, upright bass, brushed drums, Rhodes piano, muted trumpet, bright expressive female vocal, english
+# judge: overall wistful and bittersweet autumnal reflection on star-crossed love, frost, fading, loss of summer and cold erasing
+[intro] (soft brushed snare and Rhodes)
+Falling leaves write your name again
+
+[verse] Pumpkin streetlights flicker like distant stars
+We dance beneath the harvest moon in borrowed cars
+Fate drew the map in crimson ink and gold
+Two hearts that winter swore it couldn't hold
+
+[pre-chorus] Night wind carries scattered seeds of doubt
+But your eyes still pull the curtains out
+
+[chorus] Star-crossed we burn in seasonal flame
+Love written in frost yet somehow the same
+I'll meet you where the maple leaves complain
+Our story lives inside the autumn rain
+
+[verse] Bare branches frame the city skyline glow
+Your laugh still echoes softer than the snow
+Forbidden fruit tastes sweeter in the fall
+We choose each other every time night calls
+
+[pre-chorus] Planets shift but we refuse to part
+Two fixed points inside a changing heart
+
+[chorus] Star-crossed we burn in seasonal flame
+Love written in frost yet somehow the same
+I'll meet you where the maple leaves complain
+Our story lives inside the autumn rain
+
+[bridge] Let the equinox rewrite our fate
+We'll be the constant no cold can erase
+Even when the garden turns to gray
+Our summer hides in every shortened day
+
+[chorus] Star-crossed we burn in seasonal flame
+Love written in frost yet somehow the same
+I'll meet you where the bare trees call your name
+Our story lives inside the autumn rain
+
+[outro] (muted trumpet fades)
+Falling leaves still write your name
+
+===== kelly_226 | Summer Stays | en | spoken-sung soft hip-hop beat, 86 bpm, Bb major, lofi drums, warm bass, vinyl texture, bright expressive female vocal, english
+# judge: nostalgic-sad longing for absent summer love, fading roses, stubborn memories against frost and dying beauty
+[intro] Yeah… let me talk to you
+[verse] Your smile hits different when the leaves begin to fall
+Like the sun is trying hard to remember June
+[pre-chorus] Time keeps stealing colors from the garden
+But I refuse to let it take your light
+[chorus] You are the summer that never really leaves
+Even when the calendar lies to me
+I write your name in every passing cloud
+So the wind can carry you back to me
+[verse] Roses fade but the memory stays warm
+Your laughter echoes in the empty swing
+[pre-chorus] Seasons change their minds but I stay stubborn
+Keeping every polaroid we ever took
+[chorus] You are the summer that never really leaves
+Even when the calendar lies to me
+I write your name in every passing cloud
+So the wind can carry you back to me
+[bridge] If beauty has to die then let it bloom again
+Inside the verses that I breathe for you
+[chorus] You are the summer that never really leaves
+A quiet promise that outlives the frost
+[outro] Yeah… summer stays
+
+===== kelly_228 | Down the Hollow Road | en | country folk, 98 bpm, C minor, steel guitar, acoustic, fiddle, bright expressive female vocal, english
+# judge: Overall dark, regretful journey through shadows, sins, debts, lost souls, darkening pines and judgment; even the final morning feels like reluctant resolution after heavy reflection.
+[intro] Leaves are falling early this year
+[verse] I walked the trail where the maples bleed red
+Footsteps echo with the sins I kept
+Every shadow seems to know my name
+[pre-chorus] The river sings a warning low
+But something pulls me deeper still
+[chorus] Down the hollow road I go
+Paying every debt I owe
+Guide me through the darkening pines
+Show me where the lost souls shine
+[verse] Summer thunder rolled through the ridge
+Now winter frost bites the guilty heart
+I hear the voices calling from below
+[pre-chorus] The path gets steep the light grows thin
+Yet a quiet hand stays on my back
+[chorus] Down the hollow road I go
+Paying every debt I owe
+Guide me through the darkening pines
+Show me where the lost souls shine
+[bridge] One small flame cuts the black ahead
+Like a lantern hung on judgment day
+[chorus] Down the hollow road I go
+Learning what I need to know
+Guide me through the darkening pines
+Bring me out when morning climbs
+[outro] Morning climbs... morning climbs
+
+===== kelly_234 | Hall of the Hollow | en | classical crossover, 84 bpm, C minor, string quartet, piano, light timpani, bright expressive female vocal, english
+# judge: Mournful aging hero in fading hall, winter frost, empty mead, silver hair, last roar and soft snow on blade; heavy sense of ending glory.
+[intro] Shadows lengthen on ancient stone
+[verse] The hall once rang with victory songs
+Now silence claims the rafters high
+A hero’s hair turns silver in the firelight
+[pre-chorus] Years weigh heavy on these shoulders
+Yet something stirs beneath the floor
+[chorus] Monster under the hall, hear it breathe
+Aging hero rises from his seat
+Winter frost creeps across the beam
+Still we fight what lives in our dreams
+[verse] Mead horns empty, tables bare
+Old scars itch when cold winds flare
+[pre-chorus] The beast that haunts these timber walls
+Waits for me as autumn falls
+[chorus] Monster under the hall, hear it breathe
+Aging hero rises from his seat
+Winter frost creeps across the beam
+Still we fight what lives in our dreams
+[bridge] One last winter, one last roar
+Let the young ones close the door
+[chorus] Monster under the hall, hear it breathe
+This fading heart will not retreat
+[Outro] Snow falls soft on the hero’s blade...
+
+===== kelly_235 | Arrival at Midnight | en | spoken-sung soft hip-hop beat, 92 bpm, A major, lofi drums, warm bass, vinyl texture, bright expressive female vocal, english
+# judge: Dark, oppressive gothic atmosphere of cold house, locked doors, hunger, whispers, ancient stares and dawn that stays far away.
+[intro] Carriage wheels on wet cobble
+[verse] Fog curls round the iron gates
+Suitcase heavy with secrets
+The house exhales cold air in waves
+[pre-chorus] Every lock clicks into place
+Every candle flickers twice
+[chorus] Night arrival, hunger calls
+Doors stay locked till morning falls
+Thirst that no red wine can tame
+Whispers crawling through the frame
+[verse] Guests are sleeping down the hall
+I count heartbeats through the wall
+[pre-chorus] Velvet curtains hide the view
+But the mirror shows someone new
+[chorus] Night arrival, hunger calls
+Doors stay locked till morning falls
+Thirst that no red wine can tame
+Whispers crawling through the frame
+[bridge] I taste the quiet in the air
+Feel the ancient hunger stare
+[chorus] Night arrival, hunger calls
+Some doors were never meant to open at all
+[Outro] Dawn is far... the key turns slow...
+
+===== kelly_237 | Quiet Magic | en | waltz ballad, 80 bpm, B minor, 3/4 piano, violin, soft upright bass, bright expressive female vocal, english
+# judge: Quiet, reflective farewell to magic and storm, fading into small exile, forgiveness and simple candlelight; overall wistful, bittersweet ending with sense of loss.
+[intro]
+Lanterns sway in gentle time
+Three-four heartbeat, yours and mine
+
+[verse]
+Dishes dry beside the sink
+Old spells gather dust I think
+Your hand finds mine across the table
+We don't need thunder anymore
+
+[pre-chorus]
+The island feels smaller now
+Just enough for us somehow
+
+[chorus]
+Let the final magic fade
+Into candlelight and lemonade
+Forgiveness tastes like bread we baked
+Exile ends in quiet grace
+
+[verse]
+Books are closed, the staff is gone
+We hum old tunes we used to scorn
+Daughter's laughter fills the room
+No more tempests, only moon
+
+[pre-chorus]
+The island feels smaller now
+Just enough for us somehow
+
+[chorus]
+Let the final magic fade
+Into candlelight and lemonade
+Forgiveness tastes like bread we baked
+Exile ends in quiet grace
+
+[bridge]
+I was a storm, you were the shore
+Now we're just two souls wanting more
+Of simple days and softer nights
+
+[chorus]
+Let the final magic fade
+Into candlelight and lemonade
+Forgiveness tastes like bread we baked
+Exile ends in quiet grace
+
+[outro]
+Lanterns sway… quiet magic stays…
+
+===== kelly_242 | Downward Spiral | en | emotional ballad, 70 bpm, B minor, piano, strings, soft pads, bright expressive female vocal, english
+# judge: falling through self-made dark, regret, consequences like blades, endless flame, burning stone
+[intro] The stairs keep turning
+[verse] I chose this path with open eyes
+Each circle pulls me deeper still
+Flames reflect what I denied
+[pre-chorus] Shadows whisper every name
+Of choices made in brighter days
+[chorus] I'm falling through the dark I made
+Consequences cut like blades
+Yet a quiet voice still calls my name
+Guiding me through endless flame
+[verse] The air grows thick with regret
+But forward is the only way
+[pre-chorus] Every level teaches truth
+I cannot run from what I choose
+[chorus] I'm falling through the dark I made
+Consequences cut like blades
+Yet a quiet voice still calls my name
+Guiding me through endless flame
+[bridge] Hands reach out from higher ground
+I learn to stand on burning stone
+[chorus] I'm falling through the dark I made
+Consequences cut like blades
+Yet a quiet voice still calls my name
+Guiding me through endless flame
+[outro] The stairs keep turning
+
+===== kelly_250 | Changed by Fire | en | alternative metal, 140 bpm, Bb major, distorted guitar, tight drums, bass growl, bright expressive female vocal, english
+# judge: Reflective transformation filled with scars, longing, loss of identity, and heavy unresolved change.
+[intro] (heavy riff under clean arpeggio)
+Moonlight bends the window glass
+[verse] Skin remembers every touch that rewrote me
+Bones shift beneath the surface like stories
+Love turned my limbs to branches overnight
+[pre-chorus] I don't recognize my own reflection
+[chorus] Changed by fire I burn in new shapes
+Every scar a different name for longing
+Late night whispers still echo through my veins
+Transformation never asked for my permission
+[verse] Feathers sprout where fingertips once traced yours
+Heart beats louder in this borrowed chest
+[pre-chorus] What was human slowly disappears
+[chorus] Changed by fire I burn in new shapes
+Every scar a different name for longing
+Late night whispers still echo through my veins
+Transformation never asked for my permission
+[bridge] Dawn will find me neither here nor there
+Half remembered half remade
+[chorus] Changed by fire I burn in new shapes
+Every scar a different name for longing
+Late night whispers still echo through my veins
+Transformation never asked for my permission
+[outro] (distorted guitars feedback into silence)
+Never asked
+
+===== kelly_252 | Climb the Burning Stair | en | indie rock, 124 bpm, D minor, electric guitar, bass, live drums, bright expressive female vocal, english
+# judge: Heavy reflective climb through past sins, scars, guilt, and lingering voices from below.
+[intro]
+Footsteps on the ash
+[verse]
+I talk to every version of myself I left below
+They shout my name from ledges made of things I used to know
+The higher that I pull myself the clearer becomes the view
+Of all the sins I carried up like stones inside my shoes
+[pre-chorus]
+Every terrace strips a layer
+Every scar becomes a prayer
+[chorus]
+I'm climbing, climbing through the fire
+Purifying my desire
+Hope is heavy but I'm stronger
+Than the weight of all I've wronged
+[verse]
+The past keeps throwing ropes around my ankles as I rise
+I cut them loose with honest words and watch the old me die
+The mountain doesn't promise peace, it only asks for truth
+So I keep talking to the wind like somebody's listening
+[pre-chorus]
+Every level leaves me lighter
+Every dawn arrives a little brighter
+[chorus]
+I'm climbing, climbing through the fire
+Purifying my desire
+Hope is heavy but I'm stronger
+Than the weight of all I've wronged
+[bridge]
+If I reach the final gate
+Will the voices finally fade
+Or will they walk beside me still
+As friends instead of chains
+[outro]
+Footsteps on the ash
+I'm still climbing
+
+===== kelly_257 | Locked at Midnight | en | chinese traditional fusion, 90 bpm, Bb major, guzheng, dizi, erhu, soft frame drum, bright expressive female vocal, english
+# judge: Dark, hungry nocturnal tension with hollow longing, ancient thirst, locked secrets, and unresolved midnight craving.
+[intro] Moon slips through the blinds again
+[verse] Suitcase by the door, cologne on the collar
+City hums a warning I refuse to hear
+Keys turn twice but something still feels hollow
+[pre-chorus] Footsteps in the hallway drawing near
+[chorus] Hunger rides the midnight elevator down
+Every lock I fastened echoes with a different sound
+Windows painted shut with stories I can't name
+He smiles like he already knows my name
+[verse] Red eyes in the mirror wearing my perfume
+Ancient thirst disguised in tailored suits
+I count the seconds till the sun returns too soon
+[pre-chorus] One more night the hunger loops and loops
+[chorus] Hunger rides the midnight elevator down
+Every lock I fastened echoes with a different sound
+Windows painted shut with stories I can't name
+He smiles like he already knows my name
+[bridge] Maybe some doors were never meant to hold
+Maybe wanting is the only truth we're told
+[chorus] Hunger rides the midnight elevator down
+Every lock I fastened echoes with a different sound
+[outro] Moon slips through the blinds and disappears
+
+===== kelly_259 | Founder's Autumn | en | jazz pop, 96 bpm, G major, upright bass, brushed drums, Rhodes piano, muted trumpet, bright expressive female vocal, english
+# judge: Overall wistful and regretful; focuses on leaving warmth, fading orchards, longing that must learn to sleep, and unfinished dreams.
+[intro] Leaves turn copper under quiet skies
+[verse] City lights are calling me to stay
+Soft hands reach across the table now
+But the tide inside won't let me drift away
+[pre-chorus] Every heartbeat draws a map I can't ignore
+[chorus] I choose the road that builds tomorrow
+Even when the warm wind begs me no
+Duty writes my name in fire
+I'll carry it where wild horizons grow
+[verse] Harvest moon keeps pulling at my coat
+Promises like falling acorns lie
+One more season I could spend in gold
+Yet the unfinished dream won't say goodbye
+[pre-chorus] Every heartbeat draws a map I can't ignore
+[chorus] I choose the road that builds tomorrow
+Even when the warm wind begs me no
+Duty writes my name in fire
+I'll carry it where wild horizons grow
+[bridge] Let the orchards fade behind me
+Let the longing learn to sleep
+What I leave will seed the future
+What I chase will make me whole again
+[chorus] I choose the road that builds tomorrow
+Even when the warm wind begs me no
+Duty writes my name in fire
+I'll carry it where wild horizons grow
+[outro] Copper leaves keep turning... turning slow
+
+===== kelly_260 | Thunder Garden | en | chamber pop, 94 bpm, D minor, cello, viola, muted piano, brushes, bright expressive female vocal, english
+# judge: Heavy, lonely, exhausted tone of self-protection after emotional damage; cold wind, cracks, overgrown isolation, and lingering winter dominate.
+[intro] Rain against the window pane
+[verse] Winter stripped the roses bare again
+I stand inside my own four walls
+No longer waiting for a storm to pass
+[pre-chorus] Lightning shows me every crack I own
+[chorus] I will not shrink to fit your sky
+Let the thunder roll, let the cold wind cry
+My self-respect is armor now
+I'll love you only if I still remain
+[verse] Spring may come with softer light one day
+But I have learned the cost of bending low
+These hands can plant and build alone
+No longer trading peace for borrowed warmth
+[pre-chorus] Lightning shows me every crack I own
+[chorus] I will not shrink to fit your sky
+Let the thunder roll, let the cold wind cry
+My self-respect is armor now
+I'll love you only if I still remain
+[bridge] Garden overgrown yet finally mine
+Every root remembers how to stand alone
+[chorus] I will not shrink to fit your sky
+Let the thunder roll, let the cold wind cry
+My self-respect is armor now
+I'll love you only if I still remain
+[outro] Rain against the window... fades
+
+===== kelly_261 | Summer Storm | en | spoken-sung soft hip-hop beat, 84 bpm, G major, lofi drums, warm bass, vinyl texture, bright expressive female vocal, english
+# judge: Nostalgic-sad remembrance of loss; thunder, falling petals, closed garden, forgotten glow, and keeping summer only in bones.
+[intro] (spoken) You know how it goes…
+[verse] Your face still lives in every golden hour I catch
+[pre-chorus] Time keeps cutting lines across the photographs
+[chorus] But I’ll remember you when the thunder rolls
+When the petals fall and the garden’s closed
+Even when the sun forgets its glow
+I’ll keep your summer in my bones
+[verse] Storm came through and rearranged the yard
+[pre-chorus] Left broken branches spelling out your name in shards
+[chorus] But I’ll remember you when the thunder rolls
+When the petals fall and the garden’s closed
+Even when the sun forgets its glow
+I’ll keep your summer in my bones
+[bridge] (spoken) Every ending writes a new beginning in the dirt
+[chorus] So I’ll remember you when the thunder rolls
+When the petals fall and the garden’s closed
+Even if the world forgets we ever shone
+I’ll keep your summer, keep your summer
+[outro] In my bones… yeah
+
+===== kelly_262 | Neon Aeneas | en | synthwave, 114 bpm, B minor, arpeggiated synth, gated reverb drums, bright expressive female vocal, english
+# judge: Melancholy sacrifice and farewell; trading heartbeats for duty, broken yesterdays, fading flames, and a one-way road away from love.
+[intro] Engines hum under violet skies
+[verse] She’s standing on the rooftop calling my name again
+[pre-chorus] But the highway lights are pulling me into the distance
+[chorus] Duty calls louder than desire tonight
+I trade heartbeats for headlights
+Founding tomorrow on broken yesterdays
+This road only runs one way
+[verse] Flames in the rear-view fade into pixel rain
+[pre-chorus] Her voice echoes softer than the synthwave refrain
+[chorus] Duty calls louder than desire tonight
+I trade heartbeats for headlights
+Founding tomorrow on broken yesterdays
+This road only runs one way
+[bridge] Somewhere a city waits that I have never seen
+Built from the ashes of what could have been
+[chorus] Duty calls louder than desire tonight
+I trade heartbeats for headlights
+Founding tomorrow on broken yesterdays
+This road only runs one way
+[outro] One way… under violet skies
+
+===== kelly_264 | Lantern at the Gate | en | chinese traditional fusion, 94 bpm, A major, guzheng, dizi, erhu, soft frame drum, bright expressive female vocal, english
+# judge: Oppressive dread and quiet horror; cold air, hunger in the night, trembling notes, and blowing out the last lantern into darkness.
+[intro] soft glow against the bolted door
+[verse] evening settles on the quiet yard
+candles flicker in the dining hall
+I hear footsteps that don’t belong here
+[pre-chorus] the air grows colder than the moon
+[chorus] something arrived with the night
+hunger wearing a gentleman’s smile
+locked doors won’t keep it outside
+[verse] children sleep behind paper walls
+servants whisper in the kitchen light
+I check the latches one more time
+[pre-chorus] shadows stretch across the floorboards
+[chorus] something arrived with the night
+hunger wearing a gentleman’s smile
+locked doors won’t keep it outside
+[bridge] the guzheng plays a trembling note
+wind carries voices I cannot name
+[chorus] something arrived with the night
+I feel its eyes upon my throat
+yet still I blow the lantern out
+[outro] darkness folds around the house
+
+===== kelly_267 | Summer's Lease | en | chinese traditional fusion, 90 bpm, F# minor, guzheng, dizi, erhu, soft frame drum, bright expressive female vocal, english
+# judge: Bittersweet nostalgia about fading beauty, endings, wrinkles, and transient summers; even the final acceptance stays mournful.
+[intro] Concrete glows under neon heat
+[verse] Your face on every billboard fades by noon
+Time writes wrinkles on the city glass
+[pre-chorus] Yet something in your eyes refuses to leave
+[chorus] I will remember you when summers end
+When the lease runs out and beauty bends
+In every fading skyline you'll remain
+[verse] Tourists snap photos of our younger selves
+While rooftop gardens fight against the rain
+[pre-chorus] Clocks keep ticking in metallic veins
+[chorus] I will remember you when summers end
+When the lease runs out and beauty bends
+In every fading skyline you'll remain
+[bridge] Even if eternal lines were never ours to claim
+This fleeting light is still worth the pain
+[chorus] I will remember you when summers end
+When the lease runs out and beauty bends
+[outro] Concrete glows but you stay warm inside my chest
+
+===== kelly_268 | The Unending Bargain | en | acoustic folk, 92 bpm, F# minor, acoustic guitar, light percussion, harmonica, bright expressive female vocal, english
+# judge: Overall mood of regret, endless loss, chains, storms, and irreclaimable sacrifice; reflective sadness dominates.
+[intro] Wind rattles the window pane
+[verse] I signed my name on thunder last night
+Traded quiet mornings for a restless fire
+Now every road keeps pulling me higher
+[pre-chorus] The sky cracks open with regret
+[chorus] This bargain keeps calling my name
+Endless striving through the pouring rain
+After the storm I'm still chasing the flame
+What I lost I can't reclaim
+[verse] Books on the table turned into chains
+Every desire births another chain
+I keep running till the horizon fades
+[pre-chorus] The devil smiles in the rear-view mirror
+[chorus] This bargain keeps calling my name
+Endless striving through the pouring rain
+After the storm I'm still chasing the flame
+What I lost I can't reclaim
+[bridge] If I could go back to that silent room
+Would I choose peace or choose the wound
+[chorus] This bargain keeps calling my name
+Endless striving through the pouring rain
+After the storm I'm still chasing the flame
+What I lost I can't reclaim
+[outro] The fire burns low but it never dies
+
+===== kelly_275 | Neon Star-Crossed | en | synthwave, 108 bpm, C major, arpeggiated synth, gated reverb drums, bright expressive female vocal, english
+# judge: Overall wistful and bittersweet doomed romance: warnings ignored, fragile fate, never meant to survive, melancholy neon tone.
+[intro] Under violet lights
+[verse] City rain reflects our names on broken glass
+Neon signs spell out the warning we ignore
+[pre-chorus] Midnight traffic hums our fragile fate
+[chorus] We are star-crossed in this concrete paradise
+Running red lights, chasing borrowed time
+Two hearts colliding under sodium skies
+Love like this was never meant to survive
+[verse] Balcony cigarettes and whispered secrets
+Sirens sing the soundtrack to our escape
+[pre-chorus] The universe keeps pulling us apart
+[chorus] We are star-crossed in this concrete paradise
+Running red lights, chasing borrowed time
+Two hearts colliding under sodium skies
+Love like this was never meant to survive
+[bridge] If the stars won’t align then we’ll rewrite the sky
+Paint our own constellations across the night
+[chorus] We are star-crossed in this concrete paradise
+Burning brighter than the city can contain
+Two souls refusing to say goodbye
+Even if tomorrow never feels the same
+[outro] Never feels the same… under violet lights
+
+===== alex_202 | Quiet Arrival | en | indie rock, 132 bpm, F major, electric guitar, bass, live drums, smooth male vocal, english
+# judge: Quiet, eerie vampire domestic scene full of hidden teeth, cold hands, ancient thirst, decay, and reminders of lost humanity.
+[intro] Door clicks shut
+[verse] Midnight train pulled in at nine
+Coat still cold from outside time
+Neighbors sleep behind locked doors
+I hang my hunger on the wall
+[pre-chorus] Candles flicker in the hall
+Mirror shows a stranger's jaw
+[chorus] The night is here the night is kind
+It hides the teeth I left behind
+Every quiet domestic scene
+Reminds me what I used to be
+[verse] Tea kettle whistles low and strange
+Radio plays an old refrain
+Wife is reading by the fire
+I watch her pulse beneath the wire
+[pre-chorus] She asks why my hands are cold
+I smile and say the train was slow
+[chorus] The night is here the night is kind
+It hides the teeth I left behind
+Every quiet domestic scene
+Reminds me what I used to be
+[bridge] Heartbeat echoes in the wood
+Ancient thirst still feels so good
+One soft bite and she would stay
+Forever in this sweet decay
+[chorus] The night is here the night is kind
+It hides the teeth I left behind
+Every quiet domestic scene
+Reminds me what I used to be
+[outro] Door clicks shut again
+
+===== alex_203 | Moors Remember Me | en | soulful gospel-tinged, 78 bpm, A minor, organ, choir pads, clap groove, smooth male vocal, english
+# judge: Mournful longing across centuries, ghosts, unreachable love, endless calling back, and refusal to let go.
+[intro] Wind over the heather
+[verse] These wild hills still carry your name
+Every stone a witness to the fire
+That time refused to ever put out
+[pre-chorus] I speak to the ghosts in the soil
+[chorus] Tell me how to love you from this distance
+The moors remember what we used to be
+Even when the world says let it go
+My soul keeps calling back through centuries
+[verse] I hear your voice inside the thunder
+Feel your fingers in the freezing rain
+Every path I walk still leads me nowhere
+Except the place where you remain
+[pre-chorus] I speak to the ghosts in the soil
+[chorus] Tell me how to love you from this distance
+The moors remember what we used to be
+Even when the world says let it go
+My soul keeps calling back through centuries
+[bridge] If heaven won’t forgive this longing
+Then let these hills become my only home
+[chorus] Tell me how to love you from this distance
+[outro] The moors remember… they remember me
+
+===== alex_206 | After the Tempest | en | waltz ballad, 84 bpm, F# minor, 3/4 piano, violin, soft upright bass, smooth male vocal, english
+# judge: Post-storm regret, standing alone, heavy guilt, yellowed letters of lost loved ones, and lingering hate turned to stone.
+[intro] Rain still clings to the windowpane
+[verse] I counted every wave that took my name
+Watched the castle burn from a prison ship
+Years became decades on a foreign wind
+[pre-chorus] Vengeance kept me breathing through the gale
+[chorus] Now the storm has passed and I stand alone
+Hate that once wore armor feels like stone
+In the quiet harbor mercy calls my name
+Let the tide decide what remains
+[verse] Letters yellowed in my coat pocket
+Faces I once loved now speak through fog
+The blade I carried feels heavier than guilt
+[pre-chorus] Lightning showed the path, thunder taught the cost
+[chorus] Now the storm has passed and I stand alone
+Hate that once wore armor feels like stone
+In the quiet harbor mercy calls my name
+Let the tide decide what remains
+[bridge] One life for another, the scale finally still
+I release the rope and let the past go still
+[chorus] Now the storm has passed and I stand alone
+Hate that once wore armor feels like stone
+In the quiet harbor mercy calls my name
+Let the tide decide what remains
+[outro] Rain still clings to the windowpane
+I am free again
+
+===== alex_210 | Skin Remembered You | en | contemporary R&B, 90 bpm, C major, warm Rhodes, 808-lite kick, silky pads, smooth male vocal, english
+# judge: Reflective sadness, loss of old self, searching for absent loved one, echoes of surrender and alienation.
+[intro] 2 a.m. again
+[verse] City lights bleed through half-closed blinds
+My hands don't feel like mine tonight
+Every scar rewrote its own story
+Since the night you changed what I am
+[pre-chorus] Bones remember what the mirror won't say
+[chorus] I became something beautiful and strange
+For you, I let the old me fall away
+Now I'm silk and thunder, fire and rain
+Still searching for the boy you loved in this new skin
+[verse] Touch the place where feathers used to grow
+Feel the echo of wings I surrendered
+Your goodbye carved me into this version
+Love turned flesh into foreign poetry
+[pre-chorus] Heart still beats in the wrong key
+[chorus] I became something beautiful and strange
+For you, I let the old me fall away
+Now I'm silk and thunder, fire and rain
+Still searching for the boy you loved in this new skin
+[bridge] If I could shift back for one hour
+Would you even recognize the lines of my face
+Or have we both become different creatures
+Dancing around the truth we can't erase
+[chorus] I became something beautiful and strange
+For you, I let the old me fall away
+Now I'm silk and thunder, fire and rain
+Still searching for the boy you loved in this new skin
+[outro] 3 a.m. lights still glow
+This body hums a song you’ll never know
+
+===== alex_212 | Garden I Left Behind | en | modern pop, 122 bpm, Bb major, synth keys, punchy drums, bass, smooth male vocal, english
+# judge: Nostalgic regret over lost garden, fallen state, cold afterglow, unhealable memories and exile.
+[intro] City lights blur through the glass
+[verse] Midnight hits and I recall
+How the fruit once tasted sweet
+Now the afterglow is cold
+Pride still burns inside my chest
+[pre-chorus] Shadows stretch across the floor
+Every choice echoes once more
+[chorus] Fallen far from the garden I left behind
+Lost the light but the memory stays alive
+What I gained what I threw away
+Keeps me up till the morning breaks
+[verse] Neon signs replace the stars
+Concrete walls instead of trees
+Voices whisper through the dark
+Reminding me of better days
+[pre-chorus] Heart keeps turning like a wheel
+Chasing what I cannot heal
+[chorus] Fallen far from the garden I left behind
+Lost the light but the memory stays alive
+What I gained what I threw away
+Keeps me up till the morning breaks
+[bridge] If I could kneel just one more time
+Beneath those leaves so green and kind
+Would the gates still open wide
+Or am I doomed to walk outside
+[chorus] Fallen far from the garden I left behind
+Lost the light but the memory stays alive
+What I gained what I threw away
+Keeps me up till the morning breaks
+[outro] Till the morning breaks again
+
+===== alex_220 | Salt on the Table | en | chamber pop, 96 bpm, Bb major, cello, viola, muted piano, brushes, smooth male vocal, english
+# judge: Reflective homecoming after long lonely wandering, scars, wild garden, children asking about absence, quiet sea and low candles create overall wistful, exhausted reunion mood
+[intro] The sea still whispers
+[verse] Ten years of wandering under foreign stars
+Every port tried to keep me in its arms
+Yet your letters folded in my coat
+Kept me pointing the bow toward home
+[pre-chorus] Sirens sang but I tied myself tight
+Monsters roared but your name kept me right
+[chorus] Now the table is set with one extra plate
+The candles burn low and the dog waits by the gate
+I’m home my love I’m finally home
+After all the oceans I crossed alone
+[verse] The garden grew wild while I was gone
+The children ask why their father was drawn
+To waves that never learned how to rest
+I tell them loyalty pulled me back west
+[pre-chorus] The scars I carry beneath this shirt
+Are maps that always led back to your heart
+[chorus] Now the table is set with one extra plate
+The candles burn low and the dog waits by the gate
+I’m home my love I’m finally home
+After all the oceans I crossed alone
+[bridge] Let the world keep its golden temptations
+I choose these quiet rooms and your hands
+[chorus] Now the table is set with one extra plate
+The candles burn low and the dog waits by the gate
+I’m home my love I’m finally home
+After all the oceans I crossed alone
+[outro] The sea grows quiet… I’m home
+
+===== alex_225 | Summer Stays in Pixels | en | indie rock, 132 bpm, B minor, electric guitar, bass, live drums, smooth male vocal, english
+# judge: Melancholy longing for lost summer love, persistent memories that refuse to fade, aching heart and time-defying absence dominate
+[intro] (crunchy guitar riff)
+Hold it, hold it
+
+[verse] Your face still loads in every crowded street
+Pixels of July that time can't delete
+Concrete canyons wear your silhouette
+While seasons spin and I try to forget
+
+[pre-chorus] Rough winds shake the billboards down
+But your light refuses to leave this town
+
+[chorus] You are the verse that summer can't erase
+Even when the calendar moves on without a trace
+I keep your warmth in the static of these days
+Beauty beats the clock in its own way
+
+[verse] Apartment blocks replace the open fields
+Yet every rooftop still refuses to yield
+Your name rides the train at golden hour
+Defying every minute, every passing shower
+
+[pre-chorus] Short lease on flesh but not on memory
+You outlive the lease in every part of me
+
+[chorus] You are the verse that summer can't erase
+Even when the calendar moves on without a trace
+I keep your warmth in the static of these days
+Beauty beats the clock in its own way
+
+[bridge] So long as phones can glow and hearts still ache
+So long as I can breathe your name out loud
+You walk beside me down these updated streets
+Eternal in the way the city speaks
+
+[chorus] You are the verse that summer can't erase
+Brighter than the deadlines and the endless race
+I carry every glow you left behind
+Beauty beats the clock, you're still in time
+
+[outro] Hold it, hold it
+Your light still loads
+
+===== alex_232 | Neon Bargain | en | synthwave, 116 bpm, Bb major, arpeggiated synth, gated reverb drums, smooth male vocal, english
+# judge: overall exhausted striving, burning regret, never-enough emptiness and deepening hole
+[intro]
+Retro lights are flickering
+The deal is almost done
+
+[verse]
+Midnight city pulses red
+I signed my name in laser threads
+Every promise pulls me under
+Chasing shadows, chasing thunder
+
+[pre-chorus]
+The clock keeps spinning faster now
+No way to slow it down
+
+[chorus]
+Endless striving in the glow
+Trading tomorrows that I'll never know
+The bargain burns behind my eyes
+Still I reach for more, still I reach for more
+
+[verse]
+Neon angels whisper low
+Tell me everything I want to own
+Seasons blur in pixel rain
+Summer fades then comes again
+
+[pre-chorus]
+The clock keeps spinning faster now
+No way to slow it down
+
+[chorus]
+Endless striving in the glow
+Trading tomorrows that I'll never know
+The bargain burns behind my eyes
+Still I reach for more, still I reach for more
+
+[bridge]
+What is enough when the city never sleeps
+Every victory just digs the hole deeper
+
+[chorus]
+Endless striving in the glow
+Trading tomorrows that I'll never know
+The bargain burns behind my eyes
+Still I reach for more, still I reach for more
+
+[outro]
+Neon bargain… never enough…
+
+===== alex_242 | After the Thunder | en | soulful gospel-tinged, 84 bpm, C minor, organ, choir pads, clap groove, smooth male vocal, english
+# judge: star-crossed fate, torn apart, cold shadows, curses, bad signs, washed-out names, and lingering loss after the storm
+[intro] Oh the storm is over now
+[verse] Lightning split the sky in two
+We were running hand in hand
+Through the pouring midnight rain
+Names like curses on our tongues
+[pre-chorus] The heavens raged against our love
+[chorus] Star-crossed children of the night
+We danced where angels feared to go
+Fate wrote our names in fire
+Then washed them out in the flood
+Still I feel you in the calm
+After the thunder
+[verse] Morning found us torn apart
+City streets looked cold and strange
+Every shadow held your name
+Every silence screamed your face
+We were born beneath bad signs
+[pre-chorus] The heavens raged against our love
+[chorus] Star-crossed children of the night
+We danced where angels feared to go
+Fate wrote our names in fire
+Then washed them out in the flood
+Still I feel you in the calm
+After the thunder
+[bridge] If the stars won't bless us
+We'll burn brighter on our own
+Even broken constellations
+Still light the way back home
+[chorus] Star-crossed children of the night
+We danced where angels feared to go
+Fate wrote our names in fire
+Then washed them out in the flood
+Still I feel you in the calm
+After the thunder
+[outro] After the thunder... after the thunder
+
+===== alex_244 | Guided Descent | en | alternative metal, 136 bpm, D major, distorted guitar, tight drums, bass growl, smooth male vocal, english
+# judge: shadows, debts, lost ones burning, heavy chains, consequences, bridges burned, and guided descent into dark lessons
+[intro] Shadows swallow every step I take
+[verse] Tires burn on the blacktop down below
+Headlights carve a path through endless smoke
+Every mile marker screams the debts I owe
+[pre-chorus] Voices in the rearview call my name
+Whispers turning into heavy chains
+[chorus] I'm going down, down where the lost ones burn
+Learning every lesson that the flames return
+Guide me through the circles, show me what I earned
+Consequences call when the bridges all burn
+[verse] Passenger seat empty, only echoes ride
+Streetlights flicker like the gates inside
+[pre-chorus] Mirrors show the man I left behind
+Now the road and I are intertwined
+[chorus] I'm going down, down where the lost ones burn
+Learning every lesson that the flames return
+Guide me through the circles, show me what I earned
+Consequences call when the bridges all burn
+[bridge] No more running from the weight I carry
+Every circle strips the mask I bury
+[chorus] I'm going down, down where the lost ones burn
+Rising from the ashes when the final page turns
+[outro] Guided through the dark, I finally learn
+
+===== alex_246 | Headlights on the Feud | en | blues rock, 84 bpm, E minor, slide guitar, organ, shuffle drums, smooth male vocal, english
+# judge: ancient blame, star-crossed curse, love dies, funeral song, ghosts in flight, and burning final night
+[intro]
+White lines keep calling us
+[verse]
+Two lanes divided by an ancient name
+We ride the dark between the blame
+Your headlights cut across my past
+We chase a future that won't last
+[pre-chorus]
+Stars don't care who started this fight
+They just burn holes into the night
+[chorus]
+Star-crossed, we roll through the black
+No map, no turning back
+Fate laughs in the rear-view glass
+Love dies in the rear-view glass
+[verse]
+Neon saints on the billboard glow
+We trade our hearts for gasoline and smoke
+The radio sings our funeral song
+We hum along because the road is long
+[pre-chorus]
+Every mile only pulls us tighter
+Every choice just makes the fire brighter
+[chorus]
+Star-crossed, we roll through the black
+No map, no turning back
+Fate laughs in the rear-view glass
+Love dies in the rear-view glass
+[bridge]
+If the dawn should find us here
+Will the curse still disappear
+Or are we just two ghosts in flight
+Burning up the final night
+[outro]
+White lines keep calling us
+White lines keep calling us
+
+===== alex_247 | Neon Grendel | en | country folk, 98 bpm, C major, steel guitar, acoustic, fiddle, smooth male vocal, english
+# judge: laughter died, aging hero, glory long passed, final sleep, and fading into morning fog
+[intro] Steel strings hum beneath the city hum
+[verse] Boarded windows where the laughter died
+Old man sits with whiskey in his hand
+Tales of monsters crawling deep inside
+[pre-chorus] Sirens scream like dragons in the night
+He grabs his coat though years have slowed his stride
+[chorus] There's a beast beneath the concrete hall
+And an aging hero answering the call
+City streets replace the mead-filled hall
+Still the monster comes, still the hero stands tall
+[verse] Neon flickers on his weathered face
+Memories of glory long since passed
+[pre-chorus] Young ones laugh and call it just a phase
+But he knows the shadow always lasts
+[chorus] There's a beast beneath the concrete hall
+And an aging hero answering the call
+City streets replace the mead-filled hall
+Still the monster comes, still the hero stands tall
+[bridge] One last fight before the final sleep
+One more promise that he means to keep
+[chorus] There's a beast beneath the concrete hall
+And an aging hero answering the call
+[outro] Steel strings fade into the morning fog
+Steel strings fade into the morning fog
+
+===== alex_250 | River Waltz | en | waltz ballad, 74 bpm, C minor, 3/4 piano, violin, soft upright bass, smooth male vocal, english
+# judge: Reflective journey of moral conflict, fragile freedom, selling face, drowning rather than selling soul, and river keeping secrets; overall wistful and heavy.
+[intro] Autumn leaves drift on the current
+[verse] Paddle cuts the fog at first light
+Conscience whispers louder than the law
+This raft carries more than just a boy
+[pre-chorus] Stars above the Mississippi bend
+Watch me choose between right and kin
+[chorus] Spin me slowly down the river waltz
+Where the water knows my name
+Freedom writes its own fragile rules
+In the ink of seasonal rain
+[verse] Summer storms have washed the old signs clean
+Winter waits beyond the bend unseen
+[pre-chorus] Every town we pass still sells my face
+But my heart won't wear their chains
+[chorus] Spin me slowly down the river waltz
+Where the water knows my name
+Freedom writes its own fragile rules
+In the ink of seasonal rain
+[bridge] One false move and the fiddle stops
+Yet I'd rather drown than sell my soul
+[chorus] Spin me slowly down the river waltz
+Let the current take the blame
+Freedom writes its own fragile rules
+Spring will come and call me home again
+[outro] Autumn leaves drift on the current
+The river keeps its secrets
+
+===== alex_257 | Neon Juliet | en | blues rock, 90 bpm, B minor, slide guitar, organ, shuffle drums, smooth male vocal, english
+# judge: Star-crossed tragedy with poison smiles, burning comets, sirens, bullets, broken morning, crash and tumble; overall dark and mournful romance.
+[intro] Midnight city lights
+[verse] She dances on the rooftop bar with poison in her smile
+He watches from the fire escape beneath the neon sign
+[pre-chorus] Their eyes collide like comets burning
+Two worlds that fate keeps turning
+[chorus] Star-crossed in the concrete jungle
+Love written in the smoke and rumble
+We burn bright then crash and tumble
+Romeo and Juliet under city lights
+[verse] Sirens scream their warnings loud while bullets kiss the dark
+They steal a kiss behind the bodega by the railroad tracks
+[pre-chorus] Families still loading guns
+But their hearts beat as one
+[chorus] Star-crossed in the concrete jungle
+Love written in the smoke and rumble
+We burn bright then crash and tumble
+Romeo and Juliet under city lights
+[bridge] If the morning finds us broken
+At least we loved while the sky was open
+No heaven no hell can rewrite this
+[chorus] Star-crossed in the concrete jungle
+Love written in the smoke and rumble
+We burn bright then crash and tumble
+Romeo and Juliet under city lights
+[outro] Juliet... my Juliet
+
+===== alex_258 | After Midnight | en | intimate acoustic, 88 bpm, F major, fingerstyle guitar, room mic, soft shaker, smooth male vocal, english
+# judge: Dark nocturnal hunger, velvet cloak, wanting to let danger in, dust, distant rain, open vein; heavy, eerie, and quietly ominous throughout.
+[intro] (gentle fingerstyle)
+The clock has lost its hands again
+[verse] Streets are empty but I feel someone new has come
+A shadow moving just beyond the glass
+My pulse is answering a call I cannot name
+[pre-chorus] Every door is locked twice
+[chorus] He arrives when the night is deepest
+Hunger dressed in velvet cloak
+I hear him breathing at the threshold
+And part of me wants to let him in
+[verse] Candles flicker though there is no wind tonight
+Old letters smell of dust and distant rain
+I trace the wood where iron nails were driven deep
+[pre-chorus] Heart says run but feet stay still
+[chorus] He arrives when the night is deepest
+Hunger dressed in velvet cloak
+I hear him breathing at the threshold
+And part of me wants to let him in
+[bridge] What is a locked door to centuries of want
+What am I but another open vein
+The moon is watching through the curtains
+[chorus] He arrives when the night is deepest
+Hunger dressed in velvet cloak
+I hear him breathing at the threshold
+And part of me wants to let him in
+[outro] (guitar slows) Maybe I'll let him in...
+
+===== alex_259 | Waves Still Call | en | chamber pop, 94 bpm, F# minor, cello, viola, muted piano, brushes, smooth male vocal, english
+# judge: Overall nostalgic longing for lost love, scars from years of drifting, storms, monsters, sirens; ends with reunion but most of song is reflective sadness and struggle.
+[intro] Salt air fills the quiet room
+[verse] Ten long years of drifting on these open seas
+Every island tried to chain a part of me
+But your picture in my pocket keeps me true
+[pre-chorus] Sirens singing low, trying to pull me under
+I close my eyes and hear our song instead
+[chorus] The waves still call me home to you
+Through every storm I fought my way back to the truth
+Loyalty's the compass I refuse to lose
+No matter how the current moves
+[verse] Monsters in the deep tried to rewrite my name
+Golden promises that all looked the same
+Yet your voice cuts through the chaos like a flame
+[pre-chorus] Every mile I sail just brings me closer still
+The heart knows the harbor it was built to fill
+[chorus] The waves still call me home to you
+Through every storm I fought my way back to the truth
+Loyalty's the compass I refuse to lose
+No matter how the current moves
+[bridge] I'm not the man who left these shores before
+But every scar just proves what I was fighting for
+[chorus] The waves still call me home to you
+Through every storm I fought my way back to the truth
+Loyalty's the compass I refuse to lose
+Finally I'm standing next to you
+[outro] Salt air fills the quiet room... I'm home
+

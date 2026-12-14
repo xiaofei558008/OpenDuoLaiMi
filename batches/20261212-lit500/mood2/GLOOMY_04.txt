@@ -1,0 +1,257 @@
+===== summer_225 | 梦回沙场 | zh | modern pop, 120 bpm, Bb major, synth keys, punchy drums, bass, sweet healing female vocal, mandarin
+# judge: Reflective on faded youth, unfulfilled ambitions, white hair, empty hands, and lingering regret.
+[intro] 风吹过窗帘
+[verse] 枕边又响起铁马金戈声
+白发在镜中嘲笑当年的我
+[pre-chorus] 少年时挥剑指天喊破喉
+如今只剩窗前一盏灯
+[chorus] 梦里我还在沙场点兵
+醒来却只剩空空双手
+那些未酬的壮志啊
+化作夜雨敲打心头
+[verse] 你问我后悔吗走过的路
+我笑着摇头却转过脸去
+[pre-chorus] 时光最会磨平人的棱角
+却磨不掉心底那声吼
+[chorus] 梦里我还在沙场点兵
+醒来却只剩空空双手
+那些未酬的壮志啊
+化作夜雨敲打心头
+[bridge] 如果能再年轻一次
+我还是会选择那条路
+[chorus] 梦里我还在沙场点兵
+就算醒来仍是白发苍苍
+[outro] 风吹过窗帘
+一切归于平静
+
+===== summer_228 | 雾岸低语 | zh | waltz ballad, 74 bpm, Bb major, 3/4 piano, violin, soft upright bass, sweet healing female vocal, mandarin
+# judge: Longing across misty shores, separation, faded time, sighs, and unbridgeable distance.
+[intro] 晨风轻拂过河湾
+[verse] 蒹葭苍苍露未干
+我站在此岸望你
+身影隐在薄雾间
+[pre-chorus] 溯流而上心却乱
+道路崎岖梦也寒
+[chorus] 你若在彼岸呼唤
+我愿涉水去相见
+纵然秋水漫无边
+思念化作一叶船
+[verse] 往事如潮声不断
+旧诗句里藏着叹
+[pre-chorus] 时间像那白露散
+转眼就已不见面
+[chorus] 你若在彼岸呼唤
+我愿涉水去相见
+纵然秋水漫无边
+思念化作一叶船
+[bridge] 对话从前那月光
+问它为何总阻挡
+[chorus] 你若在彼岸呼唤
+我愿化作风去伴
+哪怕两岸永相望
+心却早已越过岸
+[outro] 蒹葭苍苍露未干
+我还在此岸轻唱
+
+===== summer_231 | 紧箍的低语 | zh | alternative metal, 146 bpm, A minor, distorted guitar, tight drums, bass growl, sweet healing female vocal, mandarin
+# judge: Overall reflective on lost rebellion, scars, taming of spirit, and quiet acceptance of small domestic life; heavy nostalgic melancholy.
+[intro] 夜风吹过旧窗台
+[verse] 铁链还挂在墙角 锈迹斑斑像旧伤
+我把金箍轻轻放在桌上 它不再发光
+厨房里米饭冒着热气 你低头吃饭不说话
+[pre-chorus] 曾经翻江倒海的脾气 如今只剩一声叹
+[chorus] 戴上它我学会了温柔 学会把天地缩小成一碗汤
+反叛的火烧成灰 却长出新的翅膀
+[verse] 窗外月亮还是那轮月亮 照着我笨拙的手
+洗碗时想起大闹天宫 如今只剩洗碗水在流
+[pre-chorus] 你说成长就是把刺收起 把心交给一盏灯
+[chorus] 戴上它我学会了温柔 学会把天地缩小成一碗汤
+反叛的火烧成灰 却长出新的翅膀
+[bridge] 也许神佛早知道 自由不是没有边
+而是把边放进心里 再慢慢去走完
+[outro] 紧箍静静躺在抽屉 锈迹像一道旧疤
+我笑着关上灯 明天还要早起做饭
+
+===== summer_232 | 宴散 | zh | chinese traditional fusion, 88 bpm, G major, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Core theme of banquet ending, fading glory, farewell, sighs, burying stories; pervasive wistful and mournful farewell mood.
+[intro] 烛影摇红
+[verse] 你问我当年雕梁画栋 可还记得那夜笙歌
+我低头拨弄残茶 笑说繁华本是风中烛
+院子里落花铺满石径 像谁写下的旧账
+[pre-chorus] 盛宴总有散场时 笑语成灰
+[chorus] 让它散吧 让它散吧 让金玉楼台化作云烟
+我与你对坐灯下 说一句来世再见
+[verse] 墙角那架旧琴还留着弦 却无人再弹《广陵散》
+儿孙们在门外嬉笑 不知门外已是秋天
+[pre-chorus] 盛宴总有散场时 笑语成灰
+[chorus] 让它散吧 让它散吧 让金玉楼台化作云烟
+我与你对坐灯下 说一句来世再见
+[bridge] 风吹过回廊 仿佛听见祖辈的叹息
+月光洒在残席上 像一场迟到的告别
+[outro] 烛已灭 茶已凉 明日我仍会把落花扫进土里
+把故事轻轻埋下 等下一个轮回
+
+===== summer_241 | 凤途 | zh | spoken-sung soft hip-hop beat, 92 bpm, G major, lofi drums, warm bass, vinyl texture, sweet healing female vocal, mandarin
+# judge: Overall mood is weary, lonely, burdened by responsibility, self-harm through strength, silent sighs, exhaustion, and inescapable fate.
+[intro]
+脚步声 回荡在长廊
+
+[verse]
+我走在荣府的石板路上 算计着每一步
+笑容藏锋芒 眼神却疲惫
+谁知这强势背后 压着多少夜不能寐
+
+[pre-chorus]
+账本翻过一页又一页 心事堆成山
+
+[chorus]
+精明如刀却割伤自己 强势外壳下是无声叹息
+这条路太长太陡 肩上责任如铁
+却仍要笑着走下去 直到灯火阑珊
+
+[verse]
+从早堂到后院 每一句安排都精准
+下人敬我畏我 可谁懂这孤独的权
+夜晚卸下妆容 镜中人满眼倦
+
+[pre-chorus]
+风雨欲来时 我仍站在最前
+
+[chorus]
+精明如刀却割伤自己 强势外壳下是无声叹息
+这条路太长太陡 肩上责任如铁
+却仍要笑着走下去 直到灯火阑珊
+
+[bridge]
+若能放下一切 也许能轻松些
+但命运推我向前 无法回头
+
+[chorus]
+精明如刀却割伤自己 强势外壳下是无声叹息
+这条路太长太陡 肩上责任如铁
+却仍要笑着走下去 直到灯火阑珊
+
+[outro]
+脚步声渐远... 在长廊尽头
+
+===== summer_253 | 床前明月 | zh | classical crossover, 86 bpm, C major, string quartet, piano, light timpani, sweet healing female vocal, mandarin
+# judge: Nostalgic longing for absent family/home, inability to return, wistful moonlit memories of loss and separation.
+[intro] 月光如水 洒满窗台
+[verse] 异乡的枕头 总是不够软
+今夜又想起 屋后那棵老树
+[pre-chorus] 故乡的路 还被月亮照着吗
+[chorus] 低头思故乡 心却飞不回去
+只能把月光 折成一封家书
+[verse] 母亲的白发 父亲的咳嗽
+都化作今晚 这片温柔的银辉
+[pre-chorus] 游子在远方 影子被拉得很长
+[chorus] 低头思故乡 心却飞不回去
+只能把月光 折成一封家书
+[bridge] 何时才能放下行囊 推开那扇旧门
+让月光照进堂屋 也照亮我的归途
+[outro] 月光如水 静静流淌
+静静流淌
+
+===== summer_258 | 河畔的低语 | zh | chinese traditional fusion, 90 bpm, E minor, guzheng, dizi, erhu, soft frame drum, sweet healing female vocal, mandarin
+# judge: Unattainable longing, unreachable beloved, endless waiting and wistful sighs across the water.
+[intro] 风轻轻吹过水面
+[verse] 我站在岸边看芦苇摇晃
+心里的渴望像晨雾一样
+采一把荇菜却握不住思念
+[pre-chorus] 你的影子在对岸若隐若现
+温柔的目光让我无法走远
+[chorus] 求之不得的温柔向往
+在水一方却触不到肩膀
+心跳随着波纹慢慢荡漾
+这份情意藏在每一次张望
+[verse] 采摘的双手沾满水珠
+梦里总能听见你的脚步
+现实却像薄雾遮住视线
+[pre-chorus] 我低声呼唤却只剩回音
+这份等待像无尽的星辰
+[chorus] 求之不得的温柔向往
+在水一方却触不到肩膀
+心跳随着波纹慢慢荡漾
+这份情意藏在每一次张望
+[bridge] 如果时光能为我停留
+我愿化作那水边的清风
+[chorus] 求之不得的温柔向往
+在水一方却触不到肩膀
+心跳随着波纹慢慢荡漾
+这份情意化作永恒的歌
+[outro] 风轻轻吹过... 水面
+
+===== kelly_204 | Island Lullaby | en | classical crossover, 82 bpm, E minor, string quartet, piano, light timpani, bright expressive female vocal, english
+# judge: Reflective exile, fading magic, ghosts, farewell to power, quiet unwinding lullaby-like sadness and loss.
+[intro]
+(string quartet and soft piano arpeggios)
+
+[verse]
+Candles flicker on the weathered sill
+Moon paints silver on the breaking waves
+All the spells I cast have turned to dust
+Yet forgiveness tastes like coming rain
+
+[pre-chorus]
+Ghosts of kings still dance around the fire
+But their anger cools with every hour
+
+[chorus]
+This island holds me like a lullaby
+Exile taught me how to say goodbye
+Magic fades but mercy multiplies
+Under starlight, everything unwinds
+
+[verse]
+Books lie open on the wooden table
+Words of power slowly lose their hold
+Daughter's laughter echoes through the trees
+Warmer than any charm I ever spoke
+
+[pre-chorus]
+Tempests bow their heads and drift away
+Leaving quiet where the thunder played
+
+[chorus]
+This island holds me like a lullaby
+Exile taught me how to say goodbye
+Magic fades but mercy multiplies
+Under starlight, everything unwinds
+
+[bridge]
+Let the ships sail home with open hearts
+I release the past into the dark
+
+[chorus]
+This island holds its final lullaby
+Exile ends beneath forgiving skies
+Magic ends where human kindness starts
+In the silence, healing finally arrives
+
+[outro]
+Lullaby... carries me home... (strings decrescendo)
+
+===== kelly_206 | Summer's Eternal Road | en | chinese traditional fusion, 90 bpm, A major, guzheng, dizi, erhu, soft frame drum, bright expressive female vocal, english
+# judge: Nostalgic-sad remembrance of fading beauty, dying roses, storms and enduring memory of what is gone.
+[intro] Wheels turn under golden sky
+[verse] Your summer smile fades in the rearview mirror
+Time writes its cruel lines on every flower
+[pre-chorus] Yet I carry your light in every mile I drive
+[chorus] I will remember you when the roses die
+Your beauty lives inside these wandering eyes
+Through every storm and every quiet dawn
+Your name becomes the road I'm traveling on
+[verse] Years may pull the color from the leaves
+But memory keeps the garden evergreen
+[pre-chorus] I sing your name into the open wind
+[chorus] I will remember you when the roses die
+Your beauty lives inside these wandering eyes
+Through every storm and every quiet dawn
+Your name becomes the road I'm traveling on
+[bridge] Even when my hands grow tired and old
+Your voice still leads me forward down the road
+[chorus] I will remember you when the roses die
+Your beauty lives inside these wandering eyes
+Through every storm and every quiet dawn
+Your name becomes the road I'm traveling on
+[outro] The journey ends but you remain

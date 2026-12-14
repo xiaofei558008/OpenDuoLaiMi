@@ -1,0 +1,267 @@
+===== leo_204 | 更上一层 | zh | chinese traditional fusion, 94 bpm, D major, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Warm family contentment and steady daily life, but heavy on reflective acceptance of staying grounded rather than pursuing distant dreams.
+[intro] (instrumental guzheng fade)
+[verse] 窗前晨光洒在旧桌上
+茶杯还温着昨夜的梦
+孩子睡脸像平静湖面
+我轻轻推开那扇木门
+[pre-chorus] 门外小路弯向远山
+风把树影拉得很长
+[chorus] 欲穷千里目 心却留在这一方
+更上一层楼 先把今天过完
+一步一步走 不用问多远
+家里的灯火 就是我的指南
+[verse] 妻在灶边哼着老曲
+米香混着泥土芬芳
+邻居笑声从墙头飘来
+日子像溪水不急不缓
+[pre-chorus] 夕阳把天空染成橙红
+我收起工具走向归途
+[chorus] 欲穷千里目 心却留在这一方
+更上一层楼 先把今天过完
+一步一步走 不用问多远
+家里的灯火 就是我的指南
+[bridge] 也许明天我会再望远
+但今晚先抱紧他们的肩
+[chorus] 欲穷千里目 心却留在这一方
+更上一层楼 慢慢把梦实现
+一步一步走 脚下就是答案
+平凡的日子 开出最美的花
+[outro] (erhu & dizi duet fade)
+
+===== leo_209 | 箍中行 | zh | chinese traditional fusion, 84 bpm, D minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Rebellious fire and growth amid old scars and restraints, ultimately hopeful self-understanding but weighed by pain and struggle.
+[intro] 霓虹里我听见了旧钟声
+[verse] 钢筋水泥丛林里 紧箍还在隐隐作痛
+[pre-chorus] 曾经一棒碎山河 如今只剩手机里的闹铃
+[chorus] 戴着枷锁我也想飞 反叛的火还在胸口烧
+成长的路漫长又曲折 每一步都带着旧伤痕
+[verse] 师父的叮嘱像耳机 循环播放道德经
+[pre-chorus] 想逃却总被拉回来 原来自由需要自己修
+[chorus] 戴着枷锁我也想飞 反叛的火还在胸口烧
+成长的路漫长又曲折 每一步都带着旧伤痕
+[bridge] 终于明白紧箍不是锁 而是让我看清自己的心
+[chorus] 戴着枷锁我也想飞 反叛的火还在胸口烧
+成长的路漫长又曲折 每一步都带着旧伤痕
+[outro] 风停了 心却还在路上
+
+===== leo_211 | 贪嗔一梦 | zh | electronic dream pop, 118 bpm, F major, analog synths, sidechain pads, crisp electronic drums, warm clear male vocal, mandarin
+# judge: Playful self-indulgent humor about desires and living fully, but repeated waking in neon with 'dream still long' adds wistful undertone
+[intro] 霓虹里我又醒来
+[verse] 嘴边还沾着桂花糕的甜
+心里却盘算着下一顿盛宴
+欲望像云，飘来又飘散
+[pre-chorus] 师父的经文在耳边轻轻响
+[chorus] 贪嗔痴啊，我都尝过味道
+人间烟火比西天更叫人着迷
+八戒我只是想好好活一回
+[verse] 路过村庄闻见姑娘的笑
+心跳忽然乱了节拍
+镜子里那张脸还是那么憨
+[pre-chorus] 棍棒落下前，我总能找到借口
+[chorus] 贪嗔痴啊，我都尝过味道
+人间烟火比西天更叫人着迷
+八戒我只是想好好活一回
+[bridge] 也许明天就真的改过自新
+今晚先把这碗酒喝尽
+[chorus] 贪嗔痴啊，我都尝过味道
+人间烟火比西天更叫人着迷
+八戒我只是想好好活一回
+[outro] 霓虹里我又醒来
+梦还很长
+
+===== leo_214 | 桃园秋风誓 | zh | country folk, 106 bpm, F# minor, steel guitar, acoustic, fiddle, warm clear male vocal, mandarin
+# judge: Brotherhood and loyalty are warm, but heavy emphasis on enduring wind-frost-rain-snow, aging, fading autumn and 'mountain river changed' creates reflective melancholy
+[intro] 秋风吹过旧山岗
+[verse] 三人对坐茅檐下
+黄叶飘零诉衷肠
+义字刻在心坎上
+不求同生求同闯
+[pre-chorus] 酒碗碰撞声清亮
+天地见证这热肠
+[chorus] 结义金兰心不改
+风霜雨雪一起挨
+理想如星挂天外
+纵使山河换了代
+[verse] 桃花谢了又重开
+兄弟情比酒更醇
+沙场刀光映残阳
+誓言比铁还要硬
+[pre-chorus] 莫问前路多坎坷
+只求肝胆永相照
+[chorus] 结义金兰心不改
+风霜雨雪一起挨
+理想如星挂天外
+纵使山河换了代
+[bridge] 寒鸦飞过暮云低
+白发他年再相聚
+[chorus] 结义金兰心不改
+风霜雨雪一起挨
+理想如星挂天外
+纵使山河换了代
+[outro] 秋风吹过…桃园还在…兄弟还在
+
+===== leo_218 | 山川行路 | zh | intimate acoustic, 92 bpm, E minor, fingerstyle guitar, room mic, soft shaker, warm clear male vocal, mandarin
+# judge: Determined perseverance and inner fire, yet persistent imagery of thorns, shackles, darkness, scars and endless hardship feels heavy
+[intro]
+风吹过古道，脚步未停留
+[verse]
+崎岖山路布满荆棘与迷雾
+每一步都像在考验我的路
+前方看不见尽头的灯火
+身后是层层重叠的枷锁
+[pre-chorus]
+心底有个声音轻轻响起
+告诉自己别轻易放弃
+[chorus]
+前路艰难我仍怀信心
+一步一步走向未知的黎明
+就算天地都将我阻挡
+胸中热血也不会冷却
+[verse]
+夜雨打湿了单薄的衣衫
+回忆像潮水反复来袭
+曾经的繁华已成云烟
+现在只剩坚定走下去
+[pre-chorus]
+星辰在云后偶尔闪现
+给我力量穿越黑暗
+[chorus]
+前路艰难我仍怀信心
+一步一步走向未知的黎明
+就算天地都将我阻挡
+胸中热血也不会冷却
+[bridge]
+如果命运注定充满坎坷
+那就让每道伤痕变成歌
+[chorus]
+前路艰难我仍怀信心
+一步一步走向未知的黎明
+就算天地都将我阻挡
+胸中热血也不会冷却
+[outro]
+山川行路……永不停歇……
+
+===== leo_220 | 琴诉月华 | zh | soulful gospel-tinged, 82 bpm, C major, organ, choir pads, clap groove, warm clear male vocal, mandarin
+# judge: Romantic and tender moonlit connection, but secret meeting, impending separation at dawn and hiding feelings introduce wistful melancholy
+[intro] 月光洒落
+[verse] 夜深人静琴声轻起
+心意在弦间悄然传递
+窗外花影随风摇曳
+我们相约在这月下
+[pre-chorus] 指尖流淌古老旋律
+[chorus] 月下私会心心相印
+琴声诉说千年情意
+灵魂相许不惧世俗
+让这夜色见证真心
+[verse] 低声吟唱古老诗句
+目光交汇胜过千言
+墙外世界喧嚣如潮
+这里只有你我两人
+[pre-chorus] 指尖流淌古老旋律
+[chorus] 月下私会心心相印
+琴声诉说千年情意
+灵魂相许不惧世俗
+让这夜色见证真心
+[bridge] 就算天明要各自离去
+这份约定永藏心底
+[chorus] 月下私会心心相印
+琴声诉说千年情意
+灵魂相许不惧世俗
+让这夜色见证真心
+[outro] 月华如水
+
+===== leo_226 | 杯中风暴 | zh | chinese traditional fusion, 84 bpm, D minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Heroic bravado and laughter at life’s brevity, but heavy undertones of storm, fleeting time, and burning intensity create mixed intensity.
+[intro] 夜色如墨酒如火
+[verse] 人生百年能几何
+豪情化作一江浪
+拍碎多少旧山河
+[pre-chorus] 莫问明日愁多少
+今朝且把歌来唱
+[chorus] 饮尽这杯中风暴
+让雷声替我怒号
+短暂光阴何足道
+笑对天地任逍遥
+[verse] 醒时提剑看星斗
+醉后卧听风与涛
+[pre-chorus] 功名利禄皆浮云
+只留真心照青霄
+[chorus] 饮尽这杯中风暴
+让雷声替我怒号
+短暂光阴何足道
+笑对天地任逍遥
+[bridge] 醒来天地仍旋转
+梦里我曾是天骄
+[chorus] 饮尽这杯中风暴
+让雷声替我怒号
+纵然一世如飞鸟
+也要烧出万丈高
+[outro] 烧出万丈高...
+
+===== leo_231 | 夜读劝学 | zh | chinese traditional fusion, 94 bpm, A major, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Motivational study song with nostalgic reflection on youth and time passing, but overall encouraging diligence and positivity.
+[intro] 灯影摇 夜已深
+[verse] 古书摊开在案前
+窗外秋虫声声催
+我却想起少年时
+[pre-chorus] 修身先要正其心
+齐家才能立于世
+[chorus] 学如逆水行舟 不进则退
+节操如山 风雨不动
+一寸光阴一寸金
+莫待明日空叹息
+[verse] 朋友聚散如云烟
+唯有书中真滋味
+夜深人静灯还亮
+[pre-chorus] 持身要似松柏直
+待人当学春风暖
+[chorus] 学如逆水行舟 不进则退
+节操如山 风雨不动
+一寸光阴一寸金
+莫待明日空叹息
+[bridge] 忽然窗外月光来
+照见自己旧模样
+[chorus] 学如逆水行舟 不进则退
+节操如山 风雨不动
+一寸光阴一寸金
+此刻便要珍惜
+[outro] 珍惜啊 珍惜
+
+===== leo_236 | 赤壁夜航 | zh | synthwave, 114 bpm, F major, arpeggiated synth, gated reverb drums, warm clear male vocal, mandarin
+# judge: Reflective on fleeting life and lost youth with some melancholy, but resolves into acceptance, satisfaction, and peaceful freedom.
+[intro] 月光落在江面
+[verse] 客厅灯光调到最暗
+妻子在沙发上睡着
+我端着啤酒站在窗前
+想起那条古老的江
+[pre-chorus] 人生不过一瞬
+像水面上的泡沫
+[chorus] 赤壁的月还是那轮月
+我们却已不再年少
+江水滚滚东流去
+带走多少英雄梦
+把酒问天何必叹
+且听这夜风自由
+[verse] 孩子在房间里打游戏
+笑声穿过薄薄的墙
+我忽然觉得很满足
+这平凡的夜晚也很好
+[pre-chorus] 人生不过一瞬
+像水面上的泡沫
+[chorus] 赤壁的月还是那轮月
+我们却已不再年少
+江水滚滚东流去
+带走多少英雄梦
+把酒问天何必叹
+且听这夜风自由
+[bridge] 何必羡慕古人
+此刻我们也泛舟
+[chorus] 赤壁的月还是那轮月
+我们却已不再年少
+江水滚滚东流去
+带走多少英雄梦
+把酒问天何必叹
+且听这夜风自由
+[outro] 月光落在江面
+月光落在我们家

@@ -1,0 +1,2502 @@
+{
+ "leo_201": {
+  "id": "leo_201",
+  "mood": "CHEERFUL",
+  "reason": "Warm gathering, laughter, hot porridge, flying hearts, turning daily life into song – overall joyful and bright."
+ },
+ "leo_202": {
+  "id": "leo_202",
+  "mood": "CHEERFUL",
+  "reason": "Post-rain sunshine, new hopes, embracing expectations, joy taking root, happy journey with friends – consistently bright and uplifting."
+ },
+ "leo_203": {
+  "id": "leo_203",
+  "mood": "CHEERFUL",
+  "reason": "Moonlight dancing, smiling faces, overflowing happiness, joyful hearts, bright dreams, laughter turning to silver light – playful and energetic."
+ },
+ "leo_204": {
+  "id": "leo_204",
+  "mood": "BORDERLINE",
+  "reason": "Warm family life and steady steps are comforting, but heavy reflective tone on staying grounded, leaving dreams for later, and 'heart remains here' creates quiet, slightly wistful mood."
+ },
+ "leo_205": {
+  "id": "leo_205",
+  "mood": "CHEERFUL",
+  "reason": "Morning sunshine, dancing reeds, friends gathering, loud singing, happy adventures, organ fade – clearly bright, playful, and fun."
+ },
+ "leo_206": {
+  "id": "leo_206",
+  "mood": "BORDERLINE",
+  "reason": "Night solitude on rooftop, shaking off worries, wide-open heart, and flying spirit feel liberating, but lonely urban night setting and reflective nostalgia keep it from being fully cheerful."
+ },
+ "leo_207": {
+  "id": "leo_207",
+  "mood": "CHEERFUL",
+  "reason": "Mid-Autumn reunion, laughing friends, dancing under bright city lights, shared joy with the moon – energetic and happy throughout."
+ },
+ "leo_208": {
+  "id": "leo_208",
+  "mood": "CHEERFUL",
+  "reason": "Wine, spring wind, friends laughing, horses, bright smiles, hope for new day – classic joyful drinking song vibe."
+ },
+ "leo_209": {
+  "id": "leo_209",
+  "mood": "CHEERFUL",
+  "reason": "Sunshine laughter, playful Monkey King adventure, flying with golden hoop, happy fire in chest, surprises with friends – fun heroic energy."
+ },
+ "leo_210": {
+  "id": "leo_210",
+  "mood": "CHEERFUL",
+  "reason": "Moonlit singing, joyful bubbles, dancing shadows, friends partying, loud happy talk – consistently bright and celebratory."
+ },
+ "leo_211": {
+  "id": "leo_211",
+  "mood": "BORDERLINE",
+  "reason": "Playful self-indulgent humor about desires and human joys, but repeated 'greed/anger' theme and cycle of waking in neon with unresolved dream create mild wistful undertone"
+ },
+ "leo_212": {
+  "id": "leo_212",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic imagery of flying, laughing, sunshine, freedom and dancing with the wind; consistently playful and joyful"
+ },
+ "leo_213": {
+  "id": "leo_213",
+  "mood": "CHEERFUL",
+  "reason": "Warm, bright celebration of laughter, flowers, shared joy between human and divine, with hopeful enduring warmth"
+ },
+ "leo_214": {
+  "id": "leo_214",
+  "mood": "BORDERLINE",
+  "reason": "Loyal heroic brotherhood and perseverance, but heavy on enduring hardship, aging, fading autumn, and reflective farewell undertones"
+ },
+ "leo_215": {
+  "id": "leo_215",
+  "mood": "CHEERFUL",
+  "reason": "Warm, uplifting reflection on a life well-lived, turning memories into rainbow joy, laughing at sunrise with family and renewed passion"
+ },
+ "leo_216": {
+  "id": "leo_216",
+  "mood": "CHEERFUL",
+  "reason": "Consistently bright, light-hearted delight in autumn warmth, laughter, blooming happiness and new joyful stories"
+ },
+ "leo_217": {
+  "id": "leo_217",
+  "mood": "CHEERFUL",
+  "reason": "Pure festive joy, dancing, friends, bright lights, laughter and endless celebration of good times"
+ },
+ "leo_218": {
+  "id": "leo_218",
+  "mood": "CHEERFUL",
+  "reason": "Energetic adventure, bright paths, laughter, shared excitement and boiling enthusiasm for exploration"
+ },
+ "leo_219": {
+  "id": "leo_219",
+  "mood": "CHEERFUL",
+  "reason": "Gentle but consistently joyful moonlight dancing, warm happy memories, blooming flowers and soaring delight"
+ },
+ "leo_220": {
+  "id": "leo_220",
+  "mood": "BORDERLINE",
+  "reason": "Romantic and tender moonlit connection, but secret meetings, impending separation at dawn and hidden vows give bittersweet reflective tone"
+ },
+ "leo_221": {
+  "id": "leo_221",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic heroic optimism with laughter, sunshine, dreams and flowers throughout."
+ },
+ "leo_222": {
+  "id": "leo_222",
+  "mood": "CHEERFUL",
+  "reason": "Playful, warm and joyful nostalgia focused on happiness, laughter, dreams and reunion."
+ },
+ "leo_223": {
+  "id": "leo_223",
+  "mood": "CHEERFUL",
+  "reason": "Festive drinking song full of smiles, sweet dreams, laughter and carefree joy."
+ },
+ "leo_224": {
+  "id": "leo_224",
+  "mood": "CHEERFUL",
+  "reason": "Light, sunny garden dance emphasizing friendship, laughter, sunshine and eternal happiness."
+ },
+ "leo_225": {
+  "id": "leo_225",
+  "mood": "CHEERFUL",
+  "reason": "Free, playful and uplifting celebration of unbound freedom and joyful transcendence."
+ },
+ "leo_226": {
+  "id": "leo_226",
+  "mood": "BORDERLINE",
+  "reason": "Heroic bravado and laughter against brevity of life, but heavy themes of storm, fleeting time and burning ambition create mixed intensity."
+ },
+ "leo_227": {
+  "id": "leo_227",
+  "mood": "CHEERFUL",
+  "reason": "Warm, sunny family joy with constant smiles, laughter, flowers and bright future."
+ },
+ "leo_228": {
+  "id": "leo_228",
+  "mood": "CHEERFUL",
+  "reason": "Energetic neon party vibe with dancing, friends, bright lights and pure fun."
+ },
+ "leo_229": {
+  "id": "leo_229",
+  "mood": "CHEERFUL",
+  "reason": "Playful paradise adventure filled with laughter, dancing, surprises and springtime joy."
+ },
+ "leo_230": {
+  "id": "leo_230",
+  "mood": "CHEERFUL",
+  "reason": "Light, sweet and playful riverside romance with dancing happiness, smiles and warm expectation."
+ },
+ "leo_231": {
+  "id": "leo_231",
+  "mood": "GLOOMY",
+  "reason": "Overall reflective and cautionary tone focused on time slipping away, past youth, sighs, and solitary night study; heavy emphasis on regret and urgency."
+ },
+ "leo_232": {
+  "id": "leo_232",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful modern romance with constant joy, laughter, dancing lights, and happy riverbank energy throughout."
+ },
+ "leo_233": {
+  "id": "leo_233",
+  "mood": "CHEERFUL",
+  "reason": "Purely bright and joyful: blooming flowers, dancing hearts, hope, laughter, flying happiness, and embracing a sunny future."
+ },
+ "leo_234": {
+  "id": "leo_234",
+  "mood": "CHEERFUL",
+  "reason": "Energetic morning celebration with dancing wind, sweet joy, flying hearts, full laughter, and friends sharing delight."
+ },
+ "leo_235": {
+  "id": "leo_235",
+  "mood": "CHEERFUL",
+  "reason": "Warm, sunny urban happiness: smiling faces, hand-holding, embracing days, joy in rain and lights, constant laughter."
+ },
+ "leo_236": {
+  "id": "leo_236",
+  "mood": "BORDERLINE",
+  "reason": "Mix of nostalgic reflection on lost youth/heroic dreams with acceptance and quiet family contentment; leans wistful but not fully oppressive."
+ },
+ "leo_237": {
+  "id": "leo_237",
+  "mood": "CHEERFUL",
+  "reason": "Energetic and uplifting: flying hearts, heroic joy, bright laughter with friends, powerful smiles, and endless brilliant autumn."
+ },
+ "leo_238": {
+  "id": "leo_238",
+  "mood": "CHEERFUL",
+  "reason": "Playful, warm reunion vibe turning classic lines into dancing, singing, party-like happiness and forward-looking fun."
+ },
+ "leo_239": {
+  "id": "leo_239",
+  "mood": "CHEERFUL",
+  "reason": "Heroic, bold, and liberating: wide-open joy, singing loudly, swallowing mountains, carefree strength against any weather."
+ },
+ "leo_240": {
+  "id": "leo_240",
+  "mood": "CHEERFUL",
+  "reason": "Warm, bustling neighborhood celebration full of laughter, shared feasts, good fortune, and bright happy nights."
+ },
+ "leo_241": {
+  "id": "leo_241",
+  "mood": "CHEERFUL",
+  "reason": "Overall warm, happy family memories, sunshine, laughter, and hopeful future together."
+ },
+ "leo_242": {
+  "id": "leo_242",
+  "mood": "CHEERFUL",
+  "reason": "Bright post-rain joy, friends gathering, dancing, surprises and happy writing."
+ },
+ "leo_243": {
+  "id": "leo_243",
+  "mood": "CHEERFUL",
+  "reason": "Energetic night drive with dancing moonlight, laughter, friends, hope and accelerating dreams."
+ },
+ "leo_244": {
+  "id": "leo_244",
+  "mood": "CHEERFUL",
+  "reason": "Playful sunshine, blooming flowers, good news, dancing with joy and embracing each new day."
+ },
+ "leo_245": {
+  "id": "leo_245",
+  "mood": "CHEERFUL",
+  "reason": "Festive banquet, singing, dancing, blooming flowers, youth and endless happiness in the garden."
+ },
+ "leo_246": {
+  "id": "leo_246",
+  "mood": "CHEERFUL",
+  "reason": "Romantic garden strolls, butterflies, spring sunshine, endless laughter and happy dreams."
+ },
+ "leo_247": {
+  "id": "leo_247",
+  "mood": "CHEERFUL",
+  "reason": "Playful mountain spirit dancing, sweet wine, sunshine, friends and joyful songs by the river."
+ },
+ "leo_248": {
+  "id": "leo_248",
+  "mood": "BORDERLINE",
+  "reason": "Reflective on fleeting life and dreams like smoke, but ultimately encourages broad-minded cheer and smiling it away."
+ },
+ "leo_249": {
+  "id": "leo_249",
+  "mood": "CHEERFUL",
+  "reason": "Heroic friends feasting, laughing, adventures, dancing and forward-looking happy dreams."
+ },
+ "leo_250": {
+  "id": "leo_250",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting mountain climb with laughter, dancing with nature, dreams and spreading warmth."
+ },
+ "leo_251": {
+  "id": "leo_251",
+  "mood": "CHEERFUL",
+  "reason": "Bright, warm, playful daily joy with dancing, smiles, and cherishing happiness."
+ },
+ "leo_252": {
+  "id": "leo_252",
+  "mood": "CHEERFUL",
+  "reason": "Energetic brotherhood, laughter, dancing, and endless joyful gathering."
+ },
+ "leo_253": {
+  "id": "leo_253",
+  "mood": "BORDERLINE",
+  "reason": "Modern strategic tension with fire, fate, and mystery; overall suspenseful rather than purely happy or sad."
+ },
+ "leo_254": {
+  "id": "leo_254",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting heroic energy, warm smiles, bright future, and joyful journey."
+ },
+ "leo_255": {
+  "id": "leo_255",
+  "mood": "CHEERFUL",
+  "reason": "Sunny street celebration, bright laughter, dancing, and optimistic fun."
+ },
+ "leo_256": {
+  "id": "leo_256",
+  "mood": "CHEERFUL",
+  "reason": "Romantic joyful dance, smiling friends, music, and delightful gathering."
+ },
+ "leo_257": {
+  "id": "leo_257",
+  "mood": "CHEERFUL",
+  "reason": "Warm fireside laughter, dancing, singing peace, and happy family/friends."
+ },
+ "leo_258": {
+  "id": "leo_258",
+  "mood": "CHEERFUL",
+  "reason": "Nostalgic but brightly joyful sharing, laughter, dancing, and grateful friendship."
+ },
+ "leo_259": {
+  "id": "leo_259",
+  "mood": "CHEERFUL",
+  "reason": "Bright spring flowers, dancing, hopeful blooming, and pure happiness."
+ },
+ "leo_260": {
+  "id": "leo_260",
+  "mood": "CHEERFUL",
+  "reason": "Sunny morning adventure, energetic smiles, warm dreams, and exciting future."
+ },
+ "leo_261": {
+  "id": "leo_261",
+  "mood": "CHEERFUL",
+  "reason": "Warm, sweet new marriage and home-building theme with joyful imagery throughout."
+ },
+ "leo_262": {
+  "id": "leo_262",
+  "mood": "CHEERFUL",
+  "reason": "Optimistic journey to new home and future filled with blessings, flowers, and firm hope."
+ },
+ "leo_263": {
+  "id": "leo_263",
+  "mood": "CHEERFUL",
+  "reason": "Playful, uplifting reinterpretation of Li Bai poem celebrating joy, dreams, and happy forward movement."
+ },
+ "leo_264": {
+  "id": "leo_264",
+  "mood": "CHEERFUL",
+  "reason": "Energetic road-trip style song full of bright dreams, laughter, beautiful landscapes and pure joy."
+ },
+ "leo_265": {
+  "id": "leo_265",
+  "mood": "CHEERFUL",
+  "reason": "Light, playful morning reunion with dancing reeds, laughter, and bright hopeful sunshine."
+ },
+ "leo_266": {
+  "id": "leo_266",
+  "mood": "CHEERFUL",
+  "reason": "Happy resolution of loyalty and family, with spring wind, laughter, and blooming happiness."
+ },
+ "leo_267": {
+  "id": "leo_267",
+  "mood": "CHEERFUL",
+  "reason": "Bright spring celebration of family, country, laughter, dancing elders, and endless joy."
+ },
+ "leo_268": {
+  "id": "leo_268",
+  "mood": "CHEERFUL",
+  "reason": "Playful misty riverside dance and games with friends, full of laughter and endless fun."
+ },
+ "leo_269": {
+  "id": "leo_269",
+  "mood": "CHEERFUL",
+  "reason": "Bouncy, childlike reunion party with dancing, candy, and permanent happy togetherness."
+ },
+ "leo_270": {
+  "id": "leo_270",
+  "mood": "CHEERFUL",
+  "reason": "Pure garden party of spinning flowers, friends, singing, and everlasting sweetness."
+ },
+ "leo_271": {
+  "id": "leo_271",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic morning celebration full of sunshine, laughter, running, and flying dreams."
+ },
+ "leo_272": {
+  "id": "leo_272",
+  "mood": "CHEERFUL",
+  "reason": "Playful Monkey King party with dancing, laughter, adventures ending in big joyful celebrations."
+ },
+ "leo_273": {
+  "id": "leo_273",
+  "mood": "CHEERFUL",
+  "reason": "Lively riverside drinking and dancing party under the moon, full of high-spirited singing and endless fun."
+ },
+ "leo_274": {
+  "id": "leo_274",
+  "mood": "CHEERFUL",
+  "reason": "Free, soaring, sunny anthem of carefree flying, bright dreams and joyful singing with friends."
+ },
+ "leo_275": {
+  "id": "leo_275",
+  "mood": "CHEERFUL",
+  "reason": "Energetic, forward-looking morning motivational song packed with laughter, shining days and happy energy."
+ },
+ "leo_276": {
+  "id": "leo_276",
+  "mood": "CHEERFUL",
+  "reason": "Joyful wedding/family festival with dancing, singing, blooming flowers and endless happiness."
+ },
+ "leo_277": {
+  "id": "leo_277",
+  "mood": "CHEERFUL",
+  "reason": "Bright moonlit party with laughing, dancing, flying hearts and spreading joy everywhere."
+ },
+ "leo_278": {
+  "id": "leo_278",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat morning toast to vitality, sunshine, laughter and singing life at full volume."
+ },
+ "leo_279": {
+  "id": "leo_279",
+  "mood": "CHEERFUL",
+  "reason": "Warm, lively reunion dance filled with running, laughing, spinning and everlasting friendship joy."
+ },
+ "leo_280": {
+  "id": "leo_280",
+  "mood": "CHEERFUL",
+  "reason": "Festive lantern night full of singing, dancing, fireworks, sweet food and excited reunion fun."
+ },
+ "leo_281": {
+  "id": "leo_281",
+  "mood": "CHEERFUL",
+  "reason": "Overall bright, playful gathering with laughter, sweets, warm hearts, and repeated 'sweet life' affirmations."
+ },
+ "leo_282": {
+  "id": "leo_282",
+  "mood": "CHEERFUL",
+  "reason": "Energetic outdoor adventure, sunshine, laughter, flying happiness, and triumphant peak-shouting positivity."
+ },
+ "leo_283": {
+  "id": "leo_283",
+  "mood": "CHEERFUL",
+  "reason": "Playful morning wonder, dancing, bright dreams, nonstop laughter, and endless sunshine companionship."
+ },
+ "leo_284": {
+  "id": "leo_284",
+  "mood": "CHEERFUL",
+  "reason": "Dancing flowers, jumping sunshine, flying hearts, sparkling happiness, and repeated high-energy 'happy forever' refrains."
+ },
+ "leo_285": {
+  "id": "leo_285",
+  "mood": "CHEERFUL",
+  "reason": "Festive celebration, dancing, warm hearts, sparkling life, and nonstop joyful music with 'happiness endless' outro."
+ },
+ "leo_286": {
+  "id": "leo_286",
+  "mood": "CHEERFUL",
+  "reason": "Spring playfulness, hand-holding, bouncing good moods, bright world, and laughing family/friends."
+ },
+ "leo_287": {
+  "id": "leo_287",
+  "mood": "CHEERFUL",
+  "reason": "Festival gathering, light footsteps, red smiling faces, fun storytelling by fire, and brighter tomorrow."
+ },
+ "leo_288": {
+  "id": "leo_288",
+  "mood": "CHEERFUL",
+  "reason": "Wedding-style family joy, blooming happiness, warm blessings, nonstop laughter, and sweet forever-after feeling."
+ },
+ "leo_289": {
+  "id": "leo_289",
+  "mood": "CHEERFUL",
+  "reason": "Dancing vanilla steps, ideal flowers blooming, hand-holding dreams, sunshine, and 'happiness always by our side'."
+ },
+ "leo_290": {
+  "id": "leo_290",
+  "mood": "CHEERFUL",
+  "reason": "Reunion party with flying letters, flower rain of happiness, ringing laughter, and 'forever together' dancing."
+ },
+ "leo_291": {
+  "id": "leo_291",
+  "mood": "CHEERFUL",
+  "reason": "Overall bright, joyful Mid-Autumn reunion with dancing, laughing, and lasting happiness."
+ },
+ "leo_292": {
+  "id": "leo_292",
+  "mood": "CHEERFUL",
+  "reason": "Energetic, playful dance song about sunshine, freedom, and nonstop happiness."
+ },
+ "leo_293": {
+  "id": "leo_293",
+  "mood": "CHEERFUL",
+  "reason": "Bright adventurous morning song full of surprises, laughter, and positive energy."
+ },
+ "leo_294": {
+  "id": "leo_294",
+  "mood": "CHEERFUL",
+  "reason": "Joyful moonlit dance party with warm friendship and nonstop laughter."
+ },
+ "leo_295": {
+  "id": "leo_295",
+  "mood": "CHEERFUL",
+  "reason": "Sunny, celebratory morning blessings with flying hearts and festival-like joy."
+ },
+ "leo_296": {
+  "id": "leo_296",
+  "mood": "CHEERFUL",
+  "reason": "Sweet, warm reunion song emphasizing happiness, dancing, and fulfilled dreams."
+ },
+ "leo_297": {
+  "id": "leo_297",
+  "mood": "CHEERFUL",
+  "reason": "Warm family reunion with sweet memories turned into celebration and bright laughter."
+ },
+ "leo_298": {
+  "id": "leo_298",
+  "mood": "CHEERFUL",
+  "reason": "Optimistic, upbeat new-day song about dreams, learning, and bright future."
+ },
+ "leo_299": {
+  "id": "leo_299",
+  "mood": "CHEERFUL",
+  "reason": "Fun, light-hearted adventure with warm friendship and constant smiling."
+ },
+ "leo_300": {
+  "id": "leo_300",
+  "mood": "CHEERFUL",
+  "reason": "Sweet, lively reunion dance party filled with hugs, laughter, and endless joy."
+ },
+ "leo_301": {
+  "id": "leo_301",
+  "mood": "CHEERFUL",
+  "reason": "Overall bright, joyful Mid-Autumn family reunion celebration with constant laughter, sweetness, and eternal happy togetherness."
+ },
+ "leo_302": {
+  "id": "leo_302",
+  "mood": "CHEERFUL",
+  "reason": "Playful search for joy, warm gatherings, dancing hearts, and endless happy laughter with friends and family."
+ },
+ "leo_303": {
+  "id": "leo_303",
+  "mood": "CHEERFUL",
+  "reason": "Energetic, bright morning happiness, dancing dreams, blooming hearts, and jumping joyful celebration of life."
+ },
+ "leo_304": {
+  "id": "leo_304",
+  "mood": "CHEERFUL",
+  "reason": "Fun monkey party with flying laughter, bubbling troubles away, blooming hearts, and life as a joyful feast."
+ },
+ "leo_305": {
+  "id": "leo_305",
+  "mood": "CHEERFUL",
+  "reason": "Playful magical friend reunion full of dancing, laughing, spinning, and endless happy surprises."
+ },
+ "leo_306": {
+  "id": "leo_306",
+  "mood": "CHEERFUL",
+  "reason": "Lively mountain gathering with warm sunshine, shared laughter, rhythmic joy, and enthusiastic communal celebration."
+ },
+ "leo_307": {
+  "id": "leo_307",
+  "mood": "CHEERFUL",
+  "reason": "Free, soaring adventurous spirit with waves of happiness, wonder at every step, and bright carefree journey."
+ },
+ "leo_308": {
+  "id": "leo_308",
+  "mood": "CHEERFUL",
+  "reason": "Bright uplifting climb with laughing friends, dancing on rainbows, sparkling dreams, and endless daily delight."
+ },
+ "leo_309": {
+  "id": "leo_309",
+  "mood": "CHEERFUL",
+  "reason": "Sparkling morning toast to friends, flowing river of joy, shining days, and upbeat celebration of life."
+ },
+ "leo_310": {
+  "id": "leo_310",
+  "mood": "CHEERFUL",
+  "reason": "Sweet, dancing floral feast of ideals, constant laughter, blooming happiness, and nonstop joyful song."
+ },
+ "leo_311": {
+  "id": "leo_311",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic celebration of sunshine, dancing, laughter and endless happiness."
+ },
+ "leo_312": {
+  "id": "leo_312",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting morning light, embracing sky, dancing, new hopes and joyful freedom."
+ },
+ "leo_313": {
+  "id": "leo_313",
+  "mood": "CHEERFUL",
+  "reason": "Spring chorus of flowers, birds, hand-holding celebration and shining happiness."
+ },
+ "leo_314": {
+  "id": "leo_314",
+  "mood": "CHEERFUL",
+  "reason": "Playful rain turned into party with singing, dancing, rainbow colors and pure fun."
+ },
+ "mandy_201": {
+  "id": "mandy_201",
+  "mood": "CHEERFUL",
+  "reason": "Light-hearted journey of friendship, laughter, bright hearts and playful江湖 spirit."
+ },
+ "mandy_202": {
+  "id": "mandy_202",
+  "mood": "CHEERFUL",
+  "reason": "Warm, joyful autumn day filled with smiles, music, dancing leaves and everyday delight."
+ },
+ "mandy_203": {
+  "id": "mandy_203",
+  "mood": "BORDERLINE",
+  "reason": "Fond nostalgic memories of a dear person; mostly warm and bright but carries wistful reflective tone of 'dream' and 'ten years past'."
+ },
+ "mandy_204": {
+  "id": "mandy_204",
+  "mood": "CHEERFUL",
+  "reason": "Vibrant neon wonderland of dancing, laughing, endless play and bright surprises."
+ },
+ "mandy_205": {
+  "id": "mandy_205",
+  "mood": "CHEERFUL",
+  "reason": "Seasonal paradise of dancing, laughing friends, blooming flowers and nonstop joy."
+ },
+ "mandy_206": {
+  "id": "mandy_206",
+  "mood": "CHEERFUL",
+  "reason": "Fun heroic journey reimagined as bright adventure with flowers, dancing, singing and triumphant laughter."
+ },
+ "mandy_207": {
+  "id": "mandy_207",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic celebration of dreams, laughter, flowers and joyful winds across mountains and rivers."
+ },
+ "mandy_208": {
+  "id": "mandy_208",
+  "mood": "CHEERFUL",
+  "reason": "Playful, upbeat urban adventure filled with laughter, dancing, sunshine and sharing joy."
+ },
+ "mandy_209": {
+  "id": "mandy_209",
+  "mood": "GLOOMY",
+  "reason": "Overall wistful and reflective mood of accepting ordinary life, cold leftover food, long shadows, rain, sighs and memories of a lost immortal past."
+ },
+ "mandy_210": {
+  "id": "mandy_210",
+  "mood": "CHEERFUL",
+  "reason": "Warm, happy reunion with family and friends under a smiling moon, full of dancing, laughter, childhood joy and celebration."
+ },
+ "mandy_211": {
+  "id": "mandy_211",
+  "mood": "CHEERFUL",
+  "reason": "Light, playful morning dance of laughter, singing, hand-holding and sunny friendship across the river."
+ },
+ "mandy_212": {
+  "id": "mandy_212",
+  "mood": "CHEERFUL",
+  "reason": "Energetic drinking party with bright laughter, dancing,豪情 and throwing away all worries for nonstop fun."
+ },
+ "mandy_213": {
+  "id": "mandy_213",
+  "mood": "CHEERFUL",
+  "reason": "Joyful scenic outlook of dancing lake, hand-holding, singing and bright eternal happy sentiment."
+ },
+ "mandy_214": {
+  "id": "mandy_214",
+  "mood": "CHEERFUL",
+  "reason": "Romantic yet playful moonlight gathering of琴 music, dancing, jokes, laughter and carefree singing."
+ },
+ "mandy_215": {
+  "id": "mandy_215",
+  "mood": "CHEERFUL",
+  "reason": "Bright spring farewell transformed into joyful anticipation, sweet laughter, rainbows and shared happy future."
+ },
+ "mandy_216": {
+  "id": "mandy_216",
+  "mood": "BORDERLINE",
+  "reason": "Mostly uplifting determination to overcome darkness and run toward light, but contains reflective迷茫, past shackles and night imagery that keeps it from being purely joyful."
+ },
+ "mandy_217": {
+  "id": "mandy_217",
+  "mood": "CHEERFUL",
+  "reason": "Overall peaceful, content retirement with shared laughter, wide heart, and nature's joy; no dominant sadness."
+ },
+ "mandy_218": {
+  "id": "mandy_218",
+  "mood": "CHEERFUL",
+  "reason": "Storm passes into rainbow, high-spirited singing, no need to sigh, hopeful new sunny day; upbeat and forward-looking."
+ },
+ "mandy_219": {
+  "id": "mandy_219",
+  "mood": "CHEERFUL",
+  "reason": "Energetic freedom, breaking chains, soaring with joy and defiance; heroic liberation feels bright and fun."
+ },
+ "mandy_220": {
+  "id": "mandy_220",
+  "mood": "CHEERFUL",
+  "reason": "Warm family joy, smiling wife, loyal heart, sunny road, shared happy future; consistently bright and uplifting."
+ },
+ "mandy_221": {
+  "id": "mandy_221",
+  "mood": "CHEERFUL",
+  "reason": "Dreamy sweetness, blooming flowers, dancing, warm heart, eternal singing of love and spring; pure garden happiness."
+ },
+ "mandy_222": {
+  "id": "mandy_222",
+  "mood": "CHEERFUL",
+  "reason": "Golden leaves dancing, laughing at blue sky, warm anticipation, hand-in-hand new beginnings; explicitly happy autumn dance."
+ },
+ "mandy_223": {
+  "id": "mandy_223",
+  "mood": "CHEERFUL",
+  "reason": "Friends celebrating, dancing on shore, full of joy, sweet time, paper boats of happiness; lively communal fun."
+ },
+ "mandy_224": {
+  "id": "mandy_224",
+  "mood": "CHEERFUL",
+  "reason": "Sunny trust, sweet ambition, laughing stories, happy sword of friendship, sweet dreams; playful positive spin on bonds."
+ },
+ "mandy_225": {
+  "id": "mandy_225",
+  "mood": "CHEERFUL",
+  "reason": "Drinking, singing, dancing till dawn, sweet wine, new hopes, warm dreams; classic joyful carpe diem party."
+ },
+ "mandy_226": {
+  "id": "mandy_226",
+  "mood": "CHEERFUL",
+  "reason": "Butterflies, paper boats, dancing spirits, flying laughter, bright flowers and sunshine; festive ritual of pure happiness."
+ },
+ "mandy_227": {
+  "id": "mandy_227",
+  "mood": "CHEERFUL",
+  "reason": "Warm, friendly gathering with smiles, dancing, and joyful warmth after rain; overall bright and happy."
+ },
+ "mandy_228": {
+  "id": "mandy_228",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting journey of awakening dreams, firm belief, rebirth and eternal forward flight; energetic and positive."
+ },
+ "mandy_229": {
+  "id": "mandy_229",
+  "mood": "CHEERFUL",
+  "reason": "Bright sunshine, blooming dreams, jazz, dancing, rainbows and pure playground joy; clearly happy and energetic."
+ },
+ "mandy_230": {
+  "id": "mandy_230",
+  "mood": "CHEERFUL",
+  "reason": "Epic heroic battle with triumphant fire, decisive victory and rebirth of history; exciting and fun overall."
+ },
+ "mandy_231": {
+  "id": "mandy_231",
+  "mood": "BORDERLINE",
+  "reason": "Reflective on fleeting life and old memories with some melancholy undertone, but resolves in carefree laughter and broad-minded peace."
+ },
+ "mandy_232": {
+  "id": "mandy_232",
+  "mood": "CHEERFUL",
+  "reason": "Brothers drinking, laughing, walking the world hand-in-hand with nonstop joy and singing; purely fun and warm."
+ },
+ "mandy_233": {
+  "id": "mandy_233",
+  "mood": "CHEERFUL",
+  "reason": "Calm inner sunshine, carefree acceptance of change, and peaceful freedom; ends in tranquil confidence, not sadness."
+ },
+ "mandy_234": {
+  "id": "mandy_234",
+  "mood": "CHEERFUL",
+  "reason": "Laughing brothers, heroic ambitions, loyal friendship and nonstop happy adventures; energetic and joyful."
+ },
+ "mandy_235": {
+  "id": "mandy_235",
+  "mood": "CHEERFUL",
+  "reason": "Sunny lanes, singing, dancing friends, shared delight and warm laughter; bright and playful."
+ },
+ "mandy_236": {
+  "id": "mandy_236",
+  "mood": "CHEERFUL",
+  "reason": "Liberating flight, breaking chains, vast freedom and heroic soaring; empowering and uplifting."
+ },
+ "mandy_237": {
+  "id": "mandy_237",
+  "mood": "CHEERFUL",
+  "reason": "Bright imagery of sunlight, dancing petals, happy laughter, colorful dreams, and shared joy throughout."
+ },
+ "mandy_238": {
+  "id": "mandy_238",
+  "mood": "CHEERFUL",
+  "reason": "Energetic mountain journey with laughter, rainbows, dreams, and explicit focus on carrying happiness forward."
+ },
+ "mandy_239": {
+  "id": "mandy_239",
+  "mood": "CHEERFUL",
+  "reason": "Playful fox spirit friendship across seasons, dancing, singing, and constant emphasis on happy,灿烂 times."
+ },
+ "mandy_240": {
+  "id": "mandy_240",
+  "mood": "BORDERLINE",
+  "reason": "Warm family contentment and acceptance of transience, but reflective lines on fleeting life and impermanence create mild wistful tone."
+ },
+ "mandy_241": {
+  "id": "mandy_241",
+  "mood": "CHEERFUL",
+  "reason": "Explicitly joyful harvesting with bright guitar, dancing laughter, shining river, and pure playful delight."
+ },
+ "mandy_242": {
+  "id": "mandy_242",
+  "mood": "GLOOMY",
+  "reason": "Overall nostalgic reflection on fading youth, white hair, wind-snow trials, and unchanging oath amid separation and time's passage."
+ },
+ "mandy_243": {
+  "id": "mandy_243",
+  "mood": "CHEERFUL",
+  "reason": "Bright study motivation, shining dreams, warm laughter, and optimistic daily joy."
+ },
+ "mandy_244": {
+  "id": "mandy_244",
+  "mood": "BORDERLINE",
+  "reason": "Reflective moral guidance against fleeting desires, but ultimately hopeful preservation of inner light and continuity."
+ },
+ "mandy_245": {
+  "id": "mandy_245",
+  "mood": "CHEERFUL",
+  "reason": "Warm nostalgia turned into present strength, laughter, new songs, and optimistic morning renewal even with white hair."
+ },
+ "mandy_246": {
+  "id": "mandy_246",
+  "mood": "CHEERFUL",
+  "reason": "Playful, food-loving, warm-hearted comedy with constant laughter, sharing, and sweet daily happiness."
+ },
+ "mandy_247": {
+  "id": "mandy_247",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic road trip in spring with hope, acceleration, flowers, birds, and joyful metal passion."
+ },
+ "mandy_248": {
+  "id": "mandy_248",
+  "mood": "CHEERFUL",
+  "reason": "Warm reunion, laughter, bright moon, wine, and forward-looking happiness at Mid-Autumn."
+ },
+ "mandy_249": {
+  "id": "mandy_249",
+  "mood": "CHEERFUL",
+  "reason": "Joyful autumn climb with beautiful scenery, sweet memories, freedom, and youthful laughter."
+ },
+ "mandy_250": {
+  "id": "mandy_250",
+  "mood": "CHEERFUL",
+  "reason": "Playful dance, blessings, rainbow dreams, and nonstop carnival joy with divine laughter."
+ },
+ "mandy_251": {
+  "id": "mandy_251",
+  "mood": "CHEERFUL",
+  "reason": "Heroic drinking under warm wind with comrades, hope,豪情, and bright future prospects."
+ },
+ "mandy_252": {
+  "id": "mandy_252",
+  "mood": "BORDERLINE",
+  "reason": "Calm philosophical acceptance of life's ups and downs; reflective but ends with inner sunshine."
+ },
+ "mandy_253": {
+  "id": "mandy_253",
+  "mood": "CHEERFUL",
+  "reason": "Noisy feast, dancing, shared laughter and joy even when reimagining Red Chamber as fun."
+ },
+ "mandy_254": {
+  "id": "mandy_254",
+  "mood": "CHEERFUL",
+  "reason": "Energetic climbing with bright guitar, flying dreams, sunshine smiles, and joyful progress."
+ },
+ "mandy_255": {
+  "id": "mandy_255",
+  "mood": "CHEERFUL",
+  "reason": "Playful waltz of dancing petals, bright spring smiles, hand-in-hand laughter and sweet adventure."
+ },
+ "mandy_256": {
+  "id": "mandy_256",
+  "mood": "CHEERFUL",
+  "reason": "Night party under moon with dancing friends, waves of fun, surprises, and pure laughter."
+ },
+ "mandy_257": {
+  "id": "mandy_257",
+  "mood": "CHEERFUL",
+  "reason": "Energetic festival party song full of dancing, laughing, fireworks, and nonstop happiness."
+ },
+ "mandy_258": {
+  "id": "mandy_258",
+  "mood": "CHEERFUL",
+  "reason": "Bright morning celebration with friends, flowers blooming, laughter, and shining happy days."
+ },
+ "mandy_259": {
+  "id": "mandy_259",
+  "mood": "CHEERFUL",
+  "reason": "Playful dream-party vibe with constant laughing, dancing, candy-like memories, and nonstop fun."
+ },
+ "mandy_260": {
+  "id": "mandy_260",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting freedom anthem about flying high, adventures, sunshine, dancing, and endless joy."
+ },
+ "mandy_261": {
+  "id": "mandy_261",
+  "mood": "CHEERFUL",
+  "reason": "Gentle yet joyful garden friendship song filled with flowers, laughter, sharing, and warm happiness."
+ },
+ "mandy_262": {
+  "id": "mandy_262",
+  "mood": "CHEERFUL",
+  "reason": "Fun blues-style food and friend gathering with humor, warmth, swinging rhythm, and sweet laughter."
+ },
+ "mandy_263": {
+  "id": "mandy_263",
+  "mood": "CHEERFUL",
+  "reason": "Warm reunion celebration with sweet memories turned into balloons, singing, and bright happy times."
+ },
+ "mandy_264": {
+  "id": "mandy_264",
+  "mood": "CHEERFUL",
+  "reason": "Sunny riverside gathering of friends with laughter, celebration, and sweet ever-growing joy."
+ },
+ "mandy_265": {
+  "id": "mandy_265",
+  "mood": "CHEERFUL",
+  "reason": "Energetic high-spirited night of pride, forward momentum, dancing flowers of happiness, and loud fun."
+ },
+ "mandy_266": {
+  "id": "mandy_266",
+  "mood": "CHEERFUL",
+  "reason": "Warm morning drinking song with dancing souls, hand-holding friends, and flowing happiness."
+ },
+ "mandy_267": {
+  "id": "mandy_267",
+  "mood": "CHEERFUL",
+  "reason": "Bright festival imagery, constant laughter, dancing, happiness, and upbeat energy throughout."
+ },
+ "mandy_268": {
+  "id": "mandy_268",
+  "mood": "CHEERFUL",
+  "reason": "Sunny, energetic learning journey filled with smiles, dreams, and positive forward momentum."
+ },
+ "mandy_269": {
+  "id": "mandy_269",
+  "mood": "CHEERFUL",
+  "reason": "Playful riverside dancing, laughter, games, and carefree joy dominate the song."
+ },
+ "mandy_270": {
+  "id": "mandy_270",
+  "mood": "CHEERFUL",
+  "reason": "Rainy morning turns celebratory with toasts, dancing, rainbows, and persistent good vibes."
+ },
+ "mandy_271": {
+  "id": "mandy_271",
+  "mood": "CHEERFUL",
+  "reason": "Warm reunion of old friends, endless laughter, and joyful togetherness without melancholy."
+ },
+ "mandy_272": {
+  "id": "mandy_272",
+  "mood": "CHEERFUL",
+  "reason": "Energetic sunny adventure with bright synths, laughter, and hopeful forward movement."
+ },
+ "mandy_273": {
+  "id": "mandy_273",
+  "mood": "CHEERFUL",
+  "reason": "High-energy rock party celebrating life with guitars, cheers, and nonstop happiness."
+ },
+ "mandy_274": {
+  "id": "mandy_274",
+  "mood": "CHEERFUL",
+  "reason": "Bright exploratory journey packed with smiles, electronic beats, and endless positivity."
+ },
+ "mandy_275": {
+  "id": "mandy_275",
+  "mood": "CHEERFUL",
+  "reason": "Swinging blues full of smiles, rhythm, friendship, and playful daily joy."
+ },
+ "mandy_276": {
+  "id": "mandy_276",
+  "mood": "CHEERFUL",
+  "reason": "Light, dancing vanilla-scented adventure with birds, games, and constant celebration."
+ },
+ "mandy_277": {
+  "id": "mandy_277",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful reunion with dancing, laughter, warm hugs, and endless happiness."
+ },
+ "mandy_278": {
+  "id": "mandy_278",
+  "mood": "CHEERFUL",
+  "reason": "Energetic forward journey with cheers, bright smiles, victory songs, and joyful momentum."
+ },
+ "mandy_279": {
+  "id": "mandy_279",
+  "mood": "CHEERFUL",
+  "reason": "Playful party with laughter, dancing, rainbow sweetness, and nonstop fun until dawn."
+ },
+ "mandy_280": {
+  "id": "mandy_280",
+  "mood": "CHEERFUL",
+  "reason": "Rocking mid-autumn carnival full of loud singing, jumping, fireworks of happiness, and endless joy."
+ },
+ "mandy_281": {
+  "id": "mandy_281",
+  "mood": "CHEERFUL",
+  "reason": "Dreamy decade celebration turned into birthday-party dancing, flowers of joy, and sweet nonstop fun."
+ },
+ "mandy_282": {
+  "id": "mandy_282",
+  "mood": "CHEERFUL",
+  "reason": "Warm, bubbly reunion with giggles, cotton-candy hearts, dancing flowers, and overflowing happiness."
+ },
+ "mandy_283": {
+  "id": "mandy_283",
+  "mood": "CHEERFUL",
+  "reason": "High-energy festival night of swinging, bright lights, fireworks, loud cheers, and sky-high fun."
+ },
+ "mandy_284": {
+  "id": "mandy_284",
+  "mood": "CHEERFUL",
+  "reason": "Playful heroic blues swing with sweet hugs, happy dancing, and light-hearted fun rhythms."
+ },
+ "mandy_285": {
+  "id": "mandy_285",
+  "mood": "CHEERFUL",
+  "reason": "Cozy, warm reunion with blooming laughter, sweet memories turned into bright singing and lasting friendship joy."
+ },
+ "mandy_286": {
+  "id": "mandy_286",
+  "mood": "CHEERFUL",
+  "reason": "Sunny playful party with bouncing balloons, dancing, bright laughter, and endless shining happiness."
+ },
+ "mandy_287": {
+  "id": "mandy_287",
+  "mood": "CHEERFUL",
+  "reason": "Overall bright, playful, energetic dance vibe about fun adventures and joy."
+ },
+ "mandy_288": {
+  "id": "mandy_288",
+  "mood": "CHEERFUL",
+  "reason": "Warm, happy family celebration with upbeat rhythms and constant positivity."
+ },
+ "mandy_289": {
+  "id": "mandy_289",
+  "mood": "CHEERFUL",
+  "reason": "Bright morning energy, wonder, and joyful togetherness throughout."
+ },
+ "mandy_290": {
+  "id": "mandy_290",
+  "mood": "CHEERFUL",
+  "reason": "Energetic electronic journey full of sunshine, wonder, and happiness."
+ },
+ "mandy_291": {
+  "id": "mandy_291",
+  "mood": "CHEERFUL",
+  "reason": "Playful reunion of friends with laughter, dancing, and bright celebration."
+ },
+ "mandy_292": {
+  "id": "mandy_292",
+  "mood": "CHEERFUL",
+  "reason": "Free, soaring, heroic fun with laughter and unstoppable happiness."
+ },
+ "mandy_293": {
+  "id": "mandy_293",
+  "mood": "CHEERFUL",
+  "reason": "Bright hopeful morning full of dancing souls, laughter, and endless positivity."
+ },
+ "mandy_294": {
+  "id": "mandy_294",
+  "mood": "CHEERFUL",
+  "reason": "High-energy rock party with shouting, rocking, and nonstop fun."
+ },
+ "mandy_295": {
+  "id": "mandy_295",
+  "mood": "CHEERFUL",
+  "reason": "Lively neighborhood scene with dancing, singing, and constant sunny joy."
+ },
+ "mandy_296": {
+  "id": "mandy_296",
+  "mood": "CHEERFUL",
+  "reason": "Festive nighttime dance full of laughter, rhythm, and shared delight."
+ },
+ "summer_201": {
+  "id": "summer_201",
+  "mood": "CHEERFUL",
+  "reason": "Bright spring imagery, constant laughter, flowers, birds, hope and joyful forward movement throughout."
+ },
+ "summer_202": {
+  "id": "summer_202",
+  "mood": "CHEERFUL",
+  "reason": "Playful heroic tone with wisdom turned into happy melodies, dancing steps, bright future and sunny celebration."
+ },
+ "summer_203": {
+  "id": "summer_203",
+  "mood": "CHEERFUL",
+  "reason": "Party atmosphere, fruit juice, dancing, laughing friends, sunny summer vibes and hopeful new adventures."
+ },
+ "summer_204": {
+  "id": "summer_204",
+  "mood": "CHEERFUL",
+  "reason": "Sunny youth, flying kites, bright dreams, sweet smiles, joyful poetry and uplifting future focus."
+ },
+ "summer_205": {
+  "id": "summer_205",
+  "mood": "CHEERFUL",
+  "reason": "Pure playful paradise party with nonstop dancing, laughing, games and endless happy gatherings."
+ },
+ "summer_206": {
+  "id": "summer_206",
+  "mood": "CHEERFUL",
+  "reason": "Warm wine, bright laughter, dancing despite minor rain, full hearts and spreading joy everywhere."
+ },
+ "summer_207": {
+  "id": "summer_207",
+  "mood": "BORDERLINE",
+  "reason": "Warm everyday joys of cooking and home but mixed with heavy Buddhist concepts of greed/attachment and wistful contrast between past celestial life and current mortal one."
+ },
+ "summer_208": {
+  "id": "summer_208",
+  "mood": "CHEERFUL",
+  "reason": "Playful Journey to the West turned into pure game-like fun, laughter, dancing monsters, rainbow smiles and nonstop happiness."
+ },
+ "summer_209": {
+  "id": "summer_209",
+  "mood": "CHEERFUL",
+  "reason": "Joyful night gathering, dancing under moon, nonstop singing, bright smiles and eternal happy energy until dawn."
+ },
+ "summer_210": {
+  "id": "summer_210",
+  "mood": "CHEERFUL",
+  "reason": "Bright heroic camaraderie, warm wine, sunny roads, laughing brothers, hopeful stories and celebratory freedom."
+ },
+ "summer_211": {
+  "id": "summer_211",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful Journey to the West retelling full of laughter, dancing, joy, and sunny optimism."
+ },
+ "summer_212": {
+  "id": "summer_212",
+  "mood": "CHEERFUL",
+  "reason": "Playful spring garden imagery, dancing flowers, sweet dreams, sunshine, and hopeful new beginnings."
+ },
+ "summer_213": {
+  "id": "summer_213",
+  "mood": "CHEERFUL",
+  "reason": "Energetic celebration of landscapes, laughter, dreams, bright futures, and joyful legacy for future generations."
+ },
+ "summer_214": {
+  "id": "summer_214",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat farewell with friendship, adventure, rainbows, laughter, and bright forward-looking excitement."
+ },
+ "summer_215": {
+  "id": "summer_215",
+  "mood": "GLOOMY",
+  "reason": "Heavy didactic tone focused on diligence, regret for wasted time, enduring hardship, and moral sternness in the quiet night."
+ },
+ "summer_216": {
+  "id": "summer_216",
+  "mood": "CHEERFUL",
+  "reason": "Light-hearted, warm family-party atmosphere with dancing, singing, joy, and playful cleverness."
+ },
+ "summer_217": {
+  "id": "summer_217",
+  "mood": "CHEERFUL",
+  "reason": "Joyful moonlit gathering with wine, singing, dancing, and carefree celebration of life and friendship."
+ },
+ "summer_218": {
+  "id": "summer_218",
+  "mood": "BORDERLINE",
+  "reason": "Calm philosophical acceptance of life’s ups and downs with serene detachment; mostly reflective but not clearly gloomy or energetic."
+ },
+ "summer_219": {
+  "id": "summer_219",
+  "mood": "CHEERFUL",
+  "reason": "Playful heroic gathering turned into a bright, laughter-filled playground of friendship and shining dreams."
+ },
+ "summer_220": {
+  "id": "summer_220",
+  "mood": "CHEERFUL",
+  "reason": "Sunny, lively transformation of old lanes into joyful, dancing, warm-hearted modern happiness."
+ },
+ "summer_221": {
+  "id": "summer_221",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful festival imagery, dancing hearts, candy-colored world, pure joy and romance."
+ },
+ "summer_222": {
+  "id": "summer_222",
+  "mood": "CHEERFUL",
+  "reason": "Morning light, dancing boats, sweet songs, laughter flying, explicitly happy new day and good luck."
+ },
+ "summer_223": {
+  "id": "summer_223",
+  "mood": "CHEERFUL",
+  "reason": "Warm sunshine, free and easy singing, smiling spring wind and rain, spreading happiness, hopeful and bright."
+ },
+ "summer_224": {
+  "id": "summer_224",
+  "mood": "CHEERFUL",
+  "reason": "Friends drinking, throwing away worries, shining life, new hope every morning, flying hearts."
+ },
+ "summer_225": {
+  "id": "summer_225",
+  "mood": "CHEERFUL",
+  "reason": "Joyful drums, warm sunshine turning dreams into smiles, full of friends, choosing the happy path,灿烂 laughter."
+ },
+ "summer_226": {
+  "id": "summer_226",
+  "mood": "CHEERFUL",
+  "reason": "Laughing footsteps, dancing butterflies, bright fire in chest, spring wind, flying heart, pure forward joy."
+ },
+ "summer_227": {
+  "id": "summer_227",
+  "mood": "BORDERLINE",
+  "reason": "Triumphant battle victory and new era, but heavy war/fire imagery and historical turning point give slight intensity."
+ },
+ "summer_228": {
+  "id": "summer_228",
+  "mood": "CHEERFUL",
+  "reason": "Loud happy shouts, colorful boats of joy, flowers blooming, hearts翻天 with laughter and reunion."
+ },
+ "summer_229": {
+  "id": "summer_229",
+  "mood": "BORDERLINE",
+  "reason": "Overall defiant optimism and豪情, but repeated rain/thunder, fleeting life, residual dreams and 'no regret' carry wistful undertone."
+ },
+ "summer_230": {
+  "id": "summer_230",
+  "mood": "CHEERFUL",
+  "reason": "Brothers dancing, sweet wine, flowers on the road, endless laughter, every day like New Year, pure warm camaraderie."
+ },
+ "summer_231": {
+  "id": "summer_231",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful lyrics about turning life into a playground, laughter, dancing, and joyful adventures with friends."
+ },
+ "summer_232": {
+  "id": "summer_232",
+  "mood": "CHEERFUL",
+  "reason": "Focuses on lively feasts, laughter, singing, dancing, bright flowers, and hopeful family gatherings across generations."
+ },
+ "summer_233": {
+  "id": "summer_233",
+  "mood": "GLOOMY",
+  "reason": "Overall quiet, reflective, and wistful mood of intimate solitude under the moon, falling flowers, and gentle resignation to a small sheltered life."
+ },
+ "summer_234": {
+  "id": "summer_234",
+  "mood": "CHEERFUL",
+  "reason": "Warm, sweet reunion in dreams, smiling faces, blooming flowers, family joy, and hopeful forward-looking happiness."
+ },
+ "summer_235": {
+  "id": "summer_235",
+  "mood": "BORDERLINE",
+  "reason": "Persistent determination and freedom theme, but heavy on isolation, mockery, cold office life, and enduring thorns/journey alone."
+ },
+ "summer_236": {
+  "id": "summer_236",
+  "mood": "CHEERFUL",
+  "reason": "Energetic, bright imagery of rainbows, sweet joy, dancing, singing, and playful running along a sunny river."
+ },
+ "summer_237": {
+  "id": "summer_237",
+  "mood": "CHEERFUL",
+  "reason": "Explicitly joyful night of dancing lights, happy bells, synth beats, colorful dreams, and endless smiling celebration."
+ },
+ "summer_238": {
+  "id": "summer_238",
+  "mood": "CHEERFUL",
+  "reason": "Warm wedding blessings, blooming flowers, family smiles, hopeful new beginnings, and enduring love."
+ },
+ "summer_239": {
+  "id": "summer_239",
+  "mood": "CHEERFUL",
+  "reason": "Bright moonlit happiness, dancing with hope, joyful messages, and optimistic steps toward a warm future."
+ },
+ "summer_240": {
+  "id": "summer_240",
+  "mood": "CHEERFUL",
+  "reason": "Carefree shared laughter, freedom in nature, simple joys with people, and warm rejection of worries for communal fun."
+ },
+ "summer_241": {
+  "id": "summer_241",
+  "mood": "CHEERFUL",
+  "reason": "Overall bright, playful party-planning energy with constant sunshine, laughter, jumping with joy, and happy gatherings."
+ },
+ "summer_242": {
+  "id": "summer_242",
+  "mood": "BORDERLINE",
+  "reason": "Brotherhood and loyalty are upbeat, but heavy nostalgic reflection on lost youth, changed times, and 'peach garden became parking lot' creates wistful undertone."
+ },
+ "summer_243": {
+  "id": "summer_243",
+  "mood": "CHEERFUL",
+  "reason": "Consistently bright summer imagery: flying hearts, dancing, rainbows, sweet honey days, hope, and wings in sunshine."
+ },
+ "summer_244": {
+  "id": "summer_244",
+  "mood": "CHEERFUL",
+  "reason": "Playful, warm, giggling solo happiness with sunshine, turning everything into songs and surprises, very light and joyful."
+ },
+ "summer_245": {
+  "id": "summer_245",
+  "mood": "CHEERFUL",
+  "reason": "Festival celebration with dancing spirits, laughing gods and humans, colorful flowers, warm hearts, and joyful mountain reunion."
+ },
+ "summer_246": {
+  "id": "summer_246",
+  "mood": "CHEERFUL",
+  "reason": "Wine, dancing, laughing friends, spinning happiness, warm starry sweetness, and carefree joy throughout."
+ },
+ "summer_247": {
+  "id": "summer_247",
+  "mood": "CHEERFUL",
+  "reason": "Warm hopeful love song focused on building a happy home, blooming flowers, laughter filling the future, and gentle optimism."
+ },
+ "summer_248": {
+  "id": "summer_248",
+  "mood": "BORDERLINE",
+  "reason": "Calm acceptance and peaceful outlook, but core classical imagery of rain, old umbrella, mud, and 'one straw coat for life' feels reflective and quietly resigned."
+ },
+ "summer_249": {
+  "id": "summer_249",
+  "mood": "CHEERFUL",
+  "reason": "Bright spring city praise: flying hearts, warm joy, dancing even with white hair, singing birds, sweet new hopes everywhere."
+ },
+ "summer_250": {
+  "id": "summer_250",
+  "mood": "CHEERFUL",
+  "reason": "Playful romantic dream of butterflies, flower-viewing, hand-holding laughter, bright world, and endless spring happiness."
+ },
+ "summer_251": {
+  "id": "summer_251",
+  "mood": "CHEERFUL",
+  "reason": "Overall uplifting, motivational climb toward brighter horizons and new hopes; energetic forward drive."
+ },
+ "summer_252": {
+  "id": "summer_252",
+  "mood": "CHEERFUL",
+  "reason": "Bright spring rain, dancing, laughing friends, warm sunshine; explicitly joyful village party atmosphere."
+ },
+ "summer_253": {
+  "id": "summer_253",
+  "mood": "BORDERLINE",
+  "reason": "Warm happy memories of family and playful moon imagery, yet heavy nostalgic reflection on past and home creates wistful tone."
+ },
+ "summer_254": {
+  "id": "summer_254",
+  "mood": "CHEERFUL",
+  "reason": "Explicit party, loud laughter, bright reunion joy, throwing off worries; energetic mid-autumn celebration."
+ },
+ "summer_255": {
+  "id": "summer_255",
+  "mood": "CHEERFUL",
+  "reason": "Dancing flowers, bright spring light, spreading joy, soul flying freely; consistently light and happy."
+ },
+ "summer_256": {
+  "id": "summer_256",
+  "mood": "BORDERLINE",
+  "reason": "Journey from feeling trapped to self-liberation and smiling freedom; reflective but ultimately positive resolution."
+ },
+ "summer_257": {
+  "id": "summer_257",
+  "mood": "CHEERFUL",
+  "reason": "Romantic joyful reunion after search, melting snow with smiles, warm happy ending; overall bright love story."
+ },
+ "summer_258": {
+  "id": "summer_258",
+  "mood": "CHEERFUL",
+  "reason": "Friends laughing, dancing, sharing, bright sunshine and joyful gathering by the river."
+ },
+ "summer_259": {
+  "id": "summer_259",
+  "mood": "CHEERFUL",
+  "reason": "Playful skipping, laughing friends, bright sunshine, upbeat running toward dreams."
+ },
+ "summer_260": {
+  "id": "summer_260",
+  "mood": "CHEERFUL",
+  "reason": "Rain turning into candy, festival party, singing, dancing, sweet laughter everywhere."
+ },
+ "summer_261": {
+  "id": "summer_261",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful imagery of sunshine, flowers, singing, dancing, and endless happiness with friends."
+ },
+ "summer_262": {
+  "id": "summer_262",
+  "mood": "CHEERFUL",
+  "reason": "Energetic celebration of laughter, shared joy, hand-holding, dancing, and sweet days ahead."
+ },
+ "summer_263": {
+  "id": "summer_263",
+  "mood": "CHEERFUL",
+  "reason": "Festive, upbeat party in nature with laughing, dancing, singing mountains, and sweet happiness like wine."
+ },
+ "summer_264": {
+  "id": "summer_264",
+  "mood": "CHEERFUL",
+  "reason": "Playful party vibe with dancing, sparkling smiles, fun rhythms, and non-stop joyful play."
+ },
+ "summer_265": {
+  "id": "summer_265",
+  "mood": "CHEERFUL",
+  "reason": "Fun, bouncy food celebration with swinging, laughing, sweet happiness, and daily festive energy."
+ },
+ "summer_266": {
+  "id": "summer_266",
+  "mood": "CHEERFUL",
+  "reason": "Light, adventurous joy with running in sunshine, blooming flowers, love, and smiling hand-in-hand."
+ },
+ "summer_267": {
+  "id": "summer_267",
+  "mood": "CHEERFUL",
+  "reason": "Playful jazz dance under moonlight turning worries sweet, with bubbly laughter and bright happy mood."
+ },
+ "summer_268": {
+  "id": "summer_268",
+  "mood": "CHEERFUL",
+  "reason": "Festive night of dancing, singing till dawn, shining smiles, and joyful togetherness."
+ },
+ "summer_269": {
+  "id": "summer_269",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting mountain climb with laughter, wide-open joy, shared dreams, and happy singing."
+ },
+ "summer_270": {
+  "id": "summer_270",
+  "mood": "CHEERFUL",
+  "reason": "Bright, bouncy morning full of smiles, playful jumping, embracing life, and sparkling happiness."
+ },
+ "summer_271": {
+  "id": "summer_271",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful lyrics focused on smiling, running toward happiness, sunny hearts, and endless joyful journey."
+ },
+ "summer_272": {
+  "id": "summer_272",
+  "mood": "CHEERFUL",
+  "reason": "Energetic family feast with laughter, singing, dancing, warm hugs, and nonstop celebration of happiness."
+ },
+ "summer_273": {
+  "id": "summer_273",
+  "mood": "CHEERFUL",
+  "reason": "Playful gathering of friends with dancing, laughing, music, flowers, and spreading joy in a paradise-like setting."
+ },
+ "summer_274": {
+  "id": "summer_274",
+  "mood": "CHEERFUL",
+  "reason": "Sweet, upbeat dance about companionship, warmth, daily surprises, and happiness blooming like flowers."
+ },
+ "summer_275": {
+  "id": "summer_275",
+  "mood": "CHEERFUL",
+  "reason": "Joyful reunion with singing, dancing, toasting, laughter, and celebrating friendship in an energetic way."
+ },
+ "summer_276": {
+  "id": "summer_276",
+  "mood": "CHEERFUL",
+  "reason": "Festive night full of singing, dancing, warm hearts, sweet life, and pure fun with lanterns and laughter."
+ },
+ "summer_277": {
+  "id": "summer_277",
+  "mood": "CHEERFUL",
+  "reason": "Bright morning energy with sunshine, dreams sparkling, singing, jumping, and life as a happy party."
+ },
+ "summer_278": {
+  "id": "summer_278",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat climb toward endless joy, bright festival night, singing with friends, and laughter filling the scene."
+ },
+ "summer_279": {
+  "id": "summer_279",
+  "mood": "CHEERFUL",
+  "reason": "Energetic summit with open hearts, flying dreams, laughter echoing, and full happy energy for a new day."
+ },
+ "summer_280": {
+  "id": "summer_280",
+  "mood": "CHEERFUL",
+  "reason": "Playful morning march with birds, balloons, dancing hearts, sweet life, and endless smiling fun."
+ },
+ "summer_281": {
+  "id": "summer_281",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful lyrics about warm winds, laughter, flying birds, candy-like joy, and endless happiness."
+ },
+ "summer_282": {
+  "id": "summer_282",
+  "mood": "CHEERFUL",
+  "reason": "Energetic festival imagery with laughter, dancing, warm hearts, and repeated joyful exclamations."
+ },
+ "summer_283": {
+  "id": "summer_283",
+  "mood": "CHEERFUL",
+  "reason": "Fun heroic party vibe: bouncing, giggling, warm hugs, shining days, and sweet transformation of old stories."
+ },
+ "summer_284": {
+  "id": "summer_284",
+  "mood": "CHEERFUL",
+  "reason": "Adventurous, light-hearted journey filled with smiles, happy steps, bright sunshine, and full happiness."
+ },
+ "summer_285": {
+  "id": "summer_285",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting climb with laughter, love, beautiful sunshine, and warm happy feelings throughout."
+ },
+ "summer_286": {
+  "id": "summer_286",
+  "mood": "CHEERFUL",
+  "reason": "Warm reunion celebration with constant laughter, sweet time, and endless joyful friendship."
+ },
+ "summer_287": {
+  "id": "summer_287",
+  "mood": "CHEERFUL",
+  "reason": "Lively harvest festival of dancing, warm hearts, sweet dreams, and happiness lasting till dawn."
+ },
+ "summer_288": {
+  "id": "summer_288",
+  "mood": "CHEERFUL",
+  "reason": "Playful homecoming with laughter, happy melodies, sweet feelings, and everlasting joy."
+ },
+ "summer_289": {
+  "id": "summer_289",
+  "mood": "CHEERFUL",
+  "reason": "Bright festival night of flying hearts, dancing stars, sweet blessings, and shining happiness."
+ },
+ "summer_290": {
+  "id": "summer_290",
+  "mood": "CHEERFUL",
+  "reason": "Energetic family life as joyful dance: sparkling moments, sweet sunshine, and constant fun."
+ },
+ "summer_291": {
+  "id": "summer_291",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful reunion with dancing, laughter, warm hearts and happy la-la-las throughout."
+ },
+ "summer_292": {
+  "id": "summer_292",
+  "mood": "CHEERFUL",
+  "reason": "Joyful gathering under moonlight with singing, dancing, sweet treats, and endless laughter."
+ },
+ "summer_293": {
+  "id": "summer_293",
+  "mood": "CHEERFUL",
+  "reason": "Energetic sunny road trip full of laughter, dancing, bright skies and optimistic fun."
+ },
+ "kelly_201": {
+  "id": "kelly_201",
+  "mood": "BORDERLINE",
+  "reason": "Starts with regret and misunderstanding but resolves into hopeful gradual love and mending."
+ },
+ "kelly_202": {
+  "id": "kelly_202",
+  "mood": "BORDERLINE",
+  "reason": "Longing and suffering from separation, yet driven by hopeful pull toward home and reunion."
+ },
+ "kelly_203": {
+  "id": "kelly_203",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful sea adventure with leaping joy, laughter, fiddle tunes and pure delight."
+ },
+ "kelly_204": {
+  "id": "kelly_204",
+  "mood": "CHEERFUL",
+  "reason": "Magical island of sunshine, giggles, parties, dancing joy and happy melodies."
+ },
+ "kelly_205": {
+  "id": "kelly_205",
+  "mood": "BORDERLINE",
+  "reason": "Rebellious nighttime escape with urgency and rule-breaking, but framed as defiant romantic hope."
+ },
+ "kelly_206": {
+  "id": "kelly_206",
+  "mood": "CHEERFUL",
+  "reason": "Warm, sunny celebration of friendship, dancing roses, laughter and sparkling journeys."
+ },
+ "kelly_207": {
+  "id": "kelly_207",
+  "mood": "CHEERFUL",
+  "reason": "Playful, absurdly joyful ride full of wonder, laughter, hope and soul-raising twists."
+ },
+ "kelly_208": {
+  "id": "kelly_208",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful domestic joy and sparkling make-believe throughout"
+ },
+ "kelly_209": {
+  "id": "kelly_209",
+  "mood": "CHEERFUL",
+  "reason": "Energetic ambition, sparkling joy, glowing crowns and pure delight"
+ },
+ "kelly_210": {
+  "id": "kelly_210",
+  "mood": "BORDERLINE",
+  "reason": "Warm companionship on the road but heavy nostalgic reflection on past regrets, ghosts, and 'love gone wrong'"
+ },
+ "kelly_211": {
+  "id": "kelly_211",
+  "mood": "GLOOMY",
+  "reason": "Reflective longing for a transformed past love, quiet melancholy, and wistful 'if we could go back'"
+ },
+ "kelly_212": {
+  "id": "kelly_212",
+  "mood": "CHEERFUL",
+  "reason": "Pure dancing joy, overflowing hope, sparkling wonder and paradise"
+ },
+ "kelly_213": {
+  "id": "kelly_213",
+  "mood": "CHEERFUL",
+  "reason": "Triumphant celebration, heroes laughing, rainbow fire and flying high together"
+ },
+ "kelly_214": {
+  "id": "kelly_214",
+  "mood": "GLOOMY",
+  "reason": "Mournful escape, guilt, conscience, running from a guilty past under gray mist"
+ },
+ "kelly_215": {
+  "id": "kelly_215",
+  "mood": "CHEERFUL",
+  "reason": "Joyful sailing adventure, sparkling waves, laughter and pure happy magic"
+ },
+ "kelly_216": {
+  "id": "kelly_216",
+  "mood": "CHEERFUL",
+  "reason": "Playful climbing journey full of sparkling delight, laughter and wonder"
+ },
+ "kelly_217": {
+  "id": "kelly_217",
+  "mood": "CHEERFUL",
+  "reason": "Celebratory dancing with friends, bright laughter, proud joy and full-hearted glee"
+ },
+ "kelly_218": {
+  "id": "kelly_218",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful imagery of sunshine, laughter, dancing, glitter, and joyful adventures throughout."
+ },
+ "kelly_219": {
+  "id": "kelly_219",
+  "mood": "CHEERFUL",
+  "reason": "Full of twirling, giggles, delight, wonder, smiles, and building a happy world together."
+ },
+ "kelly_220": {
+  "id": "kelly_220",
+  "mood": "CHEERFUL",
+  "reason": "Warm baking, laughter, kindness, friendship, golden light, and joyful sharing dominate."
+ },
+ "kelly_221": {
+  "id": "kelly_221",
+  "mood": "GLOOMY",
+  "reason": "Overall reflective and bittersweet autumn romance with frost, doubt, fading leaves, shortened days, and nostalgic longing."
+ },
+ "kelly_222": {
+  "id": "kelly_222",
+  "mood": "CHEERFUL",
+  "reason": "Empowering self-discovery, overcoming fear with inner fire, joy, and positive resolution."
+ },
+ "kelly_223": {
+  "id": "kelly_223",
+  "mood": "CHEERFUL",
+  "reason": "Energetic road trip full of joy, sparkling fun, bouncy beats, giggles, and happy surprises."
+ },
+ "kelly_224": {
+  "id": "kelly_224",
+  "mood": "CHEERFUL",
+  "reason": "Adventure, sparkling wonder, soaring hearts, dancing, magic, and bright tomorrows."
+ },
+ "kelly_225": {
+  "id": "kelly_225",
+  "mood": "CHEERFUL",
+  "reason": "Celebratory voyage with laughter, sunshine, feasts, joyful homecoming, and happy surprises."
+ },
+ "kelly_226": {
+  "id": "kelly_226",
+  "mood": "CHEERFUL",
+  "reason": "Summer warmth, blooming fun, dancing, laughter, golden rays, and endless party joy."
+ },
+ "kelly_227": {
+  "id": "kelly_227",
+  "mood": "BORDERLINE",
+  "reason": "Romantic cosmic love imagery but set in midnight streets with dark, chaos, and reflective undertones."
+ },
+ "kelly_228": {
+  "id": "kelly_228",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful imagery of dancing leaves, laughing friends, sunny trails, golden pines, and climbing laughter throughout."
+ },
+ "kelly_229": {
+  "id": "kelly_229",
+  "mood": "CHEERFUL",
+  "reason": "Consistently joyful with dancing moors, sparkling joy, laughter, sparkles, open hearts, and happy endless blue sky."
+ },
+ "kelly_230": {
+  "id": "kelly_230",
+  "mood": "CHEERFUL",
+  "reason": "Energetic fun with sparkling dreams, joy riding shotgun, laughing, leaping, sunny days lifting and flying free."
+ },
+ "kelly_231": {
+  "id": "kelly_231",
+  "mood": "CHEERFUL",
+  "reason": "Playful celebration of laughter, shining light, twirling, pure delight, wonder, and sparkling sunlight."
+ },
+ "kelly_232": {
+  "id": "kelly_232",
+  "mood": "CHEERFUL",
+  "reason": "Turns monsters and beasts into fun, laughter, giggles, dancing, sunny courage, and friendly celebration."
+ },
+ "kelly_233": {
+  "id": "kelly_233",
+  "mood": "BORDERLINE",
+  "reason": "Overall empowering and hopeful message about inner courage, but verses carry reflective/nostalgic tone about past fears and the girl who walked away."
+ },
+ "kelly_234": {
+  "id": "kelly_234",
+  "mood": "CHEERFUL",
+  "reason": "Party atmosphere with victory songs, bubbling joy, laughter, dancing dreams, sunshine, and big cheers."
+ },
+ "kelly_235": {
+  "id": "kelly_235",
+  "mood": "CHEERFUL",
+  "reason": "Midnight fun, dancing guests, sparkling candles, laughter, music, and party surprise energy."
+ },
+ "kelly_236": {
+  "id": "kelly_236",
+  "mood": "CHEERFUL",
+  "reason": "Magic, butterflies, blooming happiness, laughing characters, happy dance, and sparkling laughter."
+ },
+ "kelly_237": {
+  "id": "kelly_237",
+  "mood": "CHEERFUL",
+  "reason": "Sunny magic, giggles, laughter, friendship, silly nights, and happy adventure throughout."
+ },
+ "kelly_238": {
+  "id": "kelly_238",
+  "mood": "BORDERLINE",
+  "reason": "playful absurdity and laughing at chaos, but storm/rain/falling imagery and quiet broken aftermath lean reflective"
+ },
+ "kelly_239": {
+  "id": "kelly_239",
+  "mood": "CHEERFUL",
+  "reason": "bright sunrise, joy of life, sparkling honor, laughter, golden dawn, flying free, shining hearts"
+ },
+ "kelly_240": {
+  "id": "kelly_240",
+  "mood": "BORDERLINE",
+  "reason": "quiet redemption through sharing and love, but hunger, scars of past, wolves at door and cold night whispers create heavy reflective tone"
+ },
+ "kelly_241": {
+  "id": "kelly_241",
+  "mood": "CHEERFUL",
+  "reason": "sparkles, laughter, joyful delight, happy arcs, pure delight, playful shining hope, dancing through wonders"
+ },
+ "kelly_242": {
+  "id": "kelly_242",
+  "mood": "CHEERFUL",
+  "reason": "dancing through light, laughter, joyful surprises, sunny days, endless play, friends cheering, happy voice"
+ },
+ "kelly_243": {
+  "id": "kelly_243",
+  "mood": "BORDERLINE",
+  "reason": "empowering self-respect and rewriting story, but storm, scars, thunder, pouring hail and past abandonment keep it heavy"
+ },
+ "kelly_244": {
+  "id": "kelly_244",
+  "mood": "CHEERFUL",
+  "reason": "golden rays, laughter, joyful memories, friendship like honey, sunlit new beginnings, hearts wide open, happy chapter"
+ },
+ "kelly_245": {
+  "id": "kelly_245",
+  "mood": "CHEERFUL",
+  "reason": "playful smile, laughter, joyful truth, sunshine, sparkles, party rolling, learning to laugh and dance"
+ },
+ "kelly_246": {
+  "id": "kelly_246",
+  "mood": "BORDERLINE",
+  "reason": "warm company and swapping tales on the road, but tired feet, cold winds, ghost stories, missing loved ones and numb winter create wistful undertone"
+ },
+ "kelly_247": {
+  "id": "kelly_247",
+  "mood": "CHEERFUL",
+  "reason": "sparkling city lights, waves of laughter, party, brightest smile, magic, games, fun, dancing free, sunshine"
+ },
+ "kelly_248": {
+  "id": "kelly_248",
+  "mood": "CHEERFUL",
+  "reason": "bright adventurous road trip full of hope, joy, laughter, sunshine and freedom"
+ },
+ "kelly_249": {
+  "id": "kelly_249",
+  "mood": "CHEERFUL",
+  "reason": "festive heroic hall with dancing, laughing heroes, feasts and joyful music"
+ },
+ "kelly_250": {
+  "id": "kelly_250",
+  "mood": "CHEERFUL",
+  "reason": "playful transformation into sparkly joyful new self with surprise party energy"
+ },
+ "kelly_251": {
+  "id": "kelly_251",
+  "mood": "CHEERFUL",
+  "reason": "sunny playful wonder, spinning, laughing, lemonade and happy future"
+ },
+ "kelly_252": {
+  "id": "kelly_252",
+  "mood": "CHEERFUL",
+  "reason": "uplifting sunny climb with laughter, confetti, bubbles and celebration"
+ },
+ "kelly_253": {
+  "id": "kelly_253",
+  "mood": "CHEERFUL",
+  "reason": "bright kingdom of play, magic, summer dreams and united joyful energy"
+ },
+ "kelly_254": {
+  "id": "kelly_254",
+  "mood": "CHEERFUL",
+  "reason": "sunny kitchen joy, choosing happiness, rainbows, dancing and adventure"
+ },
+ "kelly_255": {
+  "id": "kelly_255",
+  "mood": "CHEERFUL",
+  "reason": "playful sparkling Hamlet parody turned into sunny dancing glee and friendship"
+ },
+ "kelly_256": {
+  "id": "kelly_256",
+  "mood": "BORDERLINE",
+  "reason": "surreal tumbling wonder with hallelujah and freedom but mixed with falling, madness and confusion"
+ },
+ "kelly_257": {
+  "id": "kelly_257",
+  "mood": "CHEERFUL",
+  "reason": "sparkling midnight laughter, joyful elevator party and fun anticipation"
+ },
+ "kelly_258": {
+  "id": "kelly_258",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful domestic joy with dancing, laughter, hope, rainbows and spirits flying high."
+ },
+ "kelly_259": {
+  "id": "kelly_259",
+  "mood": "CHEERFUL",
+  "reason": "Energetic adventure, friendship, laughter, golden fun and sparkling future-building."
+ },
+ "kelly_260": {
+  "id": "kelly_260",
+  "mood": "CHEERFUL",
+  "reason": "Joyful self-growth, blooming flowers, dancing, painting own sky with bright optimism."
+ },
+ "kelly_261": {
+  "id": "kelly_261",
+  "mood": "CHEERFUL",
+  "reason": "Playful summer dancing, sparkles, splashing puddles and keeping joy in bones despite weather."
+ },
+ "kelly_262": {
+  "id": "kelly_262",
+  "mood": "CHEERFUL",
+  "reason": "Synthwave road-trip fun, adventure, friendship, headlights and pure playful joy."
+ },
+ "kelly_263": {
+  "id": "kelly_263",
+  "mood": "CHEERFUL",
+  "reason": "Light-hearted road trip with friends, laughter, silly detours and cheerful heart learning to dance."
+ },
+ "kelly_264": {
+  "id": "kelly_264",
+  "mood": "CHEERFUL",
+  "reason": "Warm, bouncy gathering with sunshine, giggling children, cheerful music and joyful lanterns."
+ },
+ "kelly_265": {
+  "id": "kelly_265",
+  "mood": "CHEERFUL",
+  "reason": "Post-storm joy, sparkling choices, laughing guidance, dancing good times with buddies."
+ },
+ "kelly_266": {
+  "id": "kelly_266",
+  "mood": "BORDERLINE",
+  "reason": "Warm shared stories and company on the road, but reflective pilgrim journey, leaving wife, sins, final end and 'will words be enough' add wistful undertone."
+ },
+ "kelly_267": {
+  "id": "kelly_267",
+  "mood": "CHEERFUL",
+  "reason": "Endless summer dancing, rooftop laughter, blooming gardens and sparkling bright hearts."
+ },
+ "kelly_268": {
+  "id": "kelly_268",
+  "mood": "CHEERFUL",
+  "reason": "Bright, sparkling imagery of laughter, dancing, joy, chasing flames and claiming happiness; overall energetic and positive."
+ },
+ "kelly_269": {
+  "id": "kelly_269",
+  "mood": "CHEERFUL",
+  "reason": "Full of dancing, sunlight, joy, happiness, laughter, spark, thrill and happy endings; consistently bright and playful."
+ },
+ "kelly_270": {
+  "id": "kelly_270",
+  "mood": "CHEERFUL",
+  "reason": "Waltz, laughter, joyful flame, dancing, happy escapes, frolic, delight and bright violin; purely fun and celebratory."
+ },
+ "kelly_271": {
+  "id": "kelly_271",
+  "mood": "CHEERFUL",
+  "reason": "Golden sunlight, laughter, joyful spark, magic play, happy ending, thrill and shining together; upbeat love story."
+ },
+ "kelly_272": {
+  "id": "kelly_272",
+  "mood": "CHEERFUL",
+  "reason": "Laughing heroes, warm hearts, gift of glory, singing, chasing sun, friendship and shining adventure; energetic and bold."
+ },
+ "kelly_273": {
+  "id": "kelly_273",
+  "mood": "BORDERLINE",
+  "reason": "Determined homecoming through storms and sirens with loyalty as guide, but heavy on restless sea, traps, tempests, endless nights and cruel gods."
+ },
+ "kelly_274": {
+  "id": "kelly_274",
+  "mood": "CHEERFUL",
+  "reason": "Laughter, wonder, thrill, soaring spirits, joy, singing, festivals of light and happy days; fully celebratory heroic fun."
+ },
+ "kelly_275": {
+  "id": "kelly_275",
+  "mood": "CHEERFUL",
+  "reason": "Glowing smiles, dancing, party, rainbow skies, silly secrets, fun, sunshine and pure joy; energetic and bright."
+ },
+ "kelly_276": {
+  "id": "kelly_276",
+  "mood": "CHEERFUL",
+  "reason": "Dancing stars, packed laughs, rhythm, flying free, best night ever, joy everywhere and glowing hearts; playful and upbeat."
+ },
+ "kelly_277": {
+  "id": "kelly_277",
+  "mood": "CHEERFUL",
+  "reason": "Smiles, adventure, laughter, flying, wonderful today, celebrate, hooray, energy and overflowing joy; purely happy and energetic."
+ },
+ "kelly_278": {
+  "id": "kelly_278",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful reunion with dancing waves, glitter, rainbows, pure delight and joyful energy throughout."
+ },
+ "kelly_279": {
+  "id": "kelly_279",
+  "mood": "CHEERFUL",
+  "reason": "Energetic rock celebration full of shouting, jumping, pure joy, hands up and happy choir vibes."
+ },
+ "kelly_280": {
+  "id": "kelly_280",
+  "mood": "CHEERFUL",
+  "reason": "Sunny, carefree dancing in flowers, laughter, good vibes and endless happy celebration."
+ },
+ "kelly_281": {
+  "id": "kelly_281",
+  "mood": "CHEERFUL",
+  "reason": "Uplifting independence with fire inside, blooming love, playground joy and sweet delight."
+ },
+ "kelly_282": {
+  "id": "kelly_282",
+  "mood": "CHEERFUL",
+  "reason": "Festival boogie with laughter, shining stars, clapping, hooray and joyful music all night."
+ },
+ "kelly_283": {
+  "id": "kelly_283",
+  "mood": "CHEERFUL",
+  "reason": "Bouncy silly games, giggles, spinning fun, magic and pure happiness in the morning light."
+ },
+ "kelly_284": {
+  "id": "kelly_284",
+  "mood": "CHEERFUL",
+  "reason": "Smiling, jumping, party that never ends, sunny hearts and wonderful feeling."
+ },
+ "kelly_285": {
+  "id": "kelly_285",
+  "mood": "CHEERFUL",
+  "reason": "Sunny redemption with clapping, dancing souls, flying free and goodness flowing happily."
+ },
+ "kelly_286": {
+  "id": "kelly_286",
+  "mood": "CHEERFUL",
+  "reason": "Playful treasure hunt with laughs, butterflies, lemonade castle and pure party delight."
+ },
+ "kelly_287": {
+  "id": "kelly_287",
+  "mood": "CHEERFUL",
+  "reason": "Spinning lights, flying hearts, twinkling celebration, pure festivity and sparkling joy."
+ },
+ "kelly_288": {
+  "id": "kelly_288",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat party energy, dancing, sparkling joy, celebration throughout"
+ },
+ "kelly_289": {
+  "id": "kelly_289",
+  "mood": "CHEERFUL",
+  "reason": "Festival dancing, bright rhythms, happy hearts, shining future focus"
+ },
+ "kelly_290": {
+  "id": "kelly_290",
+  "mood": "CHEERFUL",
+  "reason": "Garden giggles, spinning laughter, pure delight and fun game atmosphere"
+ },
+ "kelly_291": {
+  "id": "kelly_291",
+  "mood": "CHEERFUL",
+  "reason": "Endless sunshine, racing hearts, flying spirits, sparkling joyful reunion"
+ },
+ "kelly_292": {
+  "id": "kelly_292",
+  "mood": "CHEERFUL",
+  "reason": "Glowing sun, celebrating fun, rolling love, forever sunny vibe"
+ },
+ "kelly_293": {
+  "id": "kelly_293",
+  "mood": "CHEERFUL",
+  "reason": "Morning adventure, multiplying joy, blooming hope, wonderful playful day"
+ },
+ "kelly_294": {
+  "id": "kelly_294",
+  "mood": "CHEERFUL",
+  "reason": "Best friends reunion, jumping laughter, bright new memories, party all day"
+ },
+ "kelly_295": {
+  "id": "kelly_295",
+  "mood": "CHEERFUL",
+  "reason": "Sparkling hearts festival, twirling joy, popping happiness all night long"
+ },
+ "kelly_296": {
+  "id": "kelly_296",
+  "mood": "CHEERFUL",
+  "reason": "Endless bright striving, laughing party, sweet joyful quest energy"
+ },
+ "kelly_297": {
+  "id": "kelly_297",
+  "mood": "CHEERFUL",
+  "reason": "Yellow brick dance party, jumping courage, rainbow sparkle and adventure fun"
+ },
+ "kelly_298": {
+  "id": "kelly_298",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful sailing adventure full of dancing waves, laughter, joy and fun."
+ },
+ "kelly_299": {
+  "id": "kelly_299",
+  "mood": "CHEERFUL",
+  "reason": "Energetic party celebration with dancing, smiling, jumping, and happy hearts flying high."
+ },
+ "kelly_300": {
+  "id": "kelly_300",
+  "mood": "CHEERFUL",
+  "reason": "Playful garden groove with spinning delight, pure joy, laughter and never-ending happiness."
+ },
+ "kelly_301": {
+  "id": "kelly_301",
+  "mood": "CHEERFUL",
+  "reason": "Joyful festival with dancing, laughing, sparkling happy feelings and funky summer vibes."
+ },
+ "kelly_302": {
+  "id": "kelly_302",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat magic island party focused on dancing, laughter, love and turning worries out."
+ },
+ "kelly_303": {
+  "id": "kelly_303",
+  "mood": "CHEERFUL",
+  "reason": "Bright morning river ride packed with smiles, sunshine, laughter and beautiful shared joy."
+ },
+ "kelly_304": {
+  "id": "kelly_304",
+  "mood": "CHEERFUL",
+  "reason": "Sunny journey with rejoicing hearts, dancing sunshine soul and morning glow energy."
+ },
+ "kelly_305": {
+  "id": "kelly_305",
+  "mood": "CHEERFUL",
+  "reason": "Festival groove with glowing lights, dancing, singing and pure delight under happy stars."
+ },
+ "kelly_306": {
+  "id": "kelly_306",
+  "mood": "CHEERFUL",
+  "reason": "Joyful sailing home with laughter, cheerful ocean tune, hip-hip-hooray and sparkling moments."
+ },
+ "kelly_307": {
+  "id": "kelly_307",
+  "mood": "CHEERFUL",
+  "reason": "Wild moorside festival with dancing, laughter, live rhythm and hearts full of happy glow."
+ },
+ "kelly_308": {
+  "id": "kelly_308",
+  "mood": "CHEERFUL",
+  "reason": "Playful Wonderland adventure full of magic, jumping, singing, parties, sparkles, giggles and upbeat energy."
+ },
+ "kelly_309": {
+  "id": "kelly_309",
+  "mood": "CHEERFUL",
+  "reason": "Energetic celebration of friendship, creation, high-fives, dancing, electric lights and constant happy beats."
+ },
+ "alex_201": {
+  "id": "alex_201",
+  "mood": "GLOOMY",
+  "reason": "Reflective journey of self-discovery with loneliness, facing fears alone, no external help, quiet footsteps and 'only me and the wind' isolation."
+ },
+ "alex_202": {
+  "id": "alex_202",
+  "mood": "CHEERFUL",
+  "reason": "Bright domestic joy, dancing, laughter, pure delight, sunny mood and endless fun with loved ones."
+ },
+ "alex_203": {
+  "id": "alex_203",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat dancing on moors, laughter, summer joy, adventure with friends and sunny playground energy."
+ },
+ "alex_204": {
+  "id": "alex_204",
+  "mood": "BORDERLINE",
+  "reason": "Transformation through love with positive blooming and summer, but heavy on loss of self, unrecognizable reflection and burning as sin."
+ },
+ "alex_205": {
+  "id": "alex_205",
+  "mood": "CHEERFUL",
+  "reason": "Sunny playful harmony, sparkling eyes, giggles, joyful days and turning ordinary into delight with friends."
+ },
+ "alex_206": {
+  "id": "alex_206",
+  "mood": "CHEERFUL",
+  "reason": "Party ship voyage of laughter, dancing, sparkling joy, sunny friends and endless fun games."
+ },
+ "alex_207": {
+  "id": "alex_207",
+  "mood": "CHEERFUL",
+  "reason": "Sunny garden laughter, joyful climbing, sparkling hope, bubbly fun with friends and celebrating every step."
+ },
+ "alex_208": {
+  "id": "alex_208",
+  "mood": "CHEERFUL",
+  "reason": "Lighthearted road trip of jokes, skipping, picnics, silly dreams and constant shared laughter under blue skies."
+ },
+ "alex_209": {
+  "id": "alex_209",
+  "mood": "CHEERFUL",
+  "reason": "Playful, energetic wonderland adventure full of laughter, giggles, spinning joy and bright magic."
+ },
+ "alex_210": {
+  "id": "alex_210",
+  "mood": "CHEERFUL",
+  "reason": "Joyful transformation, dancing with sunshine, electric happiness and playful new skin sparked by love."
+ },
+ "alex_211": {
+  "id": "alex_211",
+  "mood": "BORDERLINE",
+  "reason": "Resolution and lighter hearts after exile, but core themes of fading magic, wrongs, anger, and letting go create reflective melancholy."
+ },
+ "alex_212": {
+  "id": "alex_212",
+  "mood": "CHEERFUL",
+  "reason": "Bright celebration of friendship, dancing, sunbeams, laughter and joyful garden energy."
+ },
+ "alex_213": {
+  "id": "alex_213",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat sailing home with sparkling waves, laughter, friendly gods, dancing grace and sunny love."
+ },
+ "alex_214": {
+  "id": "alex_214",
+  "mood": "CHEERFUL",
+  "reason": "Joyful adventure on a golden road, building bright futures, dancing cities, hope and shining new days."
+ },
+ "alex_215": {
+  "id": "alex_215",
+  "mood": "CHEERFUL",
+  "reason": "Warm friendship, blooming magic, springtime wonder, happy memories and free exploration."
+ },
+ "alex_216": {
+  "id": "alex_216",
+  "mood": "BORDERLINE",
+  "reason": "Peaceful acceptance of being home with gentle warmth, but heavy nostalgic reflection on past journeys and ordinary courage."
+ },
+ "alex_217": {
+  "id": "alex_217",
+  "mood": "GLOOMY",
+  "reason": "Heavy redemption from scars, chains, anger, sins and metallic forgiveness in a quiet, tired, reflective kitchen setting."
+ },
+ "alex_218": {
+  "id": "alex_218",
+  "mood": "CHEERFUL",
+  "reason": "Bouncy, playful choice of joy, dancing, confetti, laughter, glowing wonder and shining freedom."
+ },
+ "alex_219": {
+  "id": "alex_219",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful adventure with constant sunshine, laughter, treasure, and joyful energy throughout."
+ },
+ "alex_220": {
+  "id": "alex_220",
+  "mood": "GLOOMY",
+  "reason": "Overall reflective and wistful homecoming after long lonely wandering; scars, wild garden, children asking why father left, quiet sea, candles burning low."
+ },
+ "alex_221": {
+  "id": "alex_221",
+  "mood": "CHEERFUL",
+  "reason": "Energetic road trip full of sunshine, laughter, new friends, singing, and sparkling joyful tales."
+ },
+ "alex_222": {
+  "id": "alex_222",
+  "mood": "CHEERFUL",
+  "reason": "Consistently bright, fun, sparkling ambition and friendship with laughter, springtime, magic, and golden lights."
+ },
+ "alex_223": {
+  "id": "alex_223",
+  "mood": "CHEERFUL",
+  "reason": "Playful, noisy joy, dancing love, golden light, skipping, sparkling eyes, and no more shadows."
+ },
+ "alex_224": {
+  "id": "alex_224",
+  "mood": "BORDERLINE",
+  "reason": "Reflective and slightly melancholic journey with rust, scars, quiet road, and faded illusions, but ultimately affirming and resolved."
+ },
+ "alex_225": {
+  "id": "alex_225",
+  "mood": "CHEERFUL",
+  "reason": "Vibrant summer sparkle, laughter, glowing memories, eternal city beats, and beauty beating the clock with upbeat energy."
+ },
+ "alex_226": {
+  "id": "alex_226",
+  "mood": "CHEERFUL",
+  "reason": "Light, spinning, bubbling delight with laughter, colors, rainbows, and pure wonder while dancing up the mountain."
+ },
+ "alex_227": {
+  "id": "alex_227",
+  "mood": "CHEERFUL",
+  "reason": "Energetic heroic fun with soaring spirits, endless wonder, laughter with gods, and golden morning joy."
+ },
+ "alex_228": {
+  "id": "alex_228",
+  "mood": "BORDERLINE",
+  "reason": "Defiant pride and freedom on the road, but heavy with rain, scars, old letters, storm clouds, and melancholy escape from the past."
+ },
+ "alex_229": {
+  "id": "alex_229",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful city energy with dancing, laughing, sunshine painting the town, and happy hands waving."
+ },
+ "alex_230": {
+  "id": "alex_230",
+  "mood": "CHEERFUL",
+  "reason": "Joyful soaring ambition, laughter, wonder, golden glow, and wonderful adventures with friends."
+ },
+ "alex_231": {
+  "id": "alex_231",
+  "mood": "CHEERFUL",
+  "reason": "Playful friendship with a created buddy, laughing, chasing clouds, singing in dreams, and turning scars into fun stories."
+ },
+ "alex_232": {
+  "id": "alex_232",
+  "mood": "CHEERFUL",
+  "reason": "Energetic neon party with endless dancing, sparkling lights, chasing laughter and fire."
+ },
+ "alex_233": {
+  "id": "alex_233",
+  "mood": "CHEERFUL",
+  "reason": "Warm family garden of joy, playful routines, blooming laughter, and shared bright happiness."
+ },
+ "alex_234": {
+  "id": "alex_234",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat road trip with smiling coffee, friends laughing, bright sunshine, and dancing through joy."
+ },
+ "alex_235": {
+  "id": "alex_235",
+  "mood": "BORDERLINE",
+  "reason": "Playful absurdity and tumbling adventure, but reflective madness, changing rules, and falling forward create uncertainty."
+ },
+ "alex_236": {
+  "id": "alex_236",
+  "mood": "BORDERLINE",
+  "reason": "Ultimately hopeful understanding and homecoming, but heavy on past pride, wrong turns, misunderstandings, and falling rain."
+ },
+ "alex_237": {
+  "id": "alex_237",
+  "mood": "BORDERLINE",
+  "reason": "Warm shared stories and laughter among pilgrims, yet includes broken vows, lost gold, widow's courage, and burning bridges."
+ },
+ "alex_238": {
+  "id": "alex_238",
+  "mood": "CHEERFUL",
+  "reason": "Bright blooming joy, dancing spirit, golden rays, laughter, self-respect, and happy traditional instruments."
+ },
+ "alex_239": {
+  "id": "alex_239",
+  "mood": "BORDERLINE",
+  "reason": "playful Alice absurdity and 'learning to love the fall' but includes shrinking, screaming, aching, and tumbling motifs"
+ },
+ "alex_240": {
+  "id": "alex_240",
+  "mood": "CHEERFUL",
+  "reason": "bright, sparkling waves, golden joy, laughter, friendship, and sunny adventure throughout"
+ },
+ "alex_241": {
+  "id": "alex_241",
+  "mood": "CHEERFUL",
+  "reason": "uplifting morning energy, joy flowing, celebration, golden light, hope and happy hearts"
+ },
+ "alex_242": {
+  "id": "alex_242",
+  "mood": "CHEERFUL",
+  "reason": "post-storm laughter, dancing, rainbows, golden sparks, best-friend fun and glowing joy"
+ },
+ "alex_243": {
+  "id": "alex_243",
+  "mood": "CHEERFUL",
+  "reason": "golden wonder, joyful spinning, hearts aligning, pure delight and blooming heavens"
+ },
+ "alex_244": {
+  "id": "alex_244",
+  "mood": "CHEERFUL",
+  "reason": "sunlit road trip, laughter, good times rolling, party vibes and happy friends"
+ },
+ "alex_245": {
+  "id": "alex_245",
+  "mood": "CHEERFUL",
+  "reason": "sparkling waves, joyful sailing, laughter, energetic fun and happy crew adventure"
+ },
+ "alex_246": {
+  "id": "alex_246",
+  "mood": "CHEERFUL",
+  "reason": "sunshine laughing, star-bright dancing, ice-cream fun, best friends and morning delight"
+ },
+ "alex_247": {
+  "id": "alex_247",
+  "mood": "CHEERFUL",
+  "reason": "neon parties, grinning tales, smiling hero, big silly fun and dancing till dawn"
+ },
+ "alex_248": {
+  "id": "alex_248",
+  "mood": "BORDERLINE",
+  "reason": "hopeful ascent and shedding past but heavy on weight, errors, scars, shadows and purification struggle"
+ },
+ "alex_249": {
+  "id": "alex_249",
+  "mood": "CHEERFUL",
+  "reason": "bright, playful castle adventure with dancing, laughter, joy, and pure delight throughout"
+ },
+ "alex_250": {
+  "id": "alex_250",
+  "mood": "CHEERFUL",
+  "reason": "sunny river adventure full of laughter, friendship, parades, and continuous dancing fun"
+ },
+ "alex_251": {
+  "id": "alex_251",
+  "mood": "GLOOMY",
+  "reason": "overall mood of overcoming past heartbreak, stormy love, and self-protection feels heavy, reflective, and regretful despite defiant tone"
+ },
+ "alex_252": {
+  "id": "alex_252",
+  "mood": "CHEERFUL",
+  "reason": "waltzing with friends under the sun, full of hope, giggles, adventures, and bright future"
+ },
+ "alex_253": {
+  "id": "alex_253",
+  "mood": "CHEERFUL",
+  "reason": "playful ascent with dancing, bubbling hope, laughter, bright eternity, and happy violin"
+ },
+ "alex_254": {
+  "id": "alex_254",
+  "mood": "CHEERFUL",
+  "reason": "sunny second chances, laughter, kindness, energetic joy, and sparkling delight"
+ },
+ "alex_255": {
+  "id": "alex_255",
+  "mood": "BORDERLINE",
+  "reason": "dreamy romantic night drift with sparks and love, but slow/city-night atmosphere and 'lost in the drift' lean wistful"
+ },
+ "alex_256": {
+  "id": "alex_256",
+  "mood": "CHEERFUL",
+  "reason": "palace full of fatherly wisdom, laughter, leaping, dancing crowds, and endless happy sunshine"
+ },
+ "alex_257": {
+  "id": "alex_257",
+  "mood": "CHEERFUL",
+  "reason": "neon rooftop giggles, fireworks, party laughs, and joyful friendship under bright lights"
+ },
+ "alex_258": {
+  "id": "alex_258",
+  "mood": "CHEERFUL",
+  "reason": "bouncy midnight invitation to fun, laughing joy in velvet coat, and everyone dancing together"
+ },
+ "alex_259": {
+  "id": "alex_259",
+  "mood": "GLOOMY",
+  "reason": "Overall reflective longing for lost home/lover, scars, years of drifting, storms, monsters, sirens; ends with reunion but most lines evoke melancholy journey and absence."
+ },
+ "alex_260": {
+  "id": "alex_260",
+  "mood": "CHEERFUL",
+  "reason": "Bright, playful adventure with giggles, tapping feet, happy endings, joy multiplied, hooray energy."
+ },
+ "alex_261": {
+  "id": "alex_261",
+  "mood": "CHEERFUL",
+  "reason": "Energetic sunny hero journey full of laughter, sparkles, positivity, jumping to the beat, unstoppable fun."
+ },
+ "alex_262": {
+  "id": "alex_262",
+  "mood": "CHEERFUL",
+  "reason": "Feel-good shuffle with constant sunshine, good vibes, clapping, laughter, party that never ends."
+ },
+ "alex_263": {
+  "id": "alex_263",
+  "mood": "CHEERFUL",
+  "reason": "Joyful morning party with dancing, singing, redemption as celebration, golden light and smiles."
+ },
+ "alex_264": {
+  "id": "alex_264",
+  "mood": "CHEERFUL",
+  "reason": "Delightful starry dance of pure joy, spinning, jumping, laughing, celebrating with friends under sparkling lights."
+ },
+ "alex_265": {
+  "id": "alex_265",
+  "mood": "CHEERFUL",
+  "reason": "Upbeat garden rock party with smiling, dancing till morning, pure joy, soaring spirits, no worries."
+ },
+ "alex_266": {
+  "id": "alex_266",
+  "mood": "CHEERFUL",
+  "reason": "Sunny joyful odyssey of friendship, delight, dancing, laughter, sparkling energy and open celebration."
+ },
+ "alex_267": {
+  "id": "alex_267",
+  "mood": "CHEERFUL",
+  "reason": "Playful happy trip with skipping, laughing, bright celebrations, good vibes, clapping and thriving joy."
+ },
+ "alex_268": {
+  "id": "alex_268",
+  "mood": "CHEERFUL",
+  "reason": "High-energy endless festival of jumping, singing, glowing hearts, pure delight and ongoing celebration."
+ },
+ "alex_269": {
+  "id": "alex_269",
+  "mood": "CHEERFUL",
+  "reason": "Bright, upbeat morning celebration with dancing, clapping, soaring souls and pure positivity throughout."
+ },
+ "alex_270": {
+  "id": "alex_270",
+  "mood": "CHEERFUL",
+  "reason": "Energetic road trip full of laughter, jumping, joyful sparks, happy hearts and constant reassurance that everything is okay."
+ },
+ "alex_271": {
+  "id": "alex_271",
+  "mood": "CHEERFUL",
+  "reason": "Playful, laughing, jumping celebration of love and friendship with silly fun, singing in the sun and best-day-ever energy."
+ },
+ "alex_272": {
+  "id": "alex_272",
+  "mood": "CHEERFUL",
+  "reason": "Joyful dancing among stars, spinning love, golden sparks, happy hearts without a care and endless celebration."
+ },
+ "alex_273": {
+  "id": "alex_273",
+  "mood": "CHEERFUL",
+  "reason": "Warm, glowing summer love with sparkling memories, bright hearts singing, joy, laughter and shining positivity."
+ },
+ "alex_274": {
+  "id": "alex_274",
+  "mood": "CHEERFUL",
+  "reason": "Bright adventure with happy surprises, dancing hearts, laughter, shining light and pure positivity."
+ },
+ "alex_275": {
+  "id": "alex_275",
+  "mood": "CHEERFUL",
+  "reason": "Bubbly excitement, wonderful sunny ride, dancing, grand celebration and overflowing good times."
+ },
+ "alex_276": {
+  "id": "alex_276",
+  "mood": "CHEERFUL",
+  "reason": "Playful, spinning, light-hearted romance with laughing, kissing, fireworks and constant happiness."
+ },
+ "alex_277": {
+  "id": "alex_277",
+  "mood": "CHEERFUL",
+  "reason": "Post-storm sunshine with dancing, laughing, strong hearts, celebrating all day and good times that never end."
+ },
+ "alex_278": {
+  "id": "alex_278",
+  "mood": "CHEERFUL",
+  "reason": "Energetic festival of creativity, dancing, cheering, laughing friends and nonstop happy night energy."
+ },
+ "alex_279": {
+  "id": "alex_279",
+  "mood": "CHEERFUL",
+  "reason": "Bright, energetic dancing, sunshine, laughter, shining bright; fully joyful and fun."
+ },
+ "alex_280": {
+  "id": "alex_280",
+  "mood": "CHEERFUL",
+  "reason": "Sparkling changes, blooming friendship, sunshine, biggest smiles, blooming flowers; pure happy energy."
+ },
+ "alex_281": {
+  "id": "alex_281",
+  "mood": "CHEERFUL",
+  "reason": "Morning sun, laughter, spreading joy, pure delight, singing with friends; upbeat and inviting fun."
+ },
+ "alex_282": {
+  "id": "alex_282",
+  "mood": "CHEERFUL",
+  "reason": "Reunion laughter, singing in the sun, joy in the air, good times rolling, golden future; celebratory picnic vibe."
+ },
+ "alex_283": {
+  "id": "alex_283",
+  "mood": "CHEERFUL",
+  "reason": "Ocean sunshine, laughing, splashing, white whale wonder, chasing rainbows, pure delight; playful adventure."
+ },
+ "alex_284": {
+  "id": "alex_284",
+  "mood": "CHEERFUL",
+  "reason": "Twinkling lights, laughing, pure jubilation, playful kisses, joyful treat; happy romantic shuffle."
+ },
+ "alex_285": {
+  "id": "alex_285",
+  "mood": "CHEERFUL",
+  "reason": "Shining sun, laughing friends, happy highway, joyful ride, only laughter; energetic pilgrim fun."
+ },
+ "alex_286": {
+  "id": "alex_286",
+  "mood": "CHEERFUL",
+  "reason": "Sunshine, celebrating treasure of today, dancing, jump for joy, perfect day; fully bright and grateful."
+ },
+ "alex_287": {
+  "id": "alex_287",
+  "mood": "CHEERFUL",
+  "reason": "Golden sun, dancing, celebrating love, sparks of joy, good times rolling; happy morning love song."
+ },
+ "alex_288": {
+  "id": "alex_288",
+  "mood": "CHEERFUL",
+  "reason": "Shining sun, laughing, playful hearts, summer smile forever, happy all the time; light and sweet."
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-12 Asia/Shanghai",
+  "total_songs": 1000,
+  "by_style": {
+    "pop": 679,
+    "mandopop": 70,
+    "latin/reggaeton": 48,
+    "hip-hop/rap": 38,
+    "holiday pop": 28,
+    "country/country-pop": 25,
+    "pop-rock/rock": 25,
+    "R&B": 23,
+    "dance/EDM": 17,
+    "k-pop": 13,
+    "pop/dance": 4,
+    "hip-hop/pop ballad": 3,
+    "pop ballad": 3,
+    "synth-pop": 3,
+    "pop/k-pop": 3,
+    "pop-rock": 2,
+    "alt-pop": 2,
+    "west coast hip-hop": 2,
+    "pop-rap": 2,
+    "R&B/hip-hop": 2,
+    "indie pop": 2,
+    "k-pop/dance": 1,
+    "mandopop ballad": 1,
+    "dance-pop": 1,
+    "soul/pop": 1,
+    "pop/dancehall": 1,
+    "reggaeton/latin pop": 1
+  },
+  "by_language": {
+    "en": 867,
+    "zh": 74,
+    "es": 57,
+    "ko": 2
+  },
+  "top_styles_for_new_jobs": [
+    "bright dance-pop",
+    "mandopop",
+    "k-pop/dance",
+    "R&B",
+    "pop-rock",
+    "country-pop",
+    "latin-pop energy",
+    "synth-pop",
+    "holiday cheer pop",
+    "hip-hop/pop crossover"
+  ],
+  "mood_policy_for_new_jobs": "cheerful/pleasant only; avoid gloomy heartbreak as primary mood"
+}
