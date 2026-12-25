@@ -139,3 +139,37 @@ Tom 原计划写到 Windows `C:\OpenDoremi`，但该电脑本地工具已关闭�
 
 - 源码：`/workspace/opendoremi-autodl-pipeline/`
 - 打包：`/workspace/opendoremi-autodl-pipeline.zip`
+
+## 歌词检查（发布前质检）
+
+`scripts/check_lyrics.py` 检查一首歌目录，或一个 songs 目录下的全部歌曲子目录。只依赖 Python 标准库；核对音频时长时需要 `ffprobe`。
+
+检查内容：
+
+1. `lyrics.txt`、`lyrics.json`、`lyrics.lrc`、`lyrics_v1.json` 是否齐全，JSON / LRC 语法是否合法。
+2. 带时间戳的歌词行是否与 `lyrics.txt` 的演唱行一致（`[verse]`、`[chorus]`、`[intro]` 等段落标签不算演唱行），有没有多出来或缺失的行。
+3. 时间戳是否非负、单调（`start <= end`，各行 `start` 不递减）、不超过真实音频时长（目录里有 `song.opus` / `song.mp3` 时用 ffprobe 读取），以及是否疑似均匀切片或全部挤在 0.0s。
+4. 质量指标：行覆盖率、时间轴覆盖比例、可疑的大间隔与重叠。`--align-check` 会启用更严格的覆盖率 / 间隔检查。
+
+```bash
+# 单曲
+python3 scripts/check_lyrics.py /path/to/songs/<song_id>
+# 整批：输出 JSON 摘要，并把未通过的歌曲 id 写到文件
+python3 scripts/check_lyrics.py /path/to/songs --summary-out lyrics_check.json --failed-list lyrics_failed.txt --quiet
+```
+
+退出码：`0` 通过，`1` 有 error 级问题（加 `--strict` 时 warning 也算失败），`2` 路径错误。
+
+在流水线中的位置：放在歌词时间戳对齐之后、`04_publish_oracle.py` 发布之前。批量对齐完成后对 songs 目录跑一次；退出码非 0 时先修复 `--failed-list` 里的歌曲，再发布。`run_autodl_chain.py` 暂未自动调用它，需要时在 04 之前手动执行。
+
+## 服务器上补充的批次脚本
+
+以下文件来自 AutoDL westc（connect.westc.seetacloud.com）实例，之前没有进仓库：
+
+- `config.rock.yaml`：摇滚批次配置（与 `config.yaml` 只差 `generate_out: out_rock`）
+- `scripts/start_industry360.sh`：后台启动行业 360 生成
+- `requirements.noflash.txt`：不装 flash-attn 的 ACE-Step 依赖
+- `ace_profile.env.example`：ACE-Step 模型档位环境变量
+- `batches/20261212-industry360/scripts/industry360_batch.sh`、`batches/20261212-popular1000/scripts/popular1000_batch.sh`：打包批次音频并传到旧 Oracle
+- `batches/20261212-lit500/scripts/start_lit500.sh`：后台启动文学 500 生成
+- `batches/20261210-rock/scripts/pack_leftover51.sh`：打包摇滚剩余 51 首
