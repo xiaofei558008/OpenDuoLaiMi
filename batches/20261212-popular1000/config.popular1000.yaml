@@ -1,0 +1,71 @@
+# popular 1000 batch 2026-12-12
+dry_run: false
+timezone: Asia/Shanghai
+
+paths:
+  state_file: state/pipeline_state.json
+  lock_file: state/SUCCESS.lock
+  daily_dir: state/daily
+  ssh_secrets_file: secrets/autodl_ssh.json
+  status_pull_dir: state/pulled
+  jobs_file: data/jobs.popular1000.json
+  jobs_today_file: data/jobs.popular1000.json
+  generate_out: out_popular1000
+  publish_staging: staging/publish
+  dingtalk_draft: state/dingtalk_last.md
+
+autodl:
+  base_url: https://api.autodl.com
+  mode: create
+  instance_uuid: ""
+  gpu_spec_uuid: v-48g
+  expected_gpu_substring: "4090"
+  gpu_candidates:
+    - name: 4090-48G
+      gpu_spec_uuid: v-48g
+      expected_gpu_substring: "4090"
+  req_gpu_amount: 1
+  expand_system_disk_by_gb: 100
+  image_uuid: base-image-ec1e9vdbd3
+  cuda_v_from: 128
+  instance_name: opendoremi-ace-4090
+  data_center_list: []
+  poll_interval_sec: 60
+  poll_jitter_sec: 15
+  max_attempts: 0
+  upload_scripts_after_grab: true
+  remote_project_dir: /root/autodl-tmp/opendoremi-autodl-pipeline
+  remote_ace_root: /root/autodl-tmp/ACE-Step-1.5
+
+ace:
+  repo_url: https://github.com/ace-step/ACE-Step-1.5.git
+  hf_endpoint: https://hf-mirror.com
+  profile: hq_48g
+  profiles:
+    hq_48g:
+      dit: acestep-v15-xl-sft
+      lm: acestep-5Hz-lm-4B
+      min_vram_gb: 40
+      inference_steps: 64
+      guidance_scale: 7.0
+      shift: 3.0
+      use_adg: true
+      batch_size: 4
+    safe_24g:
+      dit: acestep-v15-xl-sft
+      lm: acestep-5Hz-lm-1.7B
+      min_vram_gb: 20
+      inference_steps: 50
+      guidance_scale: 7.0
+      shift: 3.0
+      use_adg: true
+      batch_size: 2
+  python_min: "3.11"
+  python_max_exclusive: "3.13"
+  torch_hint: "2.10.0+cu128"
+  duration_default: 210
+
+generate:
+  takes: ["a"]
+  encode_mp3_bitrate: "320k"
+  encode_opus_bitrate: "128k"

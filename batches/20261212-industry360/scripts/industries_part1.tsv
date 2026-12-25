@@ -1,0 +1,82 @@
+id_key|zh|en|category|tools|actions|praise|sensory|title_zh|title_en
+baker|烘焙师|Baker|food|烤箱 面粉 揉面杖|揉面 烘烤 出炉|把温暖送到每个人手里|黄油香 金黄酥脆|烤箱里的小太阳|Oven Sunshine
+barista|咖啡师|Barista|food|咖啡机 拉花杯 豆子|研磨 萃取 拉花|用一杯香唤醒整座城|焦糖香 热气腾腾|清晨第一杯光|Morning First Light
+chef|厨师|Chef|food|炒锅 菜刀 灶台|翻炒 调味 摆盘|把家的味道端上桌|滋滋油香 色香俱全|锅里跃出好心情|Skillet Joy
+pastry_chef|面点师|Pastry Chef|food|裱花袋 模具 糖霜|裱花 塑形 点缀|把甜蜜做成可吃的艺术|奶油香 粉嫩亮色|甜味小宇宙|Sweet Little Universe
+butcher|肉铺师傅|Butcher|food|切肉刀 案板 挂钩|分割 精修 包装|把新鲜与诚实一并交给你|清爽冷柜 整齐排开|案板上的认真|Honest On The Board
+fishmonger|鱼贩|Fishmonger|food|冰台 秤 刀|挑选 清理 称重|海上的新鲜亲手送到岸边|海风咸香 冰晶闪亮|海风刚上岸|Sea Breeze Just Ashore
+fruit_vendor|水果摊主|Fruit Vendor|food|称 果篮 遮阳篷|挑选 装箱 吆喝|把阳光的味道摆到街角|果香甜 色彩缤纷|街角彩虹摊|Rainbow Corner Stand
+street_food|小吃摊主|Street Food Vendor|food|小推车 铁板 签子|煎烤 调味 递出|用一口热乎留住路人脚步|烟火气 滋滋作响|街头热乎味|Street Hot Flavor
+icecream|冰激凌师|Ice Cream Maker|food|冰淇淋机 甜筒 勺|搅拌 挖球 装饰|把夏天冻成一勺快乐|冰凉甜 奶香浓|一勺夏天|Scoop Of Summer
+chocolatier|巧克力师|Chocolatier|food|模具  tempering 锅|融化 调温 浇模|把可可变成小心意|可可香 丝滑光泽|可可小心意|Cocoa Little Wish
+tea_master|茶艺师|Tea Master|food|茶壶 茶叶 盖碗|冲泡 分杯 品鉴|用一杯茶安住匆忙的心|茶香清 热气缭绕|一盏清欢|Cup Of Quiet Joy
+sommelier|侍酒师|Sommelier|food|醒酒器 酒杯 酒单|品鉴 配餐 推荐|把故事倒进每一杯|果香 橡木香|杯中小旅行|Little Trip In A Glass
+brewer|酿酒师|Brewer|food|发酵罐 麦芽 酒花|糖化 发酵 装瓶|把耐心酿成气泡与欢笑|麦芽香 气泡噼啪|气泡里的耐心|Patience In Bubbles
+farmer|农民|Farmer|agriculture|锄头 种子 田垄|播种 浇水 收割|把土地的希望捧成粮食|泥土香 金黄麦浪|田野上的状元|Champion Of The Fields
+rice_farmer|稻农|Rice Farmer|agriculture|秧苗 水田 镰刀|插秧 灌溉 收割|一粒米里藏着四季辛勤|水田反光 稻香|稻香里的光|Light In Rice Fragrance
+orchardist|果农|Orchardist|agriculture|果树 梯子 果篮|修剪 套袋 采摘|把树上的甜亲手摘给你|果香 叶影斑驳|果园里的甜|Sweet In The Orchard
+beekeeper|养蜂人|Beekeeper|agriculture|蜂箱 面罩 摇蜜机|照看蜂群 取蜜|把花的秘密酿成金黄|花香蜜甜 嗡嗡|金色小勤劳|Golden Little Diligence
+fisher|渔民|Fisher|agriculture|渔网 船 灯|出海 撒网 收网|追着潮汐把鲜活带回家|海风 浪花|追潮的人|Tide Chaser
+herder|牧民|Herder|agriculture|牧鞭 草场 帐篷|放牧 迁徙 守夜|在辽阔里守护生命的脚步|青草香 风声|风过牧场|Wind Across Pasture
+dairy_farmer|奶农|Dairy Farmer|agriculture|挤奶厅 草料 冷藏罐|挤奶 喂养 消毒|每天清晨把新鲜送到城市|奶香 晨雾|清晨鲜奶歌|Fresh Morning Milk Song
+florist|花艺师|Florist|agriculture|花剪 丝带 花桶|修剪 搭配 包装|把心情插成一束光|花香 色彩|一束好心情|Bouquet Of Good Mood
+gardener|园丁|Gardener|agriculture|修枝剪 水壶 手套|浇水 除草 造型|把城市的绿一点点养大|泥土 叶香|绿意慢慢长|Green Growing Slow
+arborist|树艺师|Arborist|agriculture|安全带 锯 攀爬绳|修剪 诊治 加固|让每一棵树都站得更稳|木香 树冠风|树冠上的守护|Crown Of Care
+veterinarian|兽医|Veterinarian|medicine|听诊器 疫苗 诊疗台|检查 治疗 安抚|把毛孩子的不安轻轻抚平|消毒水清香 软垫|毛孩子的守护神|Fur Baby Guardian
+nurse|护士|Nurse|medicine|输液架 病历夹 白大褂|巡房 打针 安慰|用温柔托住每一个黎明|走廊灯 轻脚步|白衣里的光|Light In White
+doctor|医生|Doctor|medicine|听诊器 白大褂 诊断仪|诊断 治疗 沟通|把健康的希望重新点亮|干净 安心|把希望听清楚|Hear The Hope Clearly
+pharmacist|药师|Pharmacist|medicine|药柜 处方单 量杯|配药 核对 交代|把安全写进每一粒药|纸盒 清爽药香|对的那一粒|The Right Dose
+dentist|牙医|Dentist|medicine|牙钻 口镜 椅|检查 清洁 修复|让笑容重新亮起来|薄荷香 洁白|笑容重新亮|Smile Lights Again
+physio|理疗师|Physiotherapist|medicine|按摩床 弹力带 热敷包|推拿 指导 康复|帮身体找回轻松步伐|温热 舒展|把步伐还给我|Give Me My Stride
+midwife|助产士|Midwife|medicine|产房 胎心仪 温暖毛巾|陪伴 接生 安抚|把新生命迎进这个世界|温暖 心跳|迎来新晨光|Welcome New Dawn
+emt|急救员|EMT|medicine|急救包 担架 救护车|出车 急救 转运|在最紧的时刻带来稳|警报灯 果断|稳稳接住你|Steady Catch You
+radiologist|影像技师|Radiologic Technologist|medicine|CT机 防护服 片子|扫描 成像 标注|用清晰画面帮医生看透|机器嗡鸣 冷静|看得更清楚|See It Clearer
+lab_tech|检验技师|Lab Technician|medicine|试管 显微镜 试剂|采样 检测 报告|用精准数字守护健康|玻璃反光 专注|数字里的安心|Numbers Of Ease
+optometrist|验光师|Optometrist|medicine|验光仪 镜片箱 视力表|验光 配镜 调试|把模糊世界重新对焦|镜片反光 明亮|对焦新世界|Focus New World
+nutritionist|营养师|Nutritionist|medicine|食谱 秤 营养表|评估 配餐 指导|用科学把身体养得更亮|蔬果色 清爽|吃出好气色|Eat The Glow
+psychologist|心理咨询师|Counselor|medicine|沙发 笔记本 安静房间|倾听 引导 陪伴|给心里留一扇透气的窗|安静 暖光|心里的透气窗|Window For The Heart
+teacher|教师|Teacher|education|黑板 粉笔 课本|讲解 启发 批改|点亮一间又一间教室|粉笔灰 朗朗书声|点亮一间教室|Light Up A Classroom
+kindergarten|幼师|Kindergarten Teacher|education|积木 画笔 故事书|陪伴 游戏 启蒙|把最初的好奇小心呵护|彩纸 笑声|小小好奇开|Little Curiosity Bloom
+tutor|家教|Tutor|education|习题本 台灯 白板|讲解 练习 鼓励|陪你把难题一点点拆开|台灯暖光 专注|台灯下的闯关|Lamp Light Level Up
+professor|大学教授|Professor|education|讲台 课件 论文|授课 研究 指导|把知识的边界再往前推|图书馆 思考|把边界推远点|Push The Edge Farther
+coach_sports|体育教练|Sports Coach|education|哨子 战术板 训练场|示范 激励 纠错|把汗水炼成更强的自己|汗味 哨声|汗水炼成光|Sweat Into Light
+music_teacher|音乐老师|Music Teacher|education|钢琴 谱架 节拍器|范唱 纠正 合奏|把耳朵和心一起打开|琴声 节拍|把心打开听|Open Heart To Listen
+art_teacher|美术老师|Art Teacher|education|调色盘 画架 颜料|示范 点评 创作|鼓励每一种颜色都勇敢|颜料香 彩色|颜色都勇敢|Colors Be Brave
+driving_instructor|驾校教练|Driving Instructor|education|副驾 后视镜 训练车|指导 提醒 陪练|把方向盘稳稳交到你手|引擎声 城市路|方向盘交接|Hand Over The Wheel
+librarian|图书管理员|Librarian|education|书车 索书号 借还台|上架 推荐 整理|让每个故事找到读者|纸墨香 安静|故事找到你|Story Finds You
+principal|校长|School Principal|education|办公室 扩音器 校徽|统筹 鼓舞 守护|为一整所学校撑起晴空|铃声 操场|撑起一片晴|Hold Up Clear Skies
+carpenter|木匠|Carpenter|trades|锯子 刨子 木工尺|锯切 刨平 榫卯|把木头变成可依靠的家|木香 刨花|木头里的家|Home Inside Wood
+electrician|电工|Electrician|trades|螺丝刀 电笔 电线|接线 检修 排障|让每一盏灯都按时亮起|火花 稳当|灯准时亮起|Lights On Time
+plumber|水管工|Plumber|trades|扳手 管子 密封胶|疏通 安装 维修|让水流重新欢快起来|水声 金属|水流再欢快|Water Flows Glad
+welder|焊工|Welder|trades|焊枪 面罩 钢材|焊接 打磨 固定|用火花把钢铁连成一体|火花飞溅 金属热|火花连成钢|Sparks Into Steel
+mason|泥瓦工|Mason|trades|瓦刀 灰浆 砖|砌墙 抹灰 找平|一砖一瓦盖起遮风的家|灰浆 砖纹|一砖一瓦家|Brick By Brick Home
+painter_house|油漆工|House Painter|trades|滚筒 刷子 梯子|刷漆 打磨 收边|给旧墙换上新衣裳|油漆香 色彩|旧墙换新衣|Walls Wear New Clothes
+roofer|屋顶工|Roofer|trades|瓦片 安全带 钉枪|铺瓦 防水 检修|在高处替家挡风雨|风 高度|高处挡风雨|High Above The Rain
+tiler|瓷砖工|Tiler|trades|切割机 水平尺 瓷砖|铺贴 勾缝 找平|把地面铺成平整的舞台|瓷砖亮 水平|地面像舞台|Floor Like A Stage
+locksmith|锁匠|Locksmith|trades|钥匙坯 开锁工具 钻|配钥匙 开锁 换锁|把安全感重新交到你手|金属轻响 钥匙|钥匙交回你|Keys Back To You
+glazier|玻璃工|Glazier|trades|玻璃吸盘 割刀 密封胶|裁切 安装 密封|让阳光重新走进房间|玻璃反光 明亮|阳光请进门|Sunshine Come In
+hvac|暖通技师|HVAC Technician|trades|制冷剂 压力表 空调外机|安装 调试 维修|让屋里四季都刚刚好|凉风 嗡嗡|四季刚刚好|Seasons Just Right
+mechanic|汽修技师|Auto Mechanic|trades|扳手 举升机 诊断仪|检修 换件 调试|把抛锚变成重新上路|机油 引擎轰鸣|重新上路吧|Back On The Road
+bike_mechanic|自行车修理工|Bike Mechanic|trades|扳手 打气筒 链条油|调闸 换胎 上油|让两个轮子重新轻快|链条声 风|两轮再轻快|Two Wheels Light Again
+furniture_maker|家具木工|Furniture Maker|trades|木工机床 砂纸 油漆|开料 组装 打磨|把日常坐卧做成舒服|木纹 触感|坐卧都舒服|Sit Soft Live Soft
+upholsterer|软包师傅|Upholsterer|trades|缝纫机 海绵 面料|裁布 钉面 填充|给旧沙发第二次温柔|布料触感 针线|旧沙发新温柔|Sofa Second Softness
+shoemaker|鞋匠|Shoemaker|trades|鞋楦 针线 鞋钉|缝补 换底 打磨|让每双鞋继续走下去|皮革香 敲打|鞋底再出发|Soles Set Out Again
+tailor|裁缝|Tailor|trades|缝纫机 软尺 剪刀|量体 裁剪 缝合|把合身做成自信|布料 针脚|合身就是自信|Fit Is Confidence
+seamstress|缝纫工|Seamstress|trades|缝纫机 线卷 布料|车缝 锁边 熨烫|一针一线缝进用心|机声 线香|一针一线光|Stitch By Stitch Glow
+embroiderer|绣娘|Embroiderer|trades|绣花针 绷架 彩线|刺绣 配色 收针|把花开绣进布上|彩线 细密|花开在布上|Flowers On Cloth
+blacksmith|铁匠|Blacksmith|trades|铁砧 锤子 炉火|锻打 淬火 成型|把硬铁锤成有用的形|炉火 叮当|锤出有用形|Hammer A Useful Shape
+potter|陶艺师|Potter|arts|转盘 陶土 窑|拉坯 修坯 烧制|把泥土变成可盛的美|陶土湿 窑火|泥土盛起美|Clay Holds Beauty
+jeweler|珠宝匠|Jeweler|trades|放大镜 焊枪 宝石钳|镶嵌 打磨 设计|把细小心意做成闪光|金属光泽 精细|细小心意闪|Tiny Wish Sparkle
+watchmaker|钟表匠|Watchmaker|trades|镊子 放大镜 齿轮|组装 校准 保养|把时间装进精确的心|滴答 精密|精确的心跳|Precise Heartbeat
+printer|印刷工|Printer|manufacturing|印刷机 油墨 纸卷|调色 开机 质检|把文字和色彩铺到纸上|油墨香 纸张|纸上铺色彩|Color On The Page
+factory_worker|工厂工人|Factory Worker|manufacturing|流水线 工装 安全帽|装配 巡检 协作|用双手把零件变成成品|机器节奏 整齐|双手变成品|Hands Make Finished
+cnc_operator|数控操作工|CNC Operator|manufacturing|数控机床 刀具 图纸|编程 装夹 加工|用毫米级精准雕刻未来|金属屑 冷静|毫米里雕刻|Carve In Millimeters
+assembler|装配工|Assembler|manufacturing|螺丝枪 零件盒 工位|组装 拧紧 测试|把散落的零件拼成完整|咔哒声 专注|拼成完整|Piece It Whole
+qa_inspector|质检员|QA Inspector|manufacturing|卡尺 检验表 放大镜|测量 抽检 记录|不放过每一个细节|灯光 专注眼|细节不放过|No Detail Missed
+packer|包装工|Packer|manufacturing|胶带枪 纸箱 标签|装箱 封箱 贴标|把完好无损送到远方|纸箱 胶带声|完好到远方|Safe To Far Away
+textile_worker|纺织工|Textile Worker|manufacturing|织机 纱线 梭|纺纱 织布 整理|把纤维织成温暖的布|织机声 纱线|纤维织成暖|Fibers Weave Warm
+dyer|印染工|Dyer|manufacturing|染缸 色卡 烘干|调色 浸染 固色|给布料穿上漂亮颜色|色泽 水汽|布料穿上色|Fabric Wears Color
+steelworker|炼钢工人|Steelworker|manufacturing|高炉 钢水 防护服|冶炼 浇铸 轧制|把矿石炼成城市的脊梁|炉火 热浪|炼成脊梁|Forge The Backbone
+toolmaker|模具工|Toolmaker|manufacturing|铣床 磨床 量具|开模 精修 试模|把想法压进精确的模|金属冷光 精密|想法进精确|Idea Into Precision
+injection_molder|注塑工|Injection Molder|manufacturing|注塑机 模具 原料|注塑 脱模 修边|把颗粒变成可用的形|热塑香 节奏|颗粒变有用|Pellets Turn Useful
+electronics_tech|电子装配工|Electronics Assembler|manufacturing|烙铁 电路板 元件|贴片 焊接 测试|让小小芯片开始工作|焊锡香 细密|芯片醒过来|Chip Wakes Up

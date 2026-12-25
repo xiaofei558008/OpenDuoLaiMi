@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-12-12 Asia/Shanghai",
+  "n": 1000,
+  "unique_ids": 1000,
+  "unique_titles": 1000,
+  "unique_lyrics": 1000,
+  "unique_lyric_fps": 1000,
+  "title_collisions_vs_existing": [],
+  "gloomy_ids": [],
+  "banned_template_phrases": 0,
+  "lang_by_singer": {
+    "alex": {
+      "en": 200
+    },
+    "kelly": {
+      "en": 200
+    },
+    "leo": {
+      "zh": 200
+    },
+    "mandy": {
+      "zh": 200
+    },
+    "summer": {
+      "zh": 200
+    }
+  },
+  "theme_verified": 631,
+  "theme_unverified": 369,
+  "theme_distinct": 625,
+  "sample_titles_by_singer": {
+    "alex": [
+      "Road Trip Magic",
+      "Friday Move",
+      "Paper Lantern Glow",
+      "Backyard Glow",
+      "Pages & Rain"
+    ],
+    "kelly": [
+      "Morning Glow",
+      "Starlight Tent",
+      "Buttercream Days",
+      "Sunshine Starts Now",
+      "Sunday Simmer"
+    ],
+    "leo": [
+      "沙滩阳光",
+      "晨市光",
+      "夕阳野餐",
+      "单车环游",
+      "街头节奏"
+    ],
+    "mandy": [
+      "夜市甜蜜",
+      "滑起来",
+      "青柠滑板车",
+      "雪地狂欢",
+      "山顶第一道光"
+    ],
+    "summer": [
+      "惊喜派对",
+      "公路风",
+      "踢完球就笑",
+      "糖果旋转",
+      "烟火桥"
+    ]
+  },
+  "spotcheck_file": "progress_lyrics/spotcheck_v3.json",
+  "zh_titles_with_latin": 0
+}

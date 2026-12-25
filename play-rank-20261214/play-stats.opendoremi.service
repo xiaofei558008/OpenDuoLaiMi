@@ -1,0 +1,20 @@
+[Unit]
+Description=OpenDoremi play-stats (writes songs/stats.json)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+Environment=PLAY_STATS_HOST=127.0.0.1
+Environment=PLAY_STATS_PORT=18091
+Environment=PLAY_STATS_PATH=/var/www/music-data/songs/stats.json
+ExecStart=/usr/bin/python3 /opt/play-stats/play_stats_server.py
+Restart=always
+RestartSec=2
+MemoryMax=64M
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,164 @@
+{
+  "spot_n": 30,
+  "spot_ids": [
+    "alex_467",
+    "alex_588",
+    "alex_502",
+    "alex_594",
+    "alex_512",
+    "alex_522",
+    "kelly_477",
+    "kelly_495",
+    "kelly_553",
+    "kelly_564",
+    "kelly_529",
+    "kelly_493",
+    "leo_523",
+    "leo_476",
+    "leo_455",
+    "leo_560",
+    "leo_596",
+    "leo_462",
+    "mandy_503",
+    "mandy_588",
+    "mandy_495",
+    "mandy_456",
+    "mandy_532",
+    "mandy_447",
+    "summer_466",
+    "summer_557",
+    "summer_544",
+    "summer_529",
+    "summer_499",
+    "summer_436"
+  ],
+  "spot_titles": [
+    "Sunday Scoops",
+    "Ferry Wind Days",
+    "Coastline Crew",
+    "Fridge Glow Run",
+    "Balloon Parade Tonight",
+    "Friday Groove Now",
+    "Picnic on the Rooftop",
+    "Lantern Glow Days",
+    "Golden Chase",
+    "Road Trip Ready Tonight",
+    "Roll the Dice Run",
+    "Morning Stretch Glow",
+    "屋顶晚风派对",
+    "蹦跳乐园",
+    "蹦蹦跳",
+    "朝海的火车",
+    "蹦跳乐园时光",
+    "浪花派对时光",
+    "滑行欢歌",
+    "屋顶电影院时光",
+    "广场上的小厨房",
+    "河上阳光",
+    "游园进行曲",
+    "天台电影夜",
+    "桥上花火",
+    "雪人派对时光",
+    "下班踢球去小站",
+    "金色滤镜",
+    "泡泡里的夏天",
+    "第一道光"
+  ],
+  "template_hits_spot": [
+    [
+      "alex_594",
+      [
+        "alive_repeat"
+      ]
+    ]
+  ],
+  "gloomy_spot": [],
+  "lang_bad_spot": [],
+  "unique_titles": 1000,
+  "unique_lyrics": 1000,
+  "title_collisions_vs_existing": [],
+  "gloomy_full_count": 0,
+  "gloomy_full_ids": [],
+  "banned_phrase_full": 0,
+  "unique_first_chorus_lines": 969,
+  "top_chorus_dupes": [
+    [
+      "心跳跟着节奏跳",
+      9
+    ],
+    [
+      "心跳跟着鼓点跳",
+      4
+    ],
+    [
+      "心跳跟着节奏晃",
+      4
+    ],
+    [
+      "朋友们围成一圈",
+      3
+    ],
+    [
+      "心跳跟着节奏轻轻晃",
+      3
+    ],
+    [
+      "空气里都是甜甜的味道",
+      3
+    ],
+    [
+      "String lights swinging in the breeze",
+      2
+    ],
+    [
+      "风吹乱头发也没关系",
+      2
+    ],
+    [
+      "Lines of code start to dance",
+      2
+    ],
+    [
+      "Flour on your cheek, sauce on my nose",
+      2
+    ],
+    [
+      "心跳跟着节奏动",
+      2
+    ],
+    [
+      "手里提着两杯冰奶茶",
+      2
+    ],
+    [
+      "风吹过来好温柔",
+      2
+    ],
+    [
+      "心跳跟着低音鼓",
+      2
+    ],
+    [
+      "屏幕亮起熟悉旋律",
+      2
+    ]
+  ],
+  "possible_autosuffix_titles": 364,
+  "lang_by_singer": {
+    "alex": {
+      "en": 200
+    },
+    "kelly": {
+      "en": 200
+    },
+    "leo": {
+      "zh": 200
+    },
+    "mandy": {
+      "zh": 200
+    },
+    "summer": {
+      "zh": 200
+    }
+  }
+}

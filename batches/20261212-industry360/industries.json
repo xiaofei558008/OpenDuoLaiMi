@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "alex_601",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "农民",
+    "industry_en": "Farmer",
+    "category": "agriculture",
+    "title": "Golden Row Morning",
+    "key": "farmer"
+  },
+  {
+    "id": "alex_602",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "陶艺师",
+    "industry_en": "Potter",
+    "category": "arts",
+    "title": "Clay Rising Kindly",
+    "key": "potter"
+  },
+  {
+    "id": "alex_603",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "化妆师",
+    "industry_en": "Makeup Artist",
+    "category": "beauty",
+    "title": "Lashes Lift The Mood",
+    "key": "makeup_artist"
+  },
+  {
+    "id": "alex_604",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "人力资源",
+    "industry_en": "HR Specialist",
+    "category": "business",
+    "title": "First Day Softening",
+    "key": "hr"
+  },
+  {
+    "id": "alex_605",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "教师",
+    "industry_en": "Teacher",
+    "category": "education",
+    "title": "Chalk Dust Glow",
+    "key": "teacher"
+  },
+  {
+    "id": "alex_606",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "新能源工程师",
+    "industry_en": "Renewable Energy Engineer",
+    "category": "energy",
+    "title": "Renewable Rhythm",
+    "key": "renewable"
+  },
+  {
+    "id": "alex_607",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "土木工程师",
+    "industry_en": "Civil Engineer",
+    "category": "engineering",
+    "title": "Civil In Color",
+    "key": "engineer_civil"
+  },
+  {
+    "id": "alex_608",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "时装设计师",
+    "industry_en": "Fashion Designer",
+    "category": "fashion",
+    "title": "Fashion Designer Morning",
+    "key": "fashion_designer"
+  },
+  {
+    "id": "alex_609",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "银行柜员",
+    "industry_en": "Bank Teller",
+    "category": "finance",
+    "title": "Neat Trust Stacks",
+    "key": "bank_teller"
+  },
+  {
+    "id": "alex_610",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "烘焙师",
+    "industry_en": "Baker",
+    "category": "food",
+    "title": "Warm Loaf Sunrise",
+    "key": "baker"
+  },
+  {
+    "id": "alex_611",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "酒店前台",
+    "industry_en": "Hotel Receptionist",
+    "category": "hospitality",
+    "title": "Welcome Drink Sun",
+    "key": "hotel_receptionist"
+  },
+  {
+    "id": "alex_612",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "仓库管理员",
+    "industry_en": "Warehouse Keeper",
+    "category": "logistics",
+    "title": "Aisles Of Morning Light",
+    "key": "warehouse"
+  },
+  {
+    "id": "alex_613",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "印刷工",
+    "industry_en": "Printer",
+    "category": "manufacturing",
+    "title": "Bright Printer Day",
+    "key": "printer"
+  },
+  {
+    "id": "alex_614",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "兽医",
+    "industry_en": "Veterinarian",
+    "category": "medicine",
+    "title": "Tails Tapping Thanks",
+    "key": "veterinarian"
+  },
+  {
+    "id": "alex_615",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "消防员",
+    "industry_en": "Firefighter",
+    "category": "public",
+    "title": "Through The Heat",
+    "key": "firefighter"
+  },
+  {
+    "id": "alex_616",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "店员",
+    "industry_en": "Retail Clerk",
+    "category": "retail",
+    "title": "Sunny Retail Hours",
+    "key": "retail_clerk"
+  },
+  {
+    "id": "alex_617",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "气象预报员",
+    "industry_en": "Meteorologist",
+    "category": "science",
+    "title": "Umbrella High Five",
+    "key": "meteorologist"
+  },
+  {
+    "id": "alex_618",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "客服专员",
+    "industry_en": "Call Center Agent",
+    "category": "service",
+    "title": "Password Tastes Like Freedom",
+    "key": "call_center"
+  },
+  {
+    "id": "alex_619",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "运动员",
+    "industry_en": "Athlete",
+    "category": "sports",
+    "title": "Athlete On Purpose",
+    "key": "athlete"
+  },
+  {
+    "id": "alex_620",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "软件工程师",
+    "industry_en": "Software Engineer",
+    "category": "tech",
+    "title": "Green Lights Tonight",
+    "key": "software_engineer"
+  },
+  {
+    "id": "alex_621",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "木匠",
+    "industry_en": "Carpenter",
+    "category": "trades",
+    "title": "Pine And New Rooms",
+    "key": "carpenter"
+  },
+  {
+    "id": "alex_622",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "卡车司机",
+    "industry_en": "Truck Driver",
+    "category": "transport",
+    "title": "Highway Dawn Mirror",
+    "key": "truck_driver"
+  },
+  {
+    "id": "alex_623",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "稻农",
+    "industry_en": "Rice Farmer",
+    "category": "agriculture",
+    "title": "Rice On Purpose",
+    "key": "rice_farmer"
+  },
+  {
+    "id": "alex_624",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "摄影师",
+    "industry_en": "Photographer",
+    "category": "arts",
+    "title": "Golden Hour Truth",
+    "key": "photographer"
+  },
+  {
+    "id": "alex_625",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "发型师",
+    "industry_en": "Hairstylist",
+    "category": "beauty",
+    "title": "Standing Taller Leaving",
+    "key": "hairstylist"
+  },
+  {
+    "id": "alex_626",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "招聘专员",
+    "industry_en": "Recruiter",
+    "category": "business",
+    "title": "Recruiter Rhythm",
+    "key": "recruiter"
+  },
+  {
+    "id": "alex_627",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "幼师",
+    "industry_en": "Kindergarten Teacher",
+    "category": "education",
+    "title": "Glitter Survives",
+    "key": "kindergarten"
+  },
+  {
+    "id": "alex_628",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "电力调度员",
+    "industry_en": "Power Grid Dispatcher",
+    "category": "energy",
+    "title": "The Power Glow",
+    "key": "power_grid"
+  },
+  {
+    "id": "alex_629",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "建筑师",
+    "industry_en": "Architect",
+    "category": "engineering",
+    "title": "Light As Material",
+    "key": "architect"
+  },
+  {
+    "id": "alex_630",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "模特",
+    "industry_en": "Model",
+    "category": "fashion",
+    "title": "Sunny Model Hours",
+    "key": "model"
+  },
+  {
+    "id": "alex_631",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "会计",
+    "industry_en": "Accountant",
+    "category": "finance",
+    "title": "Month-End Finish Line",
+    "key": "accountant"
+  },
+  {
+    "id": "alex_632",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "咖啡师",
+    "industry_en": "Barista",
+    "category": "food",
+    "title": "First Cup Bright",
+    "key": "barista"
+  },
+  {
+    "id": "alex_633",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "客房服务员",
+    "industry_en": "Housekeeper",
+    "category": "hospitality",
+    "title": "Housekeeper Morning",
+    "key": "housekeeper"
+  },
+  {
+    "id": "alex_634",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "快递员",
+    "industry_en": "Courier",
+    "category": "logistics",
+    "title": "Doorbell Thank You",
+    "key": "courier"
+  },
+  {
+    "id": "alex_635",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "工厂工人",
+    "industry_en": "Factory Worker",
+    "category": "manufacturing",
+    "title": "Sunny Factory Hours",
+    "key": "factory_worker"
+  },
+  {
+    "id": "alex_636",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "护士",
+    "industry_en": "Nurse",
+    "category": "medicine",
+    "title": "Soft Steps Soft Light",
+    "key": "nurse"
+  },
+  {
+    "id": "alex_637",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "警察",
+    "industry_en": "Police Officer",
+    "category": "public",
+    "title": "Bright Police Day",
+    "key": "police"
+  },
+  {
+    "id": "alex_638",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "收银员",
+    "industry_en": "Cashier",
+    "category": "retail",
+    "title": "Cashier On Purpose",
+    "key": "cashier"
+  },
+  {
+    "id": "alex_639",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "天文学家",
+    "industry_en": "Astronomer",
+    "category": "science",
+    "title": "The Astronomer Glow",
+    "key": "astronomer"
+  },
+  {
+    "id": "alex_640",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "技术支持专员",
+    "industry_en": "Help Desk Agent",
+    "category": "service",
+    "title": "Help Desk Agent Morning",
+    "key": "helpdesk"
+  },
+  {
+    "id": "alex_641",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "健身教练",
+    "industry_en": "Fitness Trainer",
+    "category": "sports",
+    "title": "Fitness Trainer Morning",
+    "key": "fitness_trainer"
+  },
+  {
+    "id": "alex_642",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "前端开发",
+    "industry_en": "Frontend Developer",
+    "category": "tech",
+    "title": "Happy Frontend Light",
+    "key": "frontend_dev"
+  },
+  {
+    "id": "alex_643",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "电工",
+    "industry_en": "Electrician",
+    "category": "trades",
+    "title": "First Lamp On",
+    "key": "electrician"
+  },
+  {
+    "id": "alex_644",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "公交司机",
+    "industry_en": "Bus Driver",
+    "category": "transport",
+    "title": "Route In The Muscle",
+    "key": "bus_driver"
+  },
+  {
+    "id": "alex_645",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "果农",
+    "industry_en": "Orchardist",
+    "category": "agriculture",
+    "title": "Orchardist In Color",
+    "key": "orchardist"
+  },
+  {
+    "id": "alex_646",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "摄像师",
+    "industry_en": "Videographer",
+    "category": "arts",
+    "title": "Videographer Morning",
+    "key": "videographer"
+  },
+  {
+    "id": "alex_647",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "美甲师",
+    "industry_en": "Nail Technician",
+    "category": "beauty",
+    "title": "Tiny Florals On Pinky",
+    "key": "nail_tech"
+  },
+  {
+    "id": "alex_648",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "市场专员",
+    "industry_en": "Marketer",
+    "category": "business",
+    "title": "Marketer In Color",
+    "key": "marketer"
+  },
+  {
+    "id": "alex_649",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "家教",
+    "industry_en": "Tutor",
+    "category": "education",
+    "title": "Happy Tutor Light",
+    "key": "tutor"
+  },
+  {
+    "id": "alex_650",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "光伏安装工",
+    "industry_en": "Solar Installer",
+    "category": "energy",
+    "title": "Panels Drinking Noon",
+    "key": "solar_tech"
+  },
+  {
+    "id": "alex_651",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "结构工程师",
+    "industry_en": "Structural Engineer",
+    "category": "engineering",
+    "title": "Sunny Structural Hours",
+    "key": "structural"
+  },
+  {
+    "id": "alex_652",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "造型师",
+    "industry_en": "Stylist",
+    "category": "fashion",
+    "title": "Bright Stylist Day",
+    "key": "stylist"
+  },
+  {
+    "id": "alex_653",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "审计师",
+    "industry_en": "Auditor",
+    "category": "finance",
+    "title": "Auditor Morning",
+    "key": "auditor"
+  },
+  {
+    "id": "alex_654",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "厨师",
+    "industry_en": "Chef",
+    "category": "food",
+    "title": "Ticket Window Pride",
+    "key": "chef"
+  },
+  {
+    "id": "alex_655",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "礼宾",
+    "industry_en": "Concierge",
+    "category": "hospitality",
+    "title": "Concierge On Purpose",
+    "key": "concierge"
+  },
+  {
+    "id": "alex_656",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "外卖骑手",
+    "industry_en": "Delivery Rider",
+    "category": "logistics",
+    "title": "Soup Still Steaming",
+    "key": "delivery"
+  },
+  {
+    "id": "alex_657",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "数控操作工",
+    "industry_en": "CNC Operator",
+    "category": "manufacturing",
+    "title": "Chips Like Silver Ribbon",
+    "key": "cnc_operator"
+  },
+  {
+    "id": "alex_658",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "医生",
+    "industry_en": "Doctor",
+    "category": "medicine",
+    "title": "Listening For Hope",
+    "key": "doctor"
+  },
+  {
+    "id": "alex_659",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "急救医护",
+    "industry_en": "Paramedic",
+    "category": "public",
+    "title": "Vitals Climbing Back",
+    "key": "paramedic"
+  },
+  {
+    "id": "alex_660",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "店主",
+    "industry_en": "Shop Owner",
+    "category": "retail",
+    "title": "Bright Shop Day",
+    "key": "shop_owner"
+  },
+  {
+    "id": "alex_661",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "生物学家",
+    "industry_en": "Biologist",
+    "category": "science",
+    "title": "Bright Biologist Day",
+    "key": "biologist"
+  },
+  {
+    "id": "alex_662",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "前台接待",
+    "industry_en": "Office Receptionist",
+    "category": "service",
+    "title": "Bright Office Day",
+    "key": "receptionist_office"
+  },
+  {
+    "id": "alex_663",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "瑜伽教练",
+    "industry_en": "Yoga Instructor",
+    "category": "sports",
+    "title": "Breath Braids The Room",
+    "key": "yoga_instructor"
+  },
+  {
+    "id": "alex_664",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "后端开发",
+    "industry_en": "Backend Developer",
+    "category": "tech",
+    "title": "Happy Backend Light",
+    "key": "backend_dev"
+  },
+  {
+    "id": "alex_665",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "水管工",
+    "industry_en": "Plumber",
+    "category": "trades",
+    "title": "Water Learns Manners",
+    "key": "plumber"
+  },
+  {
+    "id": "alex_666",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "出租车司机",
+    "industry_en": "Taxi Driver",
+    "category": "transport",
+    "title": "Sunny Taxi Hours",
+    "key": "taxi_driver"
+  },
+  {
+    "id": "alex_667",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "养蜂人",
+    "industry_en": "Beekeeper",
+    "category": "agriculture",
+    "title": "Jars Of Summer",
+    "key": "beekeeper"
+  },
+  {
+    "id": "alex_668",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "剪辑师",
+    "industry_en": "Film Editor",
+    "category": "arts",
+    "title": "Happy Film Light",
+    "key": "film_editor"
+  },
+  {
+    "id": "alex_669",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "美容师",
+    "industry_en": "Esthetician",
+    "category": "beauty",
+    "title": "Sunny Esthetician Hours",
+    "key": "esthetician"
+  },
+  {
+    "id": "alex_670",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "销售",
+    "industry_en": "Salesperson",
+    "category": "business",
+    "title": "Salesperson Morning",
+    "key": "sales"
+  },
+  {
+    "id": "alex_671",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "大学教授",
+    "industry_en": "Professor",
+    "category": "education",
+    "title": "Professor In Color",
+    "key": "professor"
+  },
+  {
+    "id": "alex_672",
+    "singer": "alex",
+    "language": "en",
+    "industry_zh": "风电运维",
+    "industry_en": "Wind Turbine Tech",
+    "category": "energy",
+    "title": "Nacelle View",
+    "key": "wind_tech"
+  },
+  {
+    "id": "kelly_601",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "测量员",
+    "industry_en": "Surveyor",
+    "category": "engineering",
+    "title": "Measuring Sunshine",
+    "key": "surveyor"
+  },
+  {
+    "id": "kelly_602",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "理财顾问",
+    "industry_en": "Financial Advisor",
+    "category": "finance",
+    "title": "Bright Financial Day",
+    "key": "financial_advisor"
+  },
+  {
+    "id": "kelly_603",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "面点师",
+    "industry_en": "Pastry Chef",
+    "category": "food",
+    "title": "Pastry Chef Morning",
+    "key": "pastry_chef"
+  },
+  {
+    "id": "kelly_604",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "导游",
+    "industry_en": "Tour Guide",
+    "category": "hospitality",
+    "title": "History In Comfortable Shoes",
+    "key": "tour_guide"
+  },
+  {
+    "id": "kelly_605",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "调度员",
+    "industry_en": "Dispatcher",
+    "category": "logistics",
+    "title": "Dispatcher On Purpose",
+    "key": "dispatcher"
+  },
+  {
+    "id": "kelly_606",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "装配工",
+    "industry_en": "Assembler",
+    "category": "manufacturing",
+    "title": "Happy Assembler Light",
+    "key": "assembler"
+  },
+  {
+    "id": "kelly_607",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "药师",
+    "industry_en": "Pharmacist",
+    "category": "medicine",
+    "title": "Pills Like Tidy Planets",
+    "key": "pharmacist"
+  },
+  {
+    "id": "kelly_608",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "军人",
+    "industry_en": "Soldier",
+    "category": "public",
+    "title": "The Soldier Glow",
+    "key": "soldier"
+  },
+  {
+    "id": "kelly_609",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "超市理货员",
+    "industry_en": "Supermarket Stock Clerk",
+    "category": "retail",
+    "title": "Supermarket In Color",
+    "key": "supermarket"
+  },
+  {
+    "id": "kelly_610",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "化学家",
+    "industry_en": "Chemist",
+    "category": "science",
+    "title": "Chemist Rhythm",
+    "key": "chemist"
+  },
+  {
+    "id": "kelly_611",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "保洁员",
+    "industry_en": "Cleaner",
+    "category": "service",
+    "title": "The Cleaner Glow",
+    "key": "cleaner"
+  },
+  {
+    "id": "kelly_612",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "游泳教练",
+    "industry_en": "Swim Coach",
+    "category": "sports",
+    "title": "Swim Rhythm",
+    "key": "swim_coach"
+  },
+  {
+    "id": "kelly_613",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "数据分析师",
+    "industry_en": "Data Analyst",
+    "category": "tech",
+    "title": "Trendline Learning Manners",
+    "key": "data_analyst"
+  },
+  {
+    "id": "kelly_614",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "焊工",
+    "industry_en": "Welder",
+    "category": "trades",
+    "title": "Beads Neat As Handwriting",
+    "key": "welder"
+  },
+  {
+    "id": "kelly_615",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "列车长",
+    "industry_en": "Train Conductor",
+    "category": "transport",
+    "title": "Happy Train Light",
+    "key": "train_conductor"
+  },
+  {
+    "id": "kelly_616",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "渔民",
+    "industry_en": "Fisher",
+    "category": "agriculture",
+    "title": "Sunny Fisher Hours",
+    "key": "fisher"
+  },
+  {
+    "id": "kelly_617",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "动画师",
+    "industry_en": "Animator",
+    "category": "arts",
+    "title": "Blink Sells The Soul",
+    "key": "animator"
+  },
+  {
+    "id": "kelly_618",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "理发师",
+    "industry_en": "Barber",
+    "category": "beauty",
+    "title": "Bay Rum Morning",
+    "key": "barber"
+  },
+  {
+    "id": "kelly_619",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "公关专员",
+    "industry_en": "PR Specialist",
+    "category": "business",
+    "title": "The PR Glow",
+    "key": "pr"
+  },
+  {
+    "id": "kelly_620",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "体育教练",
+    "industry_en": "Sports Coach",
+    "category": "education",
+    "title": "Timeout Rewrites Courage",
+    "key": "coach_sports"
+  },
+  {
+    "id": "kelly_621",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "石油工人",
+    "industry_en": "Oil Worker",
+    "category": "energy",
+    "title": "Oil Rhythm",
+    "key": "oil_worker"
+  },
+  {
+    "id": "kelly_622",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "室内设计师",
+    "industry_en": "Interior Designer",
+    "category": "engineering",
+    "title": "Bright Interior Day",
+    "key": "interior_designer"
+  },
+  {
+    "id": "kelly_623",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "保险顾问",
+    "industry_en": "Insurance Agent",
+    "category": "finance",
+    "title": "Storm Plan Ready",
+    "key": "insurance_agent"
+  },
+  {
+    "id": "kelly_624",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "肉铺师傅",
+    "industry_en": "Butcher",
+    "category": "food",
+    "title": "Butcher Rhythm",
+    "key": "butcher"
+  },
+  {
+    "id": "kelly_625",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "旅行顾问",
+    "industry_en": "Travel Agent",
+    "category": "hospitality",
+    "title": "Bright Travel Day",
+    "key": "travel_agent"
+  },
+  {
+    "id": "kelly_626",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "物流规划师",
+    "industry_en": "Logistics Planner",
+    "category": "logistics",
+    "title": "Logistics Planner Morning",
+    "key": "logistics_planner"
+  },
+  {
+    "id": "kelly_627",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "质检员",
+    "industry_en": "QA Inspector",
+    "category": "manufacturing",
+    "title": "QA Inspector Morning",
+    "key": "qa_inspector"
+  },
+  {
+    "id": "kelly_628",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "牙医",
+    "industry_en": "Dentist",
+    "category": "medicine",
+    "title": "Mint And Comeback Smiles",
+    "key": "dentist"
+  },
+  {
+    "id": "kelly_629",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "海巡队员",
+    "industry_en": "Coast Guard",
+    "category": "public",
+    "title": "Bright Coast Day",
+    "key": "coast_guard"
+  },
+  {
+    "id": "kelly_630",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "眼镜配制",
+    "industry_en": "Optician",
+    "category": "retail",
+    "title": "Optician On Purpose",
+    "key": "optician"
+  },
+  {
+    "id": "kelly_631",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "物理学家",
+    "industry_en": "Physicist",
+    "category": "science",
+    "title": "Physicist Morning",
+    "key": "physicist"
+  },
+  {
+    "id": "kelly_632",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "擦窗工",
+    "industry_en": "Window Cleaner",
+    "category": "service",
+    "title": "Sunny Window Hours",
+    "key": "window_cleaner"
+  },
+  {
+    "id": "kelly_633",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "裁判",
+    "industry_en": "Referee",
+    "category": "sports",
+    "title": "Happy Referee Light",
+    "key": "referee"
+  },
+  {
+    "id": "kelly_634",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "数据科学家",
+    "industry_en": "Data Scientist",
+    "category": "tech",
+    "title": "Data On Purpose",
+    "key": "data_scientist"
+  },
+  {
+    "id": "kelly_635",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "泥瓦工",
+    "industry_en": "Mason",
+    "category": "trades",
+    "title": "Wall Rising Plumb",
+    "key": "mason"
+  },
+  {
+    "id": "kelly_636",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "飞行员",
+    "industry_en": "Pilot",
+    "category": "transport",
+    "title": "Above The Weather",
+    "key": "pilot"
+  },
+  {
+    "id": "kelly_637",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "牧民",
+    "industry_en": "Herder",
+    "category": "agriculture",
+    "title": "The Herder Glow",
+    "key": "herder"
+  },
+  {
+    "id": "kelly_638",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "插画师",
+    "industry_en": "Illustrator",
+    "category": "arts",
+    "title": "Illustrator Rhythm",
+    "key": "illustrator"
+  },
+  {
+    "id": "kelly_639",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "管理咨询顾问",
+    "industry_en": "Management Consultant",
+    "category": "business",
+    "title": "Management In Color",
+    "key": "consultant"
+  },
+  {
+    "id": "kelly_640",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "音乐老师",
+    "industry_en": "Music Teacher",
+    "category": "education",
+    "title": "Bright Music Day",
+    "key": "music_teacher"
+  },
+  {
+    "id": "kelly_641",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "矿工",
+    "industry_en": "Miner",
+    "category": "energy",
+    "title": "Miner In Color",
+    "key": "miner"
+  },
+  {
+    "id": "kelly_642",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "景观设计师",
+    "industry_en": "Landscape Architect",
+    "category": "engineering",
+    "title": "Sunny Landscape Hours",
+    "key": "landscape_architect"
+  },
+  {
+    "id": "kelly_643",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "精算师",
+    "industry_en": "Actuary",
+    "category": "finance",
+    "title": "Sunny Actuary Hours",
+    "key": "actuary"
+  },
+  {
+    "id": "kelly_644",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "鱼贩",
+    "industry_en": "Fishmonger",
+    "category": "food",
+    "title": "The Fishmonger Glow",
+    "key": "fishmonger"
+  },
+  {
+    "id": "kelly_645",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "服务员",
+    "industry_en": "Waiter",
+    "category": "hospitality",
+    "title": "Bright Waiter Day",
+    "key": "waiter"
+  },
+  {
+    "id": "kelly_646",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "港口工人",
+    "industry_en": "Port Worker",
+    "category": "logistics",
+    "title": "Happy Port Light",
+    "key": "port_worker"
+  },
+  {
+    "id": "kelly_647",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "包装工",
+    "industry_en": "Packer",
+    "category": "manufacturing",
+    "title": "Happy Packer Light",
+    "key": "packer"
+  },
+  {
+    "id": "kelly_648",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "理疗师",
+    "industry_en": "Physiotherapist",
+    "category": "medicine",
+    "title": "Stairs Ordinary Again",
+    "key": "physio"
+  },
+  {
+    "id": "kelly_649",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "海关关员",
+    "industry_en": "Customs Officer",
+    "category": "public",
+    "title": "Stamps Snap Like Applause",
+    "key": "customs"
+  },
+  {
+    "id": "kelly_650",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "地质学家",
+    "industry_en": "Geologist",
+    "category": "science",
+    "title": "Geologist Rhythm",
+    "key": "geologist"
+  },
+  {
+    "id": "kelly_651",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "灭虫员",
+    "industry_en": "Pest Control Operator",
+    "category": "service",
+    "title": "Pest Rhythm",
+    "key": "pest_exterminator"
+  },
+  {
+    "id": "kelly_652",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "电竞选手",
+    "industry_en": "Esports Player",
+    "category": "sports",
+    "title": "Clean Ace Lights Chat",
+    "key": "esports"
+  },
+  {
+    "id": "kelly_653",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "机器学习工程师",
+    "industry_en": "ML Engineer",
+    "category": "tech",
+    "title": "ML Rhythm",
+    "key": "ml_engineer"
+  },
+  {
+    "id": "kelly_654",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "油漆工",
+    "industry_en": "House Painter",
+    "category": "trades",
+    "title": "Happy House Light",
+    "key": "painter_house"
+  },
+  {
+    "id": "kelly_655",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "空乘",
+    "industry_en": "Flight Attendant",
+    "category": "transport",
+    "title": "Cabin Full Of Care",
+    "key": "flight_attendant"
+  },
+  {
+    "id": "kelly_656",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "奶农",
+    "industry_en": "Dairy Farmer",
+    "category": "agriculture",
+    "title": "Dairy Rhythm",
+    "key": "dairy_farmer"
+  },
+  {
+    "id": "kelly_657",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "平面设计师",
+    "industry_en": "Graphic Designer",
+    "category": "arts",
+    "title": "Happy Graphic Light",
+    "key": "graphic_designer"
+  },
+  {
+    "id": "kelly_658",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "翻译",
+    "industry_en": "Translator",
+    "category": "business",
+    "title": "The Translator Glow",
+    "key": "translator"
+  },
+  {
+    "id": "kelly_659",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "美术老师",
+    "industry_en": "Art Teacher",
+    "category": "education",
+    "title": "The Art Glow",
+    "key": "art_teacher"
+  },
+  {
+    "id": "kelly_660",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "自来水工人",
+    "industry_en": "Water Utility Worker",
+    "category": "energy",
+    "title": "Bright Water Day",
+    "key": "water_worker"
+  },
+  {
+    "id": "kelly_661",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "电气工程师",
+    "industry_en": "Electrical Engineer",
+    "category": "engineering",
+    "title": "Sunny Electrical Hours",
+    "key": "electrical_eng"
+  },
+  {
+    "id": "kelly_662",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "交易员",
+    "industry_en": "Trader",
+    "category": "finance",
+    "title": "The Trader Glow",
+    "key": "trader"
+  },
+  {
+    "id": "kelly_663",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "水果摊主",
+    "industry_en": "Fruit Vendor",
+    "category": "food",
+    "title": "Fruit On Purpose",
+    "key": "fruit_vendor"
+  },
+  {
+    "id": "kelly_664",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "调酒师",
+    "industry_en": "Bartender",
+    "category": "hospitality",
+    "title": "Bartender On Purpose",
+    "key": "bartender"
+  },
+  {
+    "id": "kelly_665",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "邮递员",
+    "industry_en": "Postal Carrier",
+    "category": "logistics",
+    "title": "The Postal Glow",
+    "key": "postman"
+  },
+  {
+    "id": "kelly_666",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "纺织工",
+    "industry_en": "Textile Worker",
+    "category": "manufacturing",
+    "title": "Textile Worker Morning",
+    "key": "textile_worker"
+  },
+  {
+    "id": "kelly_667",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "助产士",
+    "industry_en": "Midwife",
+    "category": "medicine",
+    "title": "First Cry Rewrites Air",
+    "key": "midwife"
+  },
+  {
+    "id": "kelly_668",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "交警",
+    "industry_en": "Traffic Police",
+    "category": "public",
+    "title": "The Traffic Glow",
+    "key": "traffic_police"
+  },
+  {
+    "id": "kelly_669",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "考古学家",
+    "industry_en": "Archaeologist",
+    "category": "science",
+    "title": "Archaeologist Rhythm",
+    "key": "archaeologist"
+  },
+  {
+    "id": "kelly_670",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "万能修理工",
+    "industry_en": "Handyman",
+    "category": "service",
+    "title": "Handyman Morning",
+    "key": "handyman"
+  },
+  {
+    "id": "kelly_671",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "攀岩教练",
+    "industry_en": "Climbing Coach",
+    "category": "sports",
+    "title": "Happy Climbing Light",
+    "key": "climber"
+  },
+  {
+    "id": "kelly_672",
+    "singer": "kelly",
+    "language": "en",
+    "industry_zh": "运维工程师",
+    "industry_en": "DevOps Engineer",
+    "category": "tech",
+    "title": "Sunny DevOps Hours",
+    "key": "devops"
+  },
+  {
+    "id": "leo_601",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "屋顶工",
+    "industry_en": "Roofer",
+    "category": "trades",
+    "title": "屋脊上的晴天",
+    "key": "roofer"
+  },
+  {
+    "id": "leo_602",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "船长",
+    "industry_en": "Ship Captain",
+    "category": "transport",
+    "title": "穿越到港湾",
+    "key": "ship_captain"
+  },
+  {
+    "id": "leo_603",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "花艺师",
+    "industry_en": "Florist",
+    "category": "agriculture",
+    "title": "花桶在聊天",
+    "key": "florist"
+  },
+  {
+    "id": "leo_604",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "音乐人",
+    "industry_en": "Musician",
+    "category": "arts",
+    "title": "副歌落进胸口",
+    "key": "musician"
+  },
+  {
+    "id": "leo_605",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "口译员",
+    "industry_en": "Interpreter",
+    "category": "business",
+    "title": "语言顺畅谈",
+    "key": "interpreter"
+  },
+  {
+    "id": "leo_606",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "驾校教练",
+    "industry_en": "Driving Instructor",
+    "category": "education",
+    "title": "方向盘交接",
+    "key": "driving_instructor"
+  },
+  {
+    "id": "leo_607",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "燃气检修工",
+    "industry_en": "Gas Technician",
+    "category": "energy",
+    "title": "阀门旁的安心",
+    "key": "gas_tech"
+  },
+  {
+    "id": "leo_608",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "机械工程师",
+    "industry_en": "Mechanical Engineer",
+    "category": "engineering",
+    "title": "运动成可靠",
+    "key": "mechanical_eng"
+  },
+  {
+    "id": "leo_609",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "房产经纪人",
+    "industry_en": "Real Estate Agent",
+    "category": "finance",
+    "title": "钥匙在阳光里交接",
+    "key": "real_estate"
+  },
+  {
+    "id": "leo_610",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "小吃摊主",
+    "industry_en": "Street Food Vendor",
+    "category": "food",
+    "title": "街头热乎味",
+    "key": "street_food"
+  },
+  {
+    "id": "leo_611",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "酒店经理",
+    "industry_en": "Hotel Manager",
+    "category": "hospitality",
+    "title": "酒店暖运行",
+    "key": "hotel_manager"
+  },
+  {
+    "id": "leo_612",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "分拣员",
+    "industry_en": "Mail Sorter",
+    "category": "logistics",
+    "title": "信件找对路",
+    "key": "mail_sorter"
+  },
+  {
+    "id": "leo_613",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "印染工",
+    "industry_en": "Dyer",
+    "category": "manufacturing",
+    "title": "布料穿上色",
+    "key": "dyer"
+  },
+  {
+    "id": "leo_614",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "急救员",
+    "industry_en": "EMT",
+    "category": "medicine",
+    "title": "稳稳接住你",
+    "key": "emt"
+  },
+  {
+    "id": "leo_615",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "社区工作者",
+    "industry_en": "Community Worker",
+    "category": "public",
+    "title": "邻里事办妥",
+    "key": "community_worker"
+  },
+  {
+    "id": "leo_616",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "生态学家",
+    "industry_en": "Ecologist",
+    "category": "science",
+    "title": "守护那平衡",
+    "key": "ecologist"
+  },
+  {
+    "id": "leo_617",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "搬家工人",
+    "industry_en": "Mover",
+    "category": "service",
+    "title": "新地址学会说话",
+    "key": "mover"
+  },
+  {
+    "id": "leo_618",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "武术教练",
+    "industry_en": "Martial Arts Coach",
+    "category": "sports",
+    "title": "力与礼合一",
+    "key": "martial_arts"
+  },
+  {
+    "id": "leo_619",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "测试工程师",
+    "industry_en": "QA Engineer",
+    "category": "tech",
+    "title": "问题先拦住",
+    "key": "qa_software"
+  },
+  {
+    "id": "leo_620",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "瓷砖工",
+    "industry_en": "Tiler",
+    "category": "trades",
+    "title": "瓷砖上的日光",
+    "key": "tiler"
+  },
+  {
+    "id": "leo_621",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "水手",
+    "industry_en": "Sailor",
+    "category": "transport",
+    "title": "港灯练习欢迎",
+    "key": "sailor"
+  },
+  {
+    "id": "leo_622",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "园丁",
+    "industry_en": "Gardener",
+    "category": "agriculture",
+    "title": "绿意慢慢长",
+    "key": "gardener"
+  },
+  {
+    "id": "leo_623",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "歌手",
+    "industry_en": "Singer",
+    "category": "arts",
+    "title": "唱进心里去",
+    "key": "singer_job"
+  },
+  {
+    "id": "leo_624",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "行政秘书",
+    "industry_en": "Secretary",
+    "category": "business",
+    "title": "日子有序转",
+    "key": "secretary"
+  },
+  {
+    "id": "leo_625",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "图书管理员",
+    "industry_en": "Librarian",
+    "category": "education",
+    "title": "书页间的亮",
+    "key": "librarian"
+  },
+  {
+    "id": "leo_626",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "核电运维",
+    "industry_en": "Nuclear Plant Tech",
+    "category": "energy",
+    "title": "严谨守能量",
+    "key": "nuclear_tech"
+  },
+  {
+    "id": "leo_627",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "化工工程师",
+    "industry_en": "Chemical Engineer",
+    "category": "engineering",
+    "title": "反应成安全",
+    "key": "chemical_eng"
+  },
+  {
+    "id": "leo_628",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "冰激凌师",
+    "industry_en": "Ice Cream Maker",
+    "category": "food",
+    "title": "一勺夏天",
+    "key": "icecream"
+  },
+  {
+    "id": "leo_629",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "SPA理疗师",
+    "industry_en": "Spa Therapist",
+    "category": "hospitality",
+    "title": "疲惫揉成轻",
+    "key": "spa_therapist"
+  },
+  {
+    "id": "leo_630",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "炼钢工人",
+    "industry_en": "Steelworker",
+    "category": "manufacturing",
+    "title": "炼成脊梁",
+    "key": "steelworker"
+  },
+  {
+    "id": "leo_631",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "影像技师",
+    "industry_en": "Radiologic Technologist",
+    "category": "medicine",
+    "title": "阴影被轻轻叫出名字",
+    "key": "radiologist"
+  },
+  {
+    "id": "leo_632",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "社工",
+    "industry_en": "Social Worker",
+    "category": "public",
+    "title": "再多一个办法",
+    "key": "social_worker"
+  },
+  {
+    "id": "leo_633",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "海洋学家",
+    "industry_en": "Oceanographer",
+    "category": "science",
+    "title": "听懂大海语",
+    "key": "oceanographer"
+  },
+  {
+    "id": "leo_634",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "家电维修",
+    "industry_en": "Appliance Repair Tech",
+    "category": "service",
+    "title": "家电再乖乖",
+    "key": "appliance_repair"
+  },
+  {
+    "id": "leo_635",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "滑雪教练",
+    "industry_en": "Ski Instructor",
+    "category": "sports",
+    "title": "雪上画弧线",
+    "key": "ski_instructor"
+  },
+  {
+    "id": "leo_636",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "产品经理",
+    "industry_en": "Product Manager",
+    "category": "tech",
+    "title": "发布清单全绿",
+    "key": "product_manager"
+  },
+  {
+    "id": "leo_637",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "锁匠",
+    "industry_en": "Locksmith",
+    "category": "trades",
+    "title": "钥匙交回你",
+    "key": "locksmith"
+  },
+  {
+    "id": "leo_638",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "地铁司机",
+    "industry_en": "Subway Driver",
+    "category": "transport",
+    "title": "隧道灯一串",
+    "key": "subway_driver"
+  },
+  {
+    "id": "leo_639",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "树艺师",
+    "industry_en": "Arborist",
+    "category": "agriculture",
+    "title": "树冠里的风",
+    "key": "arborist"
+  },
+  {
+    "id": "leo_640",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "舞蹈演员",
+    "industry_en": "Dancer",
+    "category": "arts",
+    "title": "身体画流动",
+    "key": "dancer"
+  },
+  {
+    "id": "leo_641",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "行政专员",
+    "industry_en": "Office Admin",
+    "category": "business",
+    "title": "琐事打理妥",
+    "key": "office_admin"
+  },
+  {
+    "id": "leo_642",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "校长",
+    "industry_en": "School Principal",
+    "category": "education",
+    "title": "撑起一片晴",
+    "key": "principal"
+  },
+  {
+    "id": "leo_643",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "环境工程师",
+    "industry_en": "Environmental Engineer",
+    "category": "engineering",
+    "title": "水离开时更清",
+    "key": "env_eng"
+  },
+  {
+    "id": "leo_644",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "巧克力师",
+    "industry_en": "Chocolatier",
+    "category": "food",
+    "title": "可可小心意",
+    "key": "chocolatier"
+  },
+  {
+    "id": "leo_645",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "模具工",
+    "industry_en": "Toolmaker",
+    "category": "manufacturing",
+    "title": "想法进精确",
+    "key": "toolmaker"
+  },
+  {
+    "id": "leo_646",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "检验技师",
+    "industry_en": "Lab Technician",
+    "category": "medicine",
+    "title": "数字里的安心",
+    "key": "lab_tech"
+  },
+  {
+    "id": "leo_647",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "公务员",
+    "industry_en": "Civil Servant",
+    "category": "public",
+    "title": "真的能办事的窗口",
+    "key": "civil_servant"
+  },
+  {
+    "id": "leo_648",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "植物学家",
+    "industry_en": "Botanist",
+    "category": "science",
+    "title": "叶子有名字",
+    "key": "botanist"
+  },
+  {
+    "id": "leo_649",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "手机维修",
+    "industry_en": "Phone Repair Tech",
+    "category": "service",
+    "title": "碎屏再能亮",
+    "key": "phone_repair"
+  },
+  {
+    "id": "leo_650",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "高尔夫教练",
+    "industry_en": "Golf Coach",
+    "category": "sports",
+    "title": "挥杆练得准",
+    "key": "golf_coach"
+  },
+  {
+    "id": "leo_651",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "用户体验设计师",
+    "industry_en": "UX Designer",
+    "category": "tech",
+    "title": "少点三次就好",
+    "key": "ux_designer"
+  },
+  {
+    "id": "leo_652",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "玻璃工",
+    "industry_en": "Glazier",
+    "category": "trades",
+    "title": "阳光请进门",
+    "key": "glazier"
+  },
+  {
+    "id": "leo_653",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "机场地勤",
+    "industry_en": "Airport Ground Crew",
+    "category": "transport",
+    "title": "平安起又落",
+    "key": "airport_ground"
+  },
+  {
+    "id": "leo_654",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "酿酒农",
+    "industry_en": "Winemaker",
+    "category": "agriculture",
+    "title": "阳光装进瓶",
+    "key": "winemaker"
+  },
+  {
+    "id": "leo_655",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "演员",
+    "industry_en": "Actor",
+    "category": "arts",
+    "title": "追光里的灰尘",
+    "key": "actor"
+  },
+  {
+    "id": "leo_656",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "项目经理",
+    "industry_en": "Project Manager",
+    "category": "business",
+    "title": "推到完成去",
+    "key": "project_manager"
+  },
+  {
+    "id": "leo_657",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "档案管理员",
+    "industry_en": "Archivist",
+    "category": "education",
+    "title": "记忆安放久",
+    "key": "archivist"
+  },
+  {
+    "id": "leo_658",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "茶艺师",
+    "industry_en": "Tea Master",
+    "category": "food",
+    "title": "一盏清欢",
+    "key": "tea_master"
+  },
+  {
+    "id": "leo_659",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "注塑工",
+    "industry_en": "Injection Molder",
+    "category": "manufacturing",
+    "title": "颗粒变有用",
+    "key": "injection_molder"
+  },
+  {
+    "id": "leo_660",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "验光师",
+    "industry_en": "Optometrist",
+    "category": "medicine",
+    "title": "世界找回边缘",
+    "key": "optometrist"
+  },
+  {
+    "id": "leo_661",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "法官",
+    "industry_en": "Judge",
+    "category": "public",
+    "title": "公正不靠表演",
+    "key": "judge"
+  },
+  {
+    "id": "leo_662",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "动物学家",
+    "industry_en": "Zoologist",
+    "category": "science",
+    "title": "动物世界规",
+    "key": "zoologist"
+  },
+  {
+    "id": "leo_663",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "相机维修",
+    "industry_en": "Camera Repair Tech",
+    "category": "service",
+    "title": "快门再抓瞬",
+    "key": "camera_repair"
+  },
+  {
+    "id": "leo_664",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "界面设计师",
+    "industry_en": "UI Designer",
+    "category": "tech",
+    "title": "按钮想被按下",
+    "key": "ui_designer"
+  },
+  {
+    "id": "leo_665",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "暖通技师",
+    "industry_en": "HVAC Technician",
+    "category": "trades",
+    "title": "四季刚刚好",
+    "key": "hvac"
+  },
+  {
+    "id": "leo_666",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "温室管理员",
+    "industry_en": "Greenhouse Keeper",
+    "category": "agriculture",
+    "title": "四季都新鲜",
+    "key": "greenhouse"
+  },
+  {
+    "id": "leo_667",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "导演",
+    "industry_en": "Director",
+    "category": "arts",
+    "title": "拧成一部戏",
+    "key": "director"
+  },
+  {
+    "id": "leo_668",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "创业者",
+    "industry_en": "Entrepreneur",
+    "category": "business",
+    "title": "点子变可走",
+    "key": "entrepreneur"
+  },
+  {
+    "id": "leo_669",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "哲学教师",
+    "industry_en": "Philosophy Teacher",
+    "category": "education",
+    "title": "问题想更深",
+    "key": "philosopher"
+  },
+  {
+    "id": "leo_670",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "侍酒师",
+    "industry_en": "Sommelier",
+    "category": "food",
+    "title": "杯中小旅行",
+    "key": "sommelier"
+  },
+  {
+    "id": "leo_671",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "电子装配工",
+    "industry_en": "Electronics Assembler",
+    "category": "manufacturing",
+    "title": "芯片醒过来",
+    "key": "electronics_tech"
+  },
+  {
+    "id": "leo_672",
+    "singer": "leo",
+    "language": "zh",
+    "industry_zh": "营养师",
+    "industry_en": "Nutritionist",
+    "category": "medicine",
+    "title": "吃出好气色",
+    "key": "nutritionist"
+  },
+  {
+    "id": "mandy_601",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "律师",
+    "industry_en": "Lawyer",
+    "category": "public",
+    "title": "条文里的暖光",
+    "key": "lawyer"
+  },
+  {
+    "id": "mandy_602",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "制图员",
+    "industry_en": "Cartographer",
+    "category": "science",
+    "title": "世界画成图",
+    "key": "cartographer"
+  },
+  {
+    "id": "mandy_603",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "修表师傅",
+    "industry_en": "Watch Repairer",
+    "category": "service",
+    "title": "时间准准走",
+    "key": "watch_repair"
+  },
+  {
+    "id": "mandy_604",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "网络安全工程师",
+    "industry_en": "Cybersecurity Engineer",
+    "category": "tech",
+    "title": "数字守门人",
+    "key": "cybersecurity"
+  },
+  {
+    "id": "mandy_605",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "汽修技师",
+    "industry_en": "Auto Mechanic",
+    "category": "trades",
+    "title": "引擎找回老歌",
+    "key": "mechanic"
+  },
+  {
+    "id": "mandy_606",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "育种员",
+    "industry_en": "Seed Breeder",
+    "category": "agriculture",
+    "title": "更好种子交",
+    "key": "seed_tech"
+  },
+  {
+    "id": "mandy_607",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "编剧",
+    "industry_en": "Screenwriter",
+    "category": "arts",
+    "title": "故事有心跳",
+    "key": "screenwriter"
+  },
+  {
+    "id": "mandy_608",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "自由职业者",
+    "industry_en": "Freelancer",
+    "category": "business",
+    "title": "灵活成品牌",
+    "key": "freelancer"
+  },
+  {
+    "id": "mandy_609",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "特殊教育老师",
+    "industry_en": "Special Ed Teacher",
+    "category": "education",
+    "title": "合身的方法",
+    "key": "special_ed"
+  },
+  {
+    "id": "mandy_610",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "酿酒师",
+    "industry_en": "Brewer",
+    "category": "food",
+    "title": "气泡里的耐心",
+    "key": "brewer"
+  },
+  {
+    "id": "mandy_611",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "心理咨询师",
+    "industry_en": "Counselor",
+    "category": "medicine",
+    "title": "沉默也在帮忙",
+    "key": "psychologist"
+  },
+  {
+    "id": "mandy_612",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "公证员",
+    "industry_en": "Notary",
+    "category": "public",
+    "title": "约定有凭据",
+    "key": "notary"
+  },
+  {
+    "id": "mandy_613",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "统计师",
+    "industry_en": "Statistician",
+    "category": "science",
+    "title": "数字讲现实",
+    "key": "statistician"
+  },
+  {
+    "id": "mandy_614",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "配钥匙",
+    "industry_en": "Key Cutter",
+    "category": "service",
+    "title": "新钥开旧烦",
+    "key": "key_cutter"
+  },
+  {
+    "id": "mandy_615",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "网络管理员",
+    "industry_en": "Network Administrator",
+    "category": "tech",
+    "title": "连接不断线",
+    "key": "network_admin"
+  },
+  {
+    "id": "mandy_616",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "自行车修理工",
+    "industry_en": "Bike Mechanic",
+    "category": "trades",
+    "title": "两轮再轻快",
+    "key": "bike_mechanic"
+  },
+  {
+    "id": "mandy_617",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "灌溉技师",
+    "industry_en": "Irrigation Tech",
+    "category": "agriculture",
+    "title": "垄地喝够水",
+    "key": "irrigation"
+  },
+  {
+    "id": "mandy_618",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "诗人",
+    "industry_en": "Poet",
+    "category": "arts",
+    "title": "日常炼成句",
+    "key": "poet"
+  },
+  {
+    "id": "mandy_619",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "可持续发展专员",
+    "industry_en": "Sustainability Officer",
+    "category": "business",
+    "title": "绿色写决策",
+    "key": "sustainability"
+  },
+  {
+    "id": "mandy_620",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "盲文制作",
+    "industry_en": "Braille Transcriber",
+    "category": "education",
+    "title": "文字可触摸",
+    "key": "braille"
+  },
+  {
+    "id": "mandy_621",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "菜市场摊主",
+    "industry_en": "Market Stall Owner",
+    "category": "food",
+    "title": "鲜送到手里",
+    "key": "farmer_market"
+  },
+  {
+    "id": "mandy_622",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "言语治疗师",
+    "industry_en": "Speech Therapist",
+    "category": "medicine",
+    "title": "声音变清晰",
+    "key": "speech_therapist"
+  },
+  {
+    "id": "mandy_623",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "城市规划师",
+    "industry_en": "Urban Planner",
+    "category": "public",
+    "title": "城市未来路",
+    "key": "urban_planner"
+  },
+  {
+    "id": "mandy_624",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "经济学家",
+    "industry_en": "Economist",
+    "category": "science",
+    "title": "看清成本益",
+    "key": "economist"
+  },
+  {
+    "id": "mandy_625",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "干洗店员",
+    "industry_en": "Dry Cleaner",
+    "category": "service",
+    "title": "衣服整整齐",
+    "key": "dry_cleaner"
+  },
+  {
+    "id": "mandy_626",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "系统管理员",
+    "industry_en": "System Administrator",
+    "category": "tech",
+    "title": "地基打得牢",
+    "key": "sysadmin"
+  },
+  {
+    "id": "mandy_627",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "家具木工",
+    "industry_en": "Furniture Maker",
+    "category": "trades",
+    "title": "坐卧都舒服",
+    "key": "furniture_maker"
+  },
+  {
+    "id": "mandy_628",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "植保员",
+    "industry_en": "Pest Control Tech",
+    "category": "agriculture",
+    "title": "庄稼少侵扰",
+    "key": "pest_control"
+  },
+  {
+    "id": "mandy_629",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "小说家",
+    "industry_en": "Novelist",
+    "category": "arts",
+    "title": "造一座可读城",
+    "key": "novelist"
+  },
+  {
+    "id": "mandy_630",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "循环经济专员",
+    "industry_en": "Circular Economy Specialist",
+    "category": "business",
+    "title": "废料也在发光",
+    "key": "circular_economy"
+  },
+  {
+    "id": "mandy_631",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "书法老师",
+    "industry_en": "Calligraphy Teacher",
+    "category": "education",
+    "title": "字写得端正",
+    "key": "calligraphy_teacher"
+  },
+  {
+    "id": "mandy_632",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "拉面师傅",
+    "industry_en": "Noodle Maker",
+    "category": "food",
+    "title": "热汤暖整街",
+    "key": "noodle_maker"
+  },
+  {
+    "id": "mandy_633",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "作业治疗师",
+    "industry_en": "Occupational Therapist",
+    "category": "medicine",
+    "title": "日常再顺手",
+    "key": "occupational_therapist"
+  },
+  {
+    "id": "mandy_634",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "环卫工人",
+    "industry_en": "Sanitation Worker",
+    "category": "public",
+    "title": "黎明前的干净",
+    "key": "sanitation"
+  },
+  {
+    "id": "mandy_635",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "历史学家",
+    "industry_en": "Historian",
+    "category": "science",
+    "title": "日记打开街名",
+    "key": "historian"
+  },
+  {
+    "id": "mandy_636",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "洗衣工",
+    "industry_en": "Laundry Worker",
+    "category": "service",
+    "title": "干净回日常",
+    "key": "laundry"
+  },
+  {
+    "id": "mandy_637",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "游戏开发",
+    "industry_en": "Game Developer",
+    "category": "tech",
+    "title": "快乐可游玩",
+    "key": "game_dev"
+  },
+  {
+    "id": "mandy_638",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "软包师傅",
+    "industry_en": "Upholsterer",
+    "category": "trades",
+    "title": "旧沙发新温柔",
+    "key": "upholsterer"
+  },
+  {
+    "id": "mandy_639",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "水产养殖员",
+    "industry_en": "Aquaculture Farmer",
+    "category": "agriculture",
+    "title": "水面养成丰",
+    "key": "aquaculture"
+  },
+  {
+    "id": "mandy_640",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "记者",
+    "industry_en": "Journalist",
+    "category": "arts",
+    "title": "给公众一扇窗",
+    "key": "journalist"
+  },
+  {
+    "id": "mandy_641",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "棋类教练",
+    "industry_en": "Chess Coach",
+    "category": "education",
+    "title": "思考成布局",
+    "key": "chess_coach"
+  },
+  {
+    "id": "mandy_642",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "饺子师傅",
+    "industry_en": "Dumpling Maker",
+    "category": "food",
+    "title": "团圆捏进褶",
+    "key": "dumpling"
+  },
+  {
+    "id": "mandy_643",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "临床营养师",
+    "industry_en": "Clinical Dietitian",
+    "category": "medicine",
+    "title": "盘子涂上目标色",
+    "key": "dietitian"
+  },
+  {
+    "id": "mandy_644",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "垃圾分类员",
+    "industry_en": "Waste Sorter",
+    "category": "public",
+    "title": "废弃变再用",
+    "key": "waste_sorter"
+  },
+  {
+    "id": "mandy_645",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "语言学家",
+    "industry_en": "Linguist",
+    "category": "science",
+    "title": "词语把门打开",
+    "key": "linguist"
+  },
+  {
+    "id": "mandy_646",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "熨烫工",
+    "industry_en": "Ironer",
+    "category": "service",
+    "title": "褶皱抚平了",
+    "key": "ironer"
+  },
+  {
+    "id": "mandy_647",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "移动应用开发",
+    "industry_en": "App Developer",
+    "category": "tech",
+    "title": "便利进口袋",
+    "key": "app_dev"
+  },
+  {
+    "id": "mandy_648",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "鞋匠",
+    "industry_en": "Shoemaker",
+    "category": "trades",
+    "title": "鞋底去新里程",
+    "key": "shoemaker"
+  },
+  {
+    "id": "mandy_649",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "食用菌栽培",
+    "industry_en": "Mushroom Grower",
+    "category": "agriculture",
+    "title": "暗处培鲜香",
+    "key": "mushroom"
+  },
+  {
+    "id": "mandy_650",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "新闻主播",
+    "industry_en": "News Anchor",
+    "category": "arts",
+    "title": "稳稳告诉你",
+    "key": "news_anchor"
+  },
+  {
+    "id": "mandy_651",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "辩论教练",
+    "industry_en": "Debate Coach",
+    "category": "education",
+    "title": "观点说清楚",
+    "key": "debate_coach"
+  },
+  {
+    "id": "mandy_652",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "烧烤师傅",
+    "industry_en": "BBQ Chef",
+    "category": "food",
+    "title": "烟火成欢聚",
+    "key": "bbq_chef"
+  },
+  {
+    "id": "mandy_653",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "公卫人员",
+    "industry_en": "Public Health Worker",
+    "category": "medicine",
+    "title": "健康防线筑",
+    "key": "public_health"
+  },
+  {
+    "id": "mandy_654",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "公园管理员",
+    "industry_en": "Park Ranger",
+    "category": "public",
+    "title": "绿意好好处",
+    "key": "park_ranger"
+  },
+  {
+    "id": "mandy_655",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "人类学家",
+    "industry_en": "Anthropologist",
+    "category": "science",
+    "title": "走近那日常",
+    "key": "anthropologist"
+  },
+  {
+    "id": "mandy_656",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "擦鞋匠",
+    "industry_en": "Shoe Shiner",
+    "category": "service",
+    "title": "旧鞋再有神",
+    "key": "shoe_shine"
+  },
+  {
+    "id": "mandy_657",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "云计算工程师",
+    "industry_en": "Cloud Engineer",
+    "category": "tech",
+    "title": "算力像水电",
+    "key": "cloud_engineer"
+  },
+  {
+    "id": "mandy_658",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "裁缝",
+    "industry_en": "Tailor",
+    "category": "trades",
+    "title": "合身就是自信",
+    "key": "tailor"
+  },
+  {
+    "id": "mandy_659",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "花卉批发",
+    "industry_en": "Flower Wholesaler",
+    "category": "agriculture",
+    "title": "花市清晨到",
+    "key": "florist_wholesale"
+  },
+  {
+    "id": "mandy_660",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "电台主持",
+    "industry_en": "Radio Host",
+    "category": "arts",
+    "title": "电波陪一段",
+    "key": "radio_host"
+  },
+  {
+    "id": "mandy_661",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "科学老师",
+    "industry_en": "Science Teacher",
+    "category": "education",
+    "title": "好奇变动手",
+    "key": "science_teacher"
+  },
+  {
+    "id": "mandy_662",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "寿司师傅",
+    "industry_en": "Sushi Chef",
+    "category": "food",
+    "title": "鲜握成一口",
+    "key": "sushi_chef"
+  },
+  {
+    "id": "mandy_663",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "流行病学家",
+    "industry_en": "Epidemiologist",
+    "category": "medicine",
+    "title": "看清传播路",
+    "key": "epidemiologist"
+  },
+  {
+    "id": "mandy_664",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "救生员",
+    "industry_en": "Lifeguard",
+    "category": "public",
+    "title": "泳道线在晃",
+    "key": "lifeguard"
+  },
+  {
+    "id": "mandy_665",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "社会学家",
+    "industry_en": "Sociologist",
+    "category": "science",
+    "title": "看见结构人",
+    "key": "sociologist"
+  },
+  {
+    "id": "mandy_666",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "修伞师傅",
+    "industry_en": "Umbrella Repairer",
+    "category": "service",
+    "title": "伞再挡一次",
+    "key": "umbrella_repair"
+  },
+  {
+    "id": "mandy_667",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "数据库管理员",
+    "industry_en": "Database Administrator",
+    "category": "tech",
+    "title": "数据放妥妥",
+    "key": "dbadmin"
+  },
+  {
+    "id": "mandy_668",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "缝纫工",
+    "industry_en": "Seamstress",
+    "category": "trades",
+    "title": "蒸汽抚平皱",
+    "key": "seamstress"
+  },
+  {
+    "id": "mandy_669",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "绿化工人",
+    "industry_en": "Landscaper",
+    "category": "agriculture",
+    "title": "马路旁补绿",
+    "key": "landscape_worker"
+  },
+  {
+    "id": "mandy_670",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "播客主播",
+    "industry_en": "Podcast Host",
+    "category": "arts",
+    "title": "波形像天际线",
+    "key": "podcast_host"
+  },
+  {
+    "id": "mandy_671",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "数学老师",
+    "industry_en": "Math Teacher",
+    "category": "education",
+    "title": "抽象变通途",
+    "key": "math_teacher"
+  },
+  {
+    "id": "mandy_672",
+    "singer": "mandy",
+    "language": "zh",
+    "industry_zh": "披萨师傅",
+    "industry_en": "Pizza Maker",
+    "category": "food",
+    "title": "圆形快乐来",
+    "key": "pizza_maker"
+  },
+  {
+    "id": "summer_601",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "遗传咨询师",
+    "industry_en": "Genetic Counselor",
+    "category": "medicine",
+    "title": "读懂基因信",
+    "key": "geneticist"
+  },
+  {
+    "id": "summer_602",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "保安",
+    "industry_en": "Security Guard",
+    "category": "public",
+    "title": "收工清单的平静",
+    "key": "security_guard"
+  },
+  {
+    "id": "summer_603",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "轮椅技师",
+    "industry_en": "Wheelchair Tech",
+    "category": "service",
+    "title": "辅助更合身",
+    "key": "wheelchair_tech"
+  },
+  {
+    "id": "summer_604",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "IT支持",
+    "industry_en": "IT Support",
+    "category": "tech",
+    "title": "卡顿变畅通",
+    "key": "it_support"
+  },
+  {
+    "id": "summer_605",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "绣娘",
+    "industry_en": "Embroiderer",
+    "category": "trades",
+    "title": "布上开出花",
+    "key": "embroiderer"
+  },
+  {
+    "id": "summer_606",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "植树员",
+    "industry_en": "Tree Planter",
+    "category": "agriculture",
+    "title": "种下明阴凉",
+    "key": "tree_planter"
+  },
+  {
+    "id": "summer_607",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "内容创作者",
+    "industry_en": "Content Creator",
+    "category": "arts",
+    "title": "灵感分给你",
+    "key": "influencer"
+  },
+  {
+    "id": "summer_608",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "语文老师",
+    "industry_en": "Language Teacher",
+    "category": "education",
+    "title": "语言美打开",
+    "key": "language_teacher"
+  },
+  {
+    "id": "summer_609",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "裱花师",
+    "industry_en": "Cake Decorator",
+    "category": "food",
+    "title": "祝福写奶油",
+    "key": "cake_decorator"
+  },
+  {
+    "id": "summer_610",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "外科医生",
+    "industry_en": "Surgeon",
+    "category": "medicine",
+    "title": "精密里守护",
+    "key": "surgeon"
+  },
+  {
+    "id": "summer_611",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "志愿者",
+    "industry_en": "Volunteer",
+    "category": "public",
+    "title": "爱心变可见",
+    "key": "volunteer"
+  },
+  {
+    "id": "summer_612",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "手语翻译",
+    "industry_en": "Sign Language Interpreter",
+    "category": "service",
+    "title": "无声也顺畅",
+    "key": "sign_lang"
+  },
+  {
+    "id": "summer_613",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "人工智能研究员",
+    "industry_en": "AI Researcher",
+    "category": "tech",
+    "title": "机器更懂人",
+    "key": "ai_researcher"
+  },
+  {
+    "id": "summer_614",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "铁匠",
+    "industry_en": "Blacksmith",
+    "category": "trades",
+    "title": "火花像小星星",
+    "key": "blacksmith"
+  },
+  {
+    "id": "summer_615",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "玩具设计师",
+    "industry_en": "Toy Designer",
+    "category": "arts",
+    "title": "快乐成手形",
+    "key": "toy_maker"
+  },
+  {
+    "id": "summer_616",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "英语老师",
+    "industry_en": "English Teacher",
+    "category": "education",
+    "title": "开口变自信",
+    "key": "english_teacher"
+  },
+  {
+    "id": "summer_617",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "果汁吧调配",
+    "industry_en": "Juice Bar Maker",
+    "category": "food",
+    "title": "鲜榨唤醒力",
+    "key": "juice_bar"
+  },
+  {
+    "id": "summer_618",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "麻醉医生",
+    "industry_en": "Anesthesiologist",
+    "category": "medicine",
+    "title": "疼痛安静下",
+    "key": "anesthetist"
+  },
+  {
+    "id": "summer_619",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "公益机构职员",
+    "industry_en": "NGO Worker",
+    "category": "public",
+    "title": "善意可持续",
+    "key": "ngo_worker"
+  },
+  {
+    "id": "summer_620",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "无人机飞手",
+    "industry_en": "Drone Pilot",
+    "category": "tech",
+    "title": "空中看得清",
+    "key": "drone_pilot"
+  },
+  {
+    "id": "summer_621",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "珠宝匠",
+    "industry_en": "Jeweler",
+    "category": "trades",
+    "title": "细小心意闪",
+    "key": "jeweler"
+  },
+  {
+    "id": "summer_622",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "游戏策划",
+    "industry_en": "Game Designer",
+    "category": "arts",
+    "title": "好玩成关卡",
+    "key": "game_designer"
+  },
+  {
+    "id": "summer_623",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "历史老师",
+    "industry_en": "History Teacher",
+    "category": "education",
+    "title": "过去连今天",
+    "key": "history_teacher"
+  },
+  {
+    "id": "summer_624",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "儿科医生",
+    "industry_en": "Pediatrician",
+    "category": "medicine",
+    "title": "不安化成笑",
+    "key": "pediatrician"
+  },
+  {
+    "id": "summer_625",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "红十字会工作人员",
+    "industry_en": "Red Cross Worker",
+    "category": "public",
+    "title": "需要处出现",
+    "key": "red_cross"
+  },
+  {
+    "id": "summer_626",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "机器人工程师",
+    "industry_en": "Robotics Engineer",
+    "category": "tech",
+    "title": "机器学会帮",
+    "key": "robotics"
+  },
+  {
+    "id": "summer_627",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "钟表匠",
+    "industry_en": "Watchmaker",
+    "category": "trades",
+    "title": "精确的心跳",
+    "key": "watchmaker"
+  },
+  {
+    "id": "summer_628",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "漫画家",
+    "industry_en": "Comic Artist",
+    "category": "arts",
+    "title": "格子装故事",
+    "key": "comic_artist"
+  },
+  {
+    "id": "summer_629",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "地理老师",
+    "industry_en": "Geography Teacher",
+    "category": "education",
+    "title": "认识脚世界",
+    "key": "geo_teacher"
+  },
+  {
+    "id": "summer_630",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "眼科医生",
+    "industry_en": "Ophthalmologist",
+    "category": "medicine",
+    "title": "世界再清晰",
+    "key": "ophthalmologist"
+  },
+  {
+    "id": "summer_631",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "殡葬服务",
+    "industry_en": "Funeral Director",
+    "category": "public",
+    "title": "庄重送别行",
+    "key": "funeral_director"
+  },
+  {
+    "id": "summer_632",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "物联网工程师",
+    "industry_en": "IoT Engineer",
+    "category": "tech",
+    "title": "设备连聪明",
+    "key": "iot"
+  },
+  {
+    "id": "summer_633",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "皮具工匠",
+    "industry_en": "Leatherworker",
+    "category": "trades",
+    "title": "皮革成耐美",
+    "key": "leatherworker"
+  },
+  {
+    "id": "summer_634",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "书法家",
+    "industry_en": "Calligrapher",
+    "category": "arts",
+    "title": "笔画走气韵",
+    "key": "calligraphy"
+  },
+  {
+    "id": "summer_635",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "体育老师",
+    "industry_en": "PE Teacher",
+    "category": "education",
+    "title": "操场上的阳光",
+    "key": "pe_teacher"
+  },
+  {
+    "id": "summer_636",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "皮肤科医生",
+    "industry_en": "Dermatologist",
+    "category": "medicine",
+    "title": "困扰轻轻解",
+    "key": "dermatologist"
+  },
+  {
+    "id": "summer_637",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "公墓管理员",
+    "industry_en": "Cemetery Keeper",
+    "category": "public",
+    "title": "思念有静地",
+    "key": "cemetery"
+  },
+  {
+    "id": "summer_638",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "区块链工程师",
+    "industry_en": "Blockchain Engineer",
+    "category": "tech",
+    "title": "信任写进码",
+    "key": "blockchain"
+  },
+  {
+    "id": "summer_639",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "雕塑家",
+    "industry_en": "Sculptor",
+    "category": "arts",
+    "title": "石头让出肩膀",
+    "key": "sculptor"
+  },
+  {
+    "id": "summer_640",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "心内科医生",
+    "industry_en": "Cardiologist",
+    "category": "medicine",
+    "title": "守护心跳奏",
+    "key": "cardiologist"
+  },
+  {
+    "id": "summer_641",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "XR开发者",
+    "industry_en": "XR Developer",
+    "category": "tech",
+    "title": "虚拟可走进",
+    "key": "ar_vr"
+  },
+  {
+    "id": "summer_642",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "陶艺创作者",
+    "industry_en": "Ceramic Artist",
+    "category": "arts",
+    "title": "触感烧进器",
+    "key": "ceramic_artist"
+  },
+  {
+    "id": "summer_643",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "骨科医生",
+    "industry_en": "Orthopedist",
+    "category": "medicine",
+    "title": "重新走得稳",
+    "key": "orthopedist"
+  },
+  {
+    "id": "summer_644",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "科技伦理顾问",
+    "industry_en": "Tech Ethics Advisor",
+    "category": "tech",
+    "title": "创新负责任",
+    "key": "ethicist"
+  },
+  {
+    "id": "summer_645",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "吹玻璃师",
+    "industry_en": "Glassblower",
+    "category": "arts",
+    "title": "玻璃变成星球",
+    "key": "glassblower"
+  },
+  {
+    "id": "summer_646",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "临床药师",
+    "industry_en": "Clinical Pharmacist",
+    "category": "medicine",
+    "title": "用药更安全",
+    "key": "pharmacist_clinic"
+  },
+  {
+    "id": "summer_647",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "无障碍设计师",
+    "industry_en": "Accessibility Designer",
+    "category": "tech",
+    "title": "人人能顺利",
+    "key": "accessibility"
+  },
+  {
+    "id": "summer_648",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "乐器制作师",
+    "industry_en": "Instrument Maker",
+    "category": "arts",
+    "title": "木头会唱歌",
+    "key": "instrument_maker"
+  },
+  {
+    "id": "summer_649",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "放疗技师",
+    "industry_en": "Radiation Therapist",
+    "category": "medicine",
+    "title": "精确对抗病",
+    "key": "radiotherapist"
+  },
+  {
+    "id": "summer_650",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "文物修复师",
+    "industry_en": "Art Restorer",
+    "category": "arts",
+    "title": "岁月损伤修",
+    "key": "restorer"
+  },
+  {
+    "id": "summer_651",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "透析护士",
+    "industry_en": "Dialysis Nurse",
+    "category": "medicine",
+    "title": "陪过每次疗",
+    "key": "dialysis"
+  },
+  {
+    "id": "summer_652",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "博物馆策展人",
+    "industry_en": "Museum Curator",
+    "category": "arts",
+    "title": "展品遇观众",
+    "key": "museum_curator"
+  },
+  {
+    "id": "summer_653",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "接种护士",
+    "industry_en": "Vaccination Nurse",
+    "category": "medicine",
+    "title": "预防扎进臂",
+    "key": "vaccine"
+  },
+  {
+    "id": "summer_654",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "字幕员",
+    "industry_en": "Captioner",
+    "category": "arts",
+    "title": "声音写成字",
+    "key": "captioner"
+  },
+  {
+    "id": "summer_655",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "校医",
+    "industry_en": "School Nurse",
+    "category": "medicine",
+    "title": "校园小健康",
+    "key": "school_nurse"
+  },
+  {
+    "id": "summer_656",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "配音演员",
+    "industry_en": "Voice Actor",
+    "category": "arts",
+    "title": "声音注生命",
+    "key": "voice_actor"
+  },
+  {
+    "id": "summer_657",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "口腔卫生员",
+    "industry_en": "Dental Hygienist",
+    "category": "medicine",
+    "title": "牙齿亮长久",
+    "key": "dental_hygienist"
+  },
+  {
+    "id": "summer_658",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "音响师",
+    "industry_en": "Sound Engineer",
+    "category": "arts",
+    "title": "好听送到耳",
+    "key": "sound_engineer"
+  },
+  {
+    "id": "summer_659",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "助听器验配",
+    "industry_en": "Hearing Aid Specialist",
+    "category": "medicine",
+    "title": "声音重新回",
+    "key": "hearing_aid"
+  },
+  {
+    "id": "summer_660",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "灯光师",
+    "industry_en": "Lighting Technician",
+    "category": "arts",
+    "title": "光给台画情",
+    "key": "lighting_tech"
+  },
+  {
+    "id": "summer_661",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "假肢矫形师",
+    "industry_en": "Prosthetist",
+    "category": "medicine",
+    "title": "步伐再稳落",
+    "key": "prosthetist"
+  },
+  {
+    "id": "summer_662",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "舞台工作人员",
+    "industry_en": "Stagehand",
+    "category": "arts",
+    "title": "看不见的工作收获喝彩",
+    "key": "stagehand"
+  },
+  {
+    "id": "summer_663",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "道具师",
+    "industry_en": "Prop Master",
+    "category": "arts",
+    "title": "细节说圆故事",
+    "key": "prop_master"
+  },
+  {
+    "id": "summer_664",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "服装师",
+    "industry_en": "Costume Designer",
+    "category": "arts",
+    "title": "衣服帮站稳",
+    "key": "costume"
+  },
+  {
+    "id": "summer_665",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "特效化妆",
+    "industry_en": "SFX Makeup Artist",
+    "category": "arts",
+    "title": "想象贴成真",
+    "key": "makeup_fx"
+  },
+  {
+    "id": "summer_666",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "3D建模师",
+    "industry_en": "3D Modeler",
+    "category": "arts",
+    "title": "想象建成体",
+    "key": "three_d"
+  },
+  {
+    "id": "summer_667",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "视效师",
+    "industry_en": "VFX Artist",
+    "category": "arts",
+    "title": "画面加不可思",
+    "key": "vfx"
+  },
+  {
+    "id": "summer_668",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "调色师",
+    "industry_en": "Colorist",
+    "category": "arts",
+    "title": "情绪用色说",
+    "key": "colorist"
+  },
+  {
+    "id": "summer_669",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "母带工程师",
+    "industry_en": "Mastering Engineer",
+    "category": "arts",
+    "title": "各处都好听",
+    "key": "mastering"
+  },
+  {
+    "id": "summer_670",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "音乐制作人",
+    "industry_en": "Music Producer",
+    "category": "arts",
+    "title": "灵感成完整",
+    "key": "a_and_r"
+  },
+  {
+    "id": "summer_671",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "DJ",
+    "industry_en": "DJ",
+    "category": "arts",
+    "title": "低音抱住肋骨",
+    "key": "dj"
+  },
+  {
+    "id": "summer_672",
+    "singer": "summer",
+    "language": "zh",
+    "industry_zh": "街头艺人",
+    "industry_en": "Street Performer",
+    "category": "arts",
+    "title": "广场变舞台",
+    "key": "street_performer"
+  }
+]

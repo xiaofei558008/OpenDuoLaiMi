@@ -1,0 +1,7276 @@
+{
+  "farmer": {
+    "tools": [
+      "hoe",
+      "seed pouch",
+      "irrigation ditch"
+    ],
+    "verbs": [
+      "till",
+      "sow",
+      "harvest"
+    ],
+    "scenes": [
+      "wheat nodding like a choir",
+      "mud smiling on my boots",
+      "crows negotiating the scarecrow"
+    ],
+    "pride": "care shaped into the farmer day",
+    "job": "Farmer"
+  },
+  "potter": {
+    "tools": [
+      "wheel",
+      "rib",
+      "kiln shelves"
+    ],
+    "verbs": [
+      "center",
+      "pull",
+      "glaze"
+    ],
+    "scenes": [
+      "clay rising into a bowl’s idea",
+      "slip trailing like handwriting",
+      "bisque waiting for color weather"
+    ],
+    "pride": "care shaped into the potter day",
+    "job": "Potter"
+  },
+  "makeup_artist": {
+    "tools": [
+      "palette",
+      "beauty blender",
+      "setting spray"
+    ],
+    "verbs": [
+      "prime",
+      "contour",
+      "set"
+    ],
+    "scenes": [
+      "brush taps like soft drums",
+      "lashes lifting a whole mood",
+      "continuity photos matching joy"
+    ],
+    "pride": "care shaped into the makeup artist day",
+    "job": "Makeup Artist"
+  },
+  "hr": {
+    "tools": [
+      "offer letter",
+      "interview rubric",
+      "onboarding checklist"
+    ],
+    "verbs": [
+      "screen",
+      "welcome",
+      "coach"
+    ],
+    "scenes": [
+      "a new badge still warm",
+      "values poster that isn’t wallpaper",
+      "someone’s first day nerves softening"
+    ],
+    "pride": "care shaped into the hr specialist day",
+    "job": "HR Specialist"
+  },
+  "teacher": {
+    "tools": [
+      "colored chalk",
+      "seating chart",
+      "picture books"
+    ],
+    "verbs": [
+      "explain",
+      "listen",
+      "cheer"
+    ],
+    "scenes": [
+      "windows fogged with brainstorm",
+      "a shy answer finding volume",
+      "backpacks thumping like drums"
+    ],
+    "pride": "care shaped into the teacher day",
+    "job": "Teacher"
+  },
+  "renewable": {
+    "tools": [
+      "renewable gear",
+      "insulated gloves",
+      "panel wrench"
+    ],
+    "verbs": [
+      "balance",
+      "switch",
+      "monitor",
+      "restore"
+    ],
+    "scenes": [
+      "city windows answering the grid",
+      "blades turning clean air into power",
+      "a blackout ending in cheers"
+    ],
+    "pride": "skill wearing a sunny renewable face",
+    "job": "Renewable Energy Engineer"
+  },
+  "engineer_civil": {
+    "tools": [
+      "civil gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny civil face",
+    "job": "Civil Engineer"
+  },
+  "fashion_designer": {
+    "tools": [
+      "fashion gear",
+      "pin cushion",
+      "dress form"
+    ],
+    "verbs": [
+      "drape",
+      "pin",
+      "fit",
+      "style"
+    ],
+    "scenes": [
+      "silk catching the shop light",
+      "a hem falling just right",
+      "runway nerves turning into stride"
+    ],
+    "pride": "skill wearing a sunny fashion face",
+    "job": "Fashion Designer"
+  },
+  "bank_teller": {
+    "tools": [
+      "cash drawer",
+      "counterfeit pen",
+      "customer screen"
+    ],
+    "verbs": [
+      "count",
+      "verify",
+      "smile-send"
+    ],
+    "scenes": [
+      "bills stacking into neat trust",
+      "a first account for a teen",
+      "coin rolls heavy with ordinary life"
+    ],
+    "pride": "care shaped into the bank teller day",
+    "job": "Bank Teller"
+  },
+  "baker": {
+    "tools": [
+      "oven mitts",
+      "proofing basket",
+      "flour dust"
+    ],
+    "verbs": [
+      "knead",
+      "score",
+      "pull loaves"
+    ],
+    "scenes": [
+      "crust singing as it cools",
+      "butter melting into patience",
+      "the shop bell tasting like breakfast"
+    ],
+    "pride": "care shaped into the baker day",
+    "job": "Baker"
+  },
+  "hotel_receptionist": {
+    "tools": [
+      "PMS screen",
+      "key envelope",
+      "bell desk"
+    ],
+    "verbs": [
+      "check in",
+      "upgrade",
+      "direct"
+    ],
+    "scenes": [
+      "suitcase wheels on marble rhythm",
+      "local tips whispered like treasure",
+      "welcome drink catching lobby sun"
+    ],
+    "pride": "care shaped into the hotel receptionist day",
+    "job": "Hotel Receptionist"
+  },
+  "warehouse": {
+    "tools": [
+      "pallet jack",
+      "scan gun",
+      "rack labels"
+    ],
+    "verbs": [
+      "slot",
+      "pick",
+      "stage"
+    ],
+    "scenes": [
+      "high racks like quiet cliffs",
+      "shrink wrap flashing silver",
+      "the last tote clicking shut"
+    ],
+    "pride": "care shaped into the warehouse keeper day",
+    "job": "Warehouse Keeper"
+  },
+  "printer": {
+    "tools": [
+      "printer gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny printer face",
+    "job": "Printer"
+  },
+  "veterinarian": {
+    "tools": [
+      "veterinarian gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny veterinarian face",
+    "job": "Veterinarian"
+  },
+  "firefighter": {
+    "tools": [
+      "helmet",
+      "hose line",
+      "thermal cam"
+    ],
+    "verbs": [
+      "advance",
+      "ventilate",
+      "rescue"
+    ],
+    "scenes": [
+      "sirens writing red commas",
+      "smoke giving up its secrets",
+      "a family counting heads outside"
+    ],
+    "pride": "care shaped into the firefighter day",
+    "job": "Firefighter"
+  },
+  "retail_clerk": {
+    "tools": [
+      "retail gear",
+      "shopping basket",
+      "receipt roll"
+    ],
+    "verbs": [
+      "stock",
+      "greet",
+      "recommend",
+      "wrap"
+    ],
+    "scenes": [
+      "doors opening to the first customer",
+      "a tidy shelf like a fresh page",
+      "bags swinging out into sunshine"
+    ],
+    "pride": "skill wearing a sunny retail face",
+    "job": "Retail Clerk"
+  },
+  "meteorologist": {
+    "tools": [
+      "radar loop",
+      "sounding chart",
+      "green screen"
+    ],
+    "verbs": [
+      "model",
+      "warn",
+      "broadcast"
+    ],
+    "scenes": [
+      "isobars curling into advice",
+      "an umbrella forecast high-fived",
+      "sun returning on schedule mostly"
+    ],
+    "pride": "care shaped into the meteorologist day",
+    "job": "Meteorologist"
+  },
+  "call_center": {
+    "tools": [
+      "headset",
+      "knowledge base",
+      "ticket queue"
+    ],
+    "verbs": [
+      "listen",
+      "resolve",
+      "confirm"
+    ],
+    "scenes": [
+      "hold music losing the duel",
+      "a password reset tasting like freedom",
+      "CSAT blooming green"
+    ],
+    "pride": "care shaped into the call center agent day",
+    "job": "Call Center Agent"
+  },
+  "athlete": {
+    "tools": [
+      "athlete gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny athlete face",
+    "job": "Athlete"
+  },
+  "software_engineer": {
+    "tools": [
+      "mechanical keyboard",
+      "PR checklist",
+      "staging link"
+    ],
+    "verbs": [
+      "commit",
+      "review",
+      "deploy"
+    ],
+    "scenes": [
+      "CI glowing polite green",
+      "rubber duck debugging buddy",
+      "latency falling like a curtain"
+    ],
+    "pride": "care shaped into the software engineer day",
+    "job": "Software Engineer"
+  },
+  "carpenter": {
+    "tools": [
+      "circular saw",
+      "speed square",
+      "clamps"
+    ],
+    "verbs": [
+      "rip",
+      "join",
+      "plane"
+    ],
+    "scenes": [
+      "pine smelling like new rooms",
+      "a joint closing without argument",
+      "shavings curled like confetti"
+    ],
+    "pride": "care shaped into the carpenter day",
+    "job": "Carpenter"
+  },
+  "truck_driver": {
+    "tools": [
+      "logbook",
+      "CB radio",
+      "load straps"
+    ],
+    "verbs": [
+      "secure",
+      "roll",
+      "deliver"
+    ],
+    "scenes": [
+      "highway dawn in the side mirror",
+      "diesel and coffee friendship",
+      "a dock door yawning open"
+    ],
+    "pride": "care shaped into the truck driver day",
+    "job": "Truck Driver"
+  },
+  "rice_farmer": {
+    "tools": [
+      "rice gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny rice face",
+    "job": "Rice Farmer"
+  },
+  "photographer": {
+    "tools": [
+      "prime lens",
+      "reflector",
+      "shutter"
+    ],
+    "verbs": [
+      "focus",
+      "click",
+      "chase light"
+    ],
+    "scenes": [
+      "golden hour pouring on a cheekbone",
+      "a candid that tells the truth kindly",
+      "memory cards heavy with joy"
+    ],
+    "pride": "care shaped into the photographer day",
+    "job": "Photographer"
+  },
+  "hairstylist": {
+    "tools": [
+      "shears",
+      "blow dryer",
+      "section clips"
+    ],
+    "verbs": [
+      "layer",
+      "texturize",
+      "style"
+    ],
+    "scenes": [
+      "mirror fog writing temporary art",
+      "snips keeping a bright beat",
+      "someone standing taller leaving"
+    ],
+    "pride": "care shaped into the hairstylist day",
+    "job": "Hairstylist"
+  },
+  "recruiter": {
+    "tools": [
+      "recruiter gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny recruiter face",
+    "job": "Recruiter"
+  },
+  "kindergarten": {
+    "tools": [
+      "glue stick",
+      "circle carpet",
+      "name tags"
+    ],
+    "verbs": [
+      "sing",
+      "count",
+      "band-aid"
+    ],
+    "scenes": [
+      "glitter surviving every wash",
+      "a block tower earning applause",
+      "nap mats blooming into quiet"
+    ],
+    "pride": "care shaped into the kindergarten teacher day",
+    "job": "Kindergarten Teacher"
+  },
+  "power_grid": {
+    "tools": [
+      "power gear",
+      "insulated gloves",
+      "panel wrench"
+    ],
+    "verbs": [
+      "balance",
+      "switch",
+      "monitor",
+      "restore"
+    ],
+    "scenes": [
+      "city windows answering the grid",
+      "blades turning clean air into power",
+      "a blackout ending in cheers"
+    ],
+    "pride": "skill wearing a sunny power face",
+    "job": "Power Grid Dispatcher"
+  },
+  "architect": {
+    "tools": [
+      "trace paper",
+      "scale ruler",
+      "site photos"
+    ],
+    "verbs": [
+      "sketch",
+      "revise",
+      "walk the build"
+    ],
+    "scenes": [
+      "models casting tiny honest shadows",
+      "a stair that wants to be climbed",
+      "light drawn as a material"
+    ],
+    "pride": "care shaped into the architect day",
+    "job": "Architect"
+  },
+  "model": {
+    "tools": [
+      "model gear",
+      "pin cushion",
+      "dress form"
+    ],
+    "verbs": [
+      "drape",
+      "pin",
+      "fit",
+      "style"
+    ],
+    "scenes": [
+      "silk catching the shop light",
+      "a hem falling just right",
+      "runway nerves turning into stride"
+    ],
+    "pride": "skill wearing a sunny model face",
+    "job": "Model"
+  },
+  "accountant": {
+    "tools": [
+      "trial balance",
+      "reconcile tabs",
+      "audit trail"
+    ],
+    "verbs": [
+      "journal",
+      "tie-out",
+      "close"
+    ],
+    "scenes": [
+      "debits behaving themselves",
+      "month-end becoming a finish line",
+      "books clean enough to whistle"
+    ],
+    "pride": "care shaped into the accountant day",
+    "job": "Accountant"
+  },
+  "barista": {
+    "tools": [
+      "portafilter",
+      "milk pitcher",
+      "tamp"
+    ],
+    "verbs": [
+      "pull",
+      "steam",
+      "pour"
+    ],
+    "scenes": [
+      "crema like a tiny sunset",
+      "names written in marker hope",
+      "the morning line learning to breathe"
+    ],
+    "pride": "care shaped into the barista day",
+    "job": "Barista"
+  },
+  "housekeeper": {
+    "tools": [
+      "housekeeper gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny housekeeper face",
+    "job": "Housekeeper"
+  },
+  "courier": {
+    "tools": [
+      "delivery bag",
+      "scan phone",
+      "bike lock"
+    ],
+    "verbs": [
+      "weave",
+      "buzz",
+      "hand off"
+    ],
+    "scenes": [
+      "elevator racing a deadline kindly",
+      "a signature that looks like relief",
+      "street trees high-fiving the helmet"
+    ],
+    "pride": "care shaped into the courier day",
+    "job": "Courier"
+  },
+  "factory_worker": {
+    "tools": [
+      "factory gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny factory face",
+    "job": "Factory Worker"
+  },
+  "nurse": {
+    "tools": [
+      "badge reel",
+      "soft sneakers",
+      "vitals cuff"
+    ],
+    "verbs": [
+      "round",
+      "steady",
+      "reassure"
+    ],
+    "scenes": [
+      "curtains whispering privacy",
+      "a fever chart leaning kinder",
+      "night shift coffee and courage"
+    ],
+    "pride": "care shaped into the nurse day",
+    "job": "Nurse"
+  },
+  "police": {
+    "tools": [
+      "police gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny police face",
+    "job": "Police Officer"
+  },
+  "cashier": {
+    "tools": [
+      "cashier gear",
+      "shopping basket",
+      "receipt roll"
+    ],
+    "verbs": [
+      "stock",
+      "greet",
+      "recommend",
+      "wrap"
+    ],
+    "scenes": [
+      "doors opening to the first customer",
+      "a tidy shelf like a fresh page",
+      "bags swinging out into sunshine"
+    ],
+    "pride": "skill wearing a sunny cashier face",
+    "job": "Cashier"
+  },
+  "astronomer": {
+    "tools": [
+      "astronomer gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny astronomer face",
+    "job": "Astronomer"
+  },
+  "helpdesk": {
+    "tools": [
+      "help gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny help face",
+    "job": "Help Desk Agent"
+  },
+  "fitness_trainer": {
+    "tools": [
+      "fitness gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny fitness face",
+    "job": "Fitness Trainer"
+  },
+  "frontend_dev": {
+    "tools": [
+      "frontend gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny frontend face",
+    "job": "Frontend Developer"
+  },
+  "electrician": {
+    "tools": [
+      "voltage tester",
+      "wire strippers",
+      "fish tape"
+    ],
+    "verbs": [
+      "trace",
+      "land",
+      "energize"
+    ],
+    "scenes": [
+      "breaker panel like a tidy city",
+      "the first lamp agreeing to glow",
+      "sparks kept politely in theory"
+    ],
+    "pride": "care shaped into the electrician day",
+    "job": "Electrician"
+  },
+  "bus_driver": {
+    "tools": [
+      "fare box",
+      "stop list",
+      "kneeler button"
+    ],
+    "verbs": [
+      "pull in",
+      "kneel",
+      "call stops"
+    ],
+    "scenes": [
+      "students thundering upstairs cheerfully",
+      "rain on the windshield like jazz",
+      "the route memorized in muscle"
+    ],
+    "pride": "care shaped into the bus driver day",
+    "job": "Bus Driver"
+  },
+  "orchardist": {
+    "tools": [
+      "orchardist gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny orchardist face",
+    "job": "Orchardist"
+  },
+  "videographer": {
+    "tools": [
+      "videographer gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny videographer face",
+    "job": "Videographer"
+  },
+  "nail_tech": {
+    "tools": [
+      "e-file",
+      "gel lamp",
+      "art brush"
+    ],
+    "verbs": [
+      "shape",
+      "paint",
+      "cure"
+    ],
+    "scenes": [
+      "tiny florals on a pinky",
+      "lamp light like a tiny sun",
+      "hands leaving ready to wave"
+    ],
+    "pride": "care shaped into the nail technician day",
+    "job": "Nail Technician"
+  },
+  "marketer": {
+    "tools": [
+      "marketer gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny marketer face",
+    "job": "Marketer"
+  },
+  "tutor": {
+    "tools": [
+      "tutor gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny tutor face",
+    "job": "Tutor"
+  },
+  "solar_tech": {
+    "tools": [
+      "torque bits",
+      "harness",
+      "string inverter"
+    ],
+    "verbs": [
+      "mount",
+      "land wires",
+      "commission"
+    ],
+    "scenes": [
+      "roof gravel under careful knees",
+      "panels drinking noon",
+      "the meter spinning kinder"
+    ],
+    "pride": "care shaped into the solar installer day",
+    "job": "Solar Installer"
+  },
+  "structural": {
+    "tools": [
+      "structural gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny structural face",
+    "job": "Structural Engineer"
+  },
+  "stylist": {
+    "tools": [
+      "stylist gear",
+      "pin cushion",
+      "dress form"
+    ],
+    "verbs": [
+      "drape",
+      "pin",
+      "fit",
+      "style"
+    ],
+    "scenes": [
+      "silk catching the shop light",
+      "a hem falling just right",
+      "runway nerves turning into stride"
+    ],
+    "pride": "skill wearing a sunny stylist face",
+    "job": "Stylist"
+  },
+  "auditor": {
+    "tools": [
+      "auditor gear",
+      "secure badge",
+      "calculator"
+    ],
+    "verbs": [
+      "balance",
+      "advise",
+      "audit",
+      "protect"
+    ],
+    "scenes": [
+      "columns adding up clean",
+      "a plan that lets someone sleep",
+      "glass doors opening on payday calm"
+    ],
+    "pride": "skill wearing a sunny auditor face",
+    "job": "Auditor"
+  },
+  "chef": {
+    "tools": [
+      "wok ladle",
+      "tasting spoon",
+      "ticket rail"
+    ],
+    "verbs": [
+      "sear",
+      "toss",
+      "pass"
+    ],
+    "scenes": [
+      "tickets fluttering like little flags",
+      "oil shimmering before the garlic",
+      "the pass window framing pride"
+    ],
+    "pride": "care shaped into the chef day",
+    "job": "Chef"
+  },
+  "concierge": {
+    "tools": [
+      "concierge gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny concierge face",
+    "job": "Concierge"
+  },
+  "delivery": {
+    "tools": [
+      "insulated box",
+      "phone mount",
+      "rain cover"
+    ],
+    "verbs": [
+      "pick up",
+      "weave",
+      "hand over"
+    ],
+    "scenes": [
+      "soup still steaming at the door",
+      "apartment buzzers like a song",
+      "five-star for being human-fast"
+    ],
+    "pride": "care shaped into the delivery rider day",
+    "job": "Delivery Rider"
+  },
+  "cnc_operator": {
+    "tools": [
+      "tool setter",
+      "vise",
+      "coolant nozzle"
+    ],
+    "verbs": [
+      "zero",
+      "run",
+      "debur"
+    ],
+    "scenes": [
+      "chips curling like silver ribbon",
+      "tolerance smiling inside the spec",
+      "finished parts warm as bread"
+    ],
+    "pride": "care shaped into the cnc operator day",
+    "job": "CNC Operator"
+  },
+  "doctor": {
+    "tools": [
+      "stethoscope",
+      "tablet chart",
+      "exam light"
+    ],
+    "verbs": [
+      "listen",
+      "diagnose",
+      "explain"
+    ],
+    "scenes": [
+      "heartbeat translated into hope",
+      "a plan written in plain words",
+      "clinic plants leaning toward light"
+    ],
+    "pride": "care shaped into the doctor day",
+    "job": "Doctor"
+  },
+  "paramedic": {
+    "tools": [
+      "med bag",
+      "stretcher latch",
+      "lead stickers"
+    ],
+    "verbs": [
+      "assess",
+      "stabilize",
+      "transport"
+    ],
+    "scenes": [
+      "siren painting the blocks red-blue",
+      "vitals climbing back toward okay",
+      "ER doors parting like curtains"
+    ],
+    "pride": "care shaped into the paramedic day",
+    "job": "Paramedic"
+  },
+  "shop_owner": {
+    "tools": [
+      "shop gear",
+      "shopping basket",
+      "receipt roll"
+    ],
+    "verbs": [
+      "stock",
+      "greet",
+      "recommend",
+      "wrap"
+    ],
+    "scenes": [
+      "doors opening to the first customer",
+      "a tidy shelf like a fresh page",
+      "bags swinging out into sunshine"
+    ],
+    "pride": "skill wearing a sunny shop face",
+    "job": "Shop Owner"
+  },
+  "biologist": {
+    "tools": [
+      "biologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny biologist face",
+    "job": "Biologist"
+  },
+  "receptionist_office": {
+    "tools": [
+      "office gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny office face",
+    "job": "Office Receptionist"
+  },
+  "yoga_instructor": {
+    "tools": [
+      "mat roll",
+      "strap",
+      "playlist"
+    ],
+    "verbs": [
+      "cue",
+      "modify",
+      "ground"
+    ],
+    "scenes": [
+      "breath braiding the room together",
+      "hips melting toward the floorboards",
+      "namaste that actually means thanks"
+    ],
+    "pride": "care shaped into the yoga instructor day",
+    "job": "Yoga Instructor"
+  },
+  "backend_dev": {
+    "tools": [
+      "backend gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny backend face",
+    "job": "Backend Developer"
+  },
+  "plumber": {
+    "tools": [
+      "pipe wrench",
+      "snake",
+      "sealant"
+    ],
+    "verbs": [
+      "clear",
+      "sweat-join",
+      "pressure-test"
+    ],
+    "scenes": [
+      "water remembering its manners",
+      "a sink singing instead of sobbing",
+      "basement air turning fresh"
+    ],
+    "pride": "care shaped into the plumber day",
+    "job": "Plumber"
+  },
+  "taxi_driver": {
+    "tools": [
+      "taxi gear",
+      "side mirror",
+      "transit card reader"
+    ],
+    "verbs": [
+      "steer",
+      "signal",
+      "board",
+      "arrive"
+    ],
+    "scenes": [
+      "city lights threading the windshield",
+      "a smooth stop at the curb",
+      "passengers exhaling into the day"
+    ],
+    "pride": "skill wearing a sunny taxi face",
+    "job": "Taxi Driver"
+  },
+  "beekeeper": {
+    "tools": [
+      "smoker",
+      "hive tool",
+      "veil"
+    ],
+    "verbs": [
+      "inspect",
+      "spin honey",
+      "requeen"
+    ],
+    "scenes": [
+      "comb glowing like tiny windows",
+      "hum becoming a hymn",
+      "jars labeled with summer"
+    ],
+    "pride": "care shaped into the beekeeper day",
+    "job": "Beekeeper"
+  },
+  "film_editor": {
+    "tools": [
+      "film gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny film face",
+    "job": "Film Editor"
+  },
+  "esthetician": {
+    "tools": [
+      "esthetician gear",
+      "mirror",
+      "cape"
+    ],
+    "verbs": [
+      "shape",
+      "blend",
+      "polish",
+      "refresh"
+    ],
+    "scenes": [
+      "a smile checking the mirror twice",
+      "clippings swept into a tiny galaxy",
+      "perfume of clean shampoo"
+    ],
+    "pride": "skill wearing a sunny esthetician face",
+    "job": "Esthetician"
+  },
+  "sales": {
+    "tools": [
+      "salesperson gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny salesperson face",
+    "job": "Salesperson"
+  },
+  "professor": {
+    "tools": [
+      "professor gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny professor face",
+    "job": "Professor"
+  },
+  "wind_tech": {
+    "tools": [
+      "torque multiplier",
+      "yaw brake",
+      "climb assist"
+    ],
+    "verbs": [
+      "ascend",
+      "service",
+      "lubricate"
+    ],
+    "scenes": [
+      "nacelle view of quilted fields",
+      "blades whooshing a clean metronome",
+      "grease under nails like badges"
+    ],
+    "pride": "care shaped into the wind turbine tech day",
+    "job": "Wind Turbine Tech"
+  },
+  "surveyor": {
+    "tools": [
+      "tripod",
+      "prism",
+      "field book"
+    ],
+    "verbs": [
+      "sight",
+      "mark",
+      "map"
+    ],
+    "scenes": [
+      "flags fluttering on a new lot",
+      "numbers kissing the landscape",
+      "a baseline drawn in dew"
+    ],
+    "pride": "care shaped into the surveyor day",
+    "job": "Surveyor"
+  },
+  "financial_advisor": {
+    "tools": [
+      "financial gear",
+      "secure badge",
+      "calculator"
+    ],
+    "verbs": [
+      "balance",
+      "advise",
+      "audit",
+      "protect"
+    ],
+    "scenes": [
+      "columns adding up clean",
+      "a plan that lets someone sleep",
+      "glass doors opening on payday calm"
+    ],
+    "pride": "skill wearing a sunny financial face",
+    "job": "Financial Advisor"
+  },
+  "pastry_chef": {
+    "tools": [
+      "pastry gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny pastry face",
+    "job": "Pastry Chef"
+  },
+  "tour_guide": {
+    "tools": [
+      "mic flag",
+      "itinerary",
+      "city map"
+    ],
+    "verbs": [
+      "gather",
+      "storytell",
+      "pace"
+    ],
+    "scenes": [
+      "selfie sticks like sunflowers",
+      "a plaza echoing footsteps",
+      "history wearing comfortable shoes"
+    ],
+    "pride": "care shaped into the tour guide day",
+    "job": "Tour Guide"
+  },
+  "dispatcher": {
+    "tools": [
+      "dispatcher gear",
+      "hand truck",
+      "route phone"
+    ],
+    "verbs": [
+      "scan",
+      "load",
+      "route",
+      "deliver"
+    ],
+    "scenes": [
+      "parcels lined like a city skyline",
+      "the last stop before dinner",
+      "a doorbell and a thank-you wave"
+    ],
+    "pride": "skill wearing a sunny dispatcher face",
+    "job": "Dispatcher"
+  },
+  "assembler": {
+    "tools": [
+      "assembler gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny assembler face",
+    "job": "Assembler"
+  },
+  "pharmacist": {
+    "tools": [
+      "counting tray",
+      "amber bottles",
+      "leaflet rack"
+    ],
+    "verbs": [
+      "verify",
+      "counsel",
+      "dispense"
+    ],
+    "scenes": [
+      "pills lined like tidy planets",
+      "interactions caught before trouble",
+      "a med sync saving someone’s week"
+    ],
+    "pride": "care shaped into the pharmacist day",
+    "job": "Pharmacist"
+  },
+  "soldier": {
+    "tools": [
+      "soldier gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny soldier face",
+    "job": "Soldier"
+  },
+  "supermarket": {
+    "tools": [
+      "supermarket gear",
+      "shopping basket",
+      "receipt roll"
+    ],
+    "verbs": [
+      "stock",
+      "greet",
+      "recommend",
+      "wrap"
+    ],
+    "scenes": [
+      "doors opening to the first customer",
+      "a tidy shelf like a fresh page",
+      "bags swinging out into sunshine"
+    ],
+    "pride": "skill wearing a sunny supermarket face",
+    "job": "Supermarket Stock Clerk"
+  },
+  "chemist": {
+    "tools": [
+      "chemist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny chemist face",
+    "job": "Chemist"
+  },
+  "cleaner": {
+    "tools": [
+      "microfiber",
+      "cart",
+      "neutral cleaner"
+    ],
+    "verbs": [
+      "wipe",
+      "buff",
+      "reset"
+    ],
+    "scenes": [
+      "glass disappearing into sky again",
+      "floors reflecting brave shoes",
+      "the room smelling like restart"
+    ],
+    "pride": "care shaped into the cleaner day",
+    "job": "Cleaner"
+  },
+  "swim_coach": {
+    "tools": [
+      "swim gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny swim face",
+    "job": "Swim Coach"
+  },
+  "data_analyst": {
+    "tools": [
+      "SQL tab",
+      "dashboard",
+      "csv scar"
+    ],
+    "verbs": [
+      "clean",
+      "join",
+      "visualize"
+    ],
+    "scenes": [
+      "outliers waving from the chart",
+      "a trendline learning manners",
+      "slides that finally make sense"
+    ],
+    "pride": "care shaped into the data analyst day",
+    "job": "Data Analyst"
+  },
+  "welder": {
+    "tools": [
+      "hood",
+      "rod oven",
+      "chipping hammer"
+    ],
+    "verbs": [
+      "strike arc",
+      "weave",
+      "grind"
+    ],
+    "scenes": [
+      "molten lace joining thick will",
+      "shop radio under crackle",
+      "beads neat as handwriting"
+    ],
+    "pride": "care shaped into the welder day",
+    "job": "Welder"
+  },
+  "train_conductor": {
+    "tools": [
+      "train gear",
+      "side mirror",
+      "transit card reader"
+    ],
+    "verbs": [
+      "steer",
+      "signal",
+      "board",
+      "arrive"
+    ],
+    "scenes": [
+      "city lights threading the windshield",
+      "a smooth stop at the curb",
+      "passengers exhaling into the day"
+    ],
+    "pride": "skill wearing a sunny train face",
+    "job": "Train Conductor"
+  },
+  "fisher": {
+    "tools": [
+      "fisher gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny fisher face",
+    "job": "Fisher"
+  },
+  "animator": {
+    "tools": [
+      "drawing tablet",
+      "onion skin",
+      "render queue"
+    ],
+    "verbs": [
+      "key",
+      "inbetween",
+      "polish"
+    ],
+    "scenes": [
+      "a blink selling the soul",
+      "timeline scrubbing through joy",
+      "characters waving from take 12"
+    ],
+    "pride": "care shaped into the animator day",
+    "job": "Animator"
+  },
+  "barber": {
+    "tools": [
+      "clippers",
+      "straight razor",
+      "hot towel"
+    ],
+    "verbs": [
+      "fade",
+      "line up",
+      "dust off"
+    ],
+    "scenes": [
+      "neck brush like a soft cymbal",
+      "bay rum opening the room",
+      "someone recognizing themselves"
+    ],
+    "pride": "care shaped into the barber day",
+    "job": "Barber"
+  },
+  "pr": {
+    "tools": [
+      "pr gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny pr face",
+    "job": "PR Specialist"
+  },
+  "coach_sports": {
+    "tools": [
+      "whiteboard marker",
+      "practice plan",
+      "med kit"
+    ],
+    "verbs": [
+      "drill",
+      "sub",
+      "pep-talk"
+    ],
+    "scenes": [
+      "scrimmage dust in sun shafts",
+      "a timeout rewriting courage",
+      "bus rides full of bad singing"
+    ],
+    "pride": "care shaped into the sports coach day",
+    "job": "Sports Coach"
+  },
+  "oil_worker": {
+    "tools": [
+      "oil gear",
+      "insulated gloves",
+      "panel wrench"
+    ],
+    "verbs": [
+      "balance",
+      "switch",
+      "monitor",
+      "restore"
+    ],
+    "scenes": [
+      "city windows answering the grid",
+      "blades turning clean air into power",
+      "a blackout ending in cheers"
+    ],
+    "pride": "skill wearing a sunny oil face",
+    "job": "Oil Worker"
+  },
+  "interior_designer": {
+    "tools": [
+      "interior gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny interior face",
+    "job": "Interior Designer"
+  },
+  "insurance_agent": {
+    "tools": [
+      "policy binder",
+      "claim checklist",
+      "tablet"
+    ],
+    "verbs": [
+      "explain",
+      "cover",
+      "follow through"
+    ],
+    "scenes": [
+      "fine print turning into plain talk",
+      "a storm plan before the clouds",
+      "relief signed on page two"
+    ],
+    "pride": "care shaped into the insurance agent day",
+    "job": "Insurance Agent"
+  },
+  "butcher": {
+    "tools": [
+      "butcher gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny butcher face",
+    "job": "Butcher"
+  },
+  "travel_agent": {
+    "tools": [
+      "travel gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny travel face",
+    "job": "Travel Agent"
+  },
+  "logistics_planner": {
+    "tools": [
+      "logistics gear",
+      "hand truck",
+      "route phone"
+    ],
+    "verbs": [
+      "scan",
+      "load",
+      "route",
+      "deliver"
+    ],
+    "scenes": [
+      "parcels lined like a city skyline",
+      "the last stop before dinner",
+      "a doorbell and a thank-you wave"
+    ],
+    "pride": "skill wearing a sunny logistics face",
+    "job": "Logistics Planner"
+  },
+  "qa_inspector": {
+    "tools": [
+      "qa gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny qa face",
+    "job": "QA Inspector"
+  },
+  "dentist": {
+    "tools": [
+      "mouth mirror",
+      "polisher",
+      "fluoride tray"
+    ],
+    "verbs": [
+      "clean",
+      "fill",
+      "coach"
+    ],
+    "scenes": [
+      "mint fogging the room cheerfully",
+      "a smile rehearsing its comeback",
+      "the chair leaning back like a beach"
+    ],
+    "pride": "care shaped into the dentist day",
+    "job": "Dentist"
+  },
+  "coast_guard": {
+    "tools": [
+      "coast gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny coast face",
+    "job": "Coast Guard"
+  },
+  "optician": {
+    "tools": [
+      "optician gear",
+      "shopping basket",
+      "receipt roll"
+    ],
+    "verbs": [
+      "stock",
+      "greet",
+      "recommend",
+      "wrap"
+    ],
+    "scenes": [
+      "doors opening to the first customer",
+      "a tidy shelf like a fresh page",
+      "bags swinging out into sunshine"
+    ],
+    "pride": "skill wearing a sunny optician face",
+    "job": "Optician"
+  },
+  "physicist": {
+    "tools": [
+      "physicist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny physicist face",
+    "job": "Physicist"
+  },
+  "window_cleaner": {
+    "tools": [
+      "window gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny window face",
+    "job": "Window Cleaner"
+  },
+  "referee": {
+    "tools": [
+      "referee gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny referee face",
+    "job": "Referee"
+  },
+  "data_scientist": {
+    "tools": [
+      "data gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny data face",
+    "job": "Data Scientist"
+  },
+  "mason": {
+    "tools": [
+      "trowel",
+      "line block",
+      "mixer"
+    ],
+    "verbs": [
+      "butter",
+      "course",
+      "tool joints"
+    ],
+    "scenes": [
+      "brick smelling like wet earth",
+      "a wall rising honest and plumb",
+      "mortar thumbprints of care"
+    ],
+    "pride": "care shaped into the mason day",
+    "job": "Mason"
+  },
+  "pilot": {
+    "tools": [
+      "yoke",
+      "checklist",
+      "headset"
+    ],
+    "verbs": [
+      "taxi",
+      "rotate",
+      "descend"
+    ],
+    "scenes": [
+      "runway lights like a necklace",
+      "clouds stacked like clean linen",
+      "wheels kissing asphalt soft"
+    ],
+    "pride": "care shaped into the pilot day",
+    "job": "Pilot"
+  },
+  "herder": {
+    "tools": [
+      "herder gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny herder face",
+    "job": "Herder"
+  },
+  "illustrator": {
+    "tools": [
+      "illustrator gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny illustrator face",
+    "job": "Illustrator"
+  },
+  "consultant": {
+    "tools": [
+      "management gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny management face",
+    "job": "Management Consultant"
+  },
+  "music_teacher": {
+    "tools": [
+      "music gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny music face",
+    "job": "Music Teacher"
+  },
+  "miner": {
+    "tools": [
+      "miner gear",
+      "insulated gloves",
+      "panel wrench"
+    ],
+    "verbs": [
+      "balance",
+      "switch",
+      "monitor",
+      "restore"
+    ],
+    "scenes": [
+      "city windows answering the grid",
+      "blades turning clean air into power",
+      "a blackout ending in cheers"
+    ],
+    "pride": "skill wearing a sunny miner face",
+    "job": "Miner"
+  },
+  "landscape_architect": {
+    "tools": [
+      "landscape gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny landscape face",
+    "job": "Landscape Architect"
+  },
+  "actuary": {
+    "tools": [
+      "actuary gear",
+      "secure badge",
+      "calculator"
+    ],
+    "verbs": [
+      "balance",
+      "advise",
+      "audit",
+      "protect"
+    ],
+    "scenes": [
+      "columns adding up clean",
+      "a plan that lets someone sleep",
+      "glass doors opening on payday calm"
+    ],
+    "pride": "skill wearing a sunny actuary face",
+    "job": "Actuary"
+  },
+  "fishmonger": {
+    "tools": [
+      "fishmonger gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny fishmonger face",
+    "job": "Fishmonger"
+  },
+  "waiter": {
+    "tools": [
+      "waiter gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny waiter face",
+    "job": "Waiter"
+  },
+  "port_worker": {
+    "tools": [
+      "port gear",
+      "hand truck",
+      "route phone"
+    ],
+    "verbs": [
+      "scan",
+      "load",
+      "route",
+      "deliver"
+    ],
+    "scenes": [
+      "parcels lined like a city skyline",
+      "the last stop before dinner",
+      "a doorbell and a thank-you wave"
+    ],
+    "pride": "skill wearing a sunny port face",
+    "job": "Port Worker"
+  },
+  "packer": {
+    "tools": [
+      "packer gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny packer face",
+    "job": "Packer"
+  },
+  "physio": {
+    "tools": [
+      "theraband",
+      "plinth",
+      "goniometer"
+    ],
+    "verbs": [
+      "mobilize",
+      "strengthen",
+      "homework"
+    ],
+    "scenes": [
+      "a knee bending farther today",
+      "sweat as progress glitter",
+      "stairs becoming ordinary again"
+    ],
+    "pride": "care shaped into the physiotherapist day",
+    "job": "Physiotherapist"
+  },
+  "customs": {
+    "tools": [
+      "scanner lane",
+      "declaration form",
+      "K9 partner"
+    ],
+    "verbs": [
+      "inspect",
+      "clear",
+      "protect"
+    ],
+    "scenes": [
+      "suitcases telling honest stories",
+      "stamps snapping like applause",
+      "borders kept bright and fair"
+    ],
+    "pride": "care shaped into the customs officer day",
+    "job": "Customs Officer"
+  },
+  "geologist": {
+    "tools": [
+      "geologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny geologist face",
+    "job": "Geologist"
+  },
+  "pest_exterminator": {
+    "tools": [
+      "pest gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny pest face",
+    "job": "Pest Control Operator"
+  },
+  "esports": {
+    "tools": [
+      "tournament keyboard",
+      "team jersey",
+      "vod timeline"
+    ],
+    "verbs": [
+      "scrim",
+      "call",
+      "clutch"
+    ],
+    "scenes": [
+      "crowds in earpro foam",
+      "a clean ace lighting chat",
+      "coaches drawing win conditions"
+    ],
+    "pride": "care shaped into the esports player day",
+    "job": "Esports Player"
+  },
+  "ml_engineer": {
+    "tools": [
+      "ml gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny ml face",
+    "job": "ML Engineer"
+  },
+  "painter_house": {
+    "tools": [
+      "house gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny house face",
+    "job": "House Painter"
+  },
+  "flight_attendant": {
+    "tools": [
+      "galley cart",
+      "demo seatbelt",
+      "passenger list"
+    ],
+    "verbs": [
+      "brief",
+      "serve",
+      "settle"
+    ],
+    "scenes": [
+      "seatbelt chime like a hello",
+      "clouds under the wing like laundry",
+      "a nervous flyer laughing again"
+    ],
+    "pride": "care shaped into the flight attendant day",
+    "job": "Flight Attendant"
+  },
+  "dairy_farmer": {
+    "tools": [
+      "dairy gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny dairy face",
+    "job": "Dairy Farmer"
+  },
+  "graphic_designer": {
+    "tools": [
+      "graphic gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny graphic face",
+    "job": "Graphic Designer"
+  },
+  "translator": {
+    "tools": [
+      "translator gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny translator face",
+    "job": "Translator"
+  },
+  "art_teacher": {
+    "tools": [
+      "art gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny art face",
+    "job": "Art Teacher"
+  },
+  "water_worker": {
+    "tools": [
+      "water gear",
+      "insulated gloves",
+      "panel wrench"
+    ],
+    "verbs": [
+      "balance",
+      "switch",
+      "monitor",
+      "restore"
+    ],
+    "scenes": [
+      "city windows answering the grid",
+      "blades turning clean air into power",
+      "a blackout ending in cheers"
+    ],
+    "pride": "skill wearing a sunny water face",
+    "job": "Water Utility Worker"
+  },
+  "electrical_eng": {
+    "tools": [
+      "electrical gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny electrical face",
+    "job": "Electrical Engineer"
+  },
+  "trader": {
+    "tools": [
+      "trader gear",
+      "secure badge",
+      "calculator"
+    ],
+    "verbs": [
+      "balance",
+      "advise",
+      "audit",
+      "protect"
+    ],
+    "scenes": [
+      "columns adding up clean",
+      "a plan that lets someone sleep",
+      "glass doors opening on payday calm"
+    ],
+    "pride": "skill wearing a sunny trader face",
+    "job": "Trader"
+  },
+  "fruit_vendor": {
+    "tools": [
+      "fruit gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny fruit face",
+    "job": "Fruit Vendor"
+  },
+  "bartender": {
+    "tools": [
+      "bartender gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny bartender face",
+    "job": "Bartender"
+  },
+  "postman": {
+    "tools": [
+      "mail satchel",
+      "rubber bands",
+      "doorbell list"
+    ],
+    "verbs": [
+      "sort",
+      "loop",
+      "slip"
+    ],
+    "scenes": [
+      "letters soft as small promises",
+      "a dog negotiating a truce",
+      "porch flags nodding hello"
+    ],
+    "pride": "care shaped into the postal carrier day",
+    "job": "Postal Carrier"
+  },
+  "textile_worker": {
+    "tools": [
+      "textile gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny textile face",
+    "job": "Textile Worker"
+  },
+  "midwife": {
+    "tools": [
+      "doppler",
+      "warm towels",
+      "birth ball"
+    ],
+    "verbs": [
+      "coach",
+      "catch",
+      "protect"
+    ],
+    "scenes": [
+      "a room dim as a promise",
+      "counting between waves",
+      "a first cry rewriting the air"
+    ],
+    "pride": "care shaped into the midwife day",
+    "job": "Midwife"
+  },
+  "traffic_police": {
+    "tools": [
+      "traffic gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny traffic face",
+    "job": "Traffic Police"
+  },
+  "archaeologist": {
+    "tools": [
+      "archaeologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny archaeologist face",
+    "job": "Archaeologist"
+  },
+  "handyman": {
+    "tools": [
+      "handyman gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny handyman face",
+    "job": "Handyman"
+  },
+  "climber": {
+    "tools": [
+      "climbing gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny climbing face",
+    "job": "Climbing Coach"
+  },
+  "devops": {
+    "tools": [
+      "devops gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny devops face",
+    "job": "DevOps Engineer"
+  },
+  "roofer": {
+    "tools": [
+      "nail gun",
+      "harness",
+      "shingle stack"
+    ],
+    "verbs": [
+      "align",
+      "nail",
+      "seal"
+    ],
+    "scenes": [
+      "ridge line cutting blue sky",
+      "wind testing my balance kindly",
+      "rain deciding to go elsewhere"
+    ],
+    "pride": "care shaped into the roofer day",
+    "job": "Roofer"
+  },
+  "ship_captain": {
+    "tools": [
+      "ship gear",
+      "side mirror",
+      "transit card reader"
+    ],
+    "verbs": [
+      "steer",
+      "signal",
+      "board",
+      "arrive"
+    ],
+    "scenes": [
+      "city lights threading the windshield",
+      "a smooth stop at the curb",
+      "passengers exhaling into the day"
+    ],
+    "pride": "skill wearing a sunny ship face",
+    "job": "Ship Captain"
+  },
+  "florist": {
+    "tools": [
+      "floral snips",
+      "oasis block",
+      "ribbon spool"
+    ],
+    "verbs": [
+      "strip",
+      "spiral",
+      "wrap"
+    ],
+    "scenes": [
+      "buckets of color gossiping",
+      "a bouquet solving a sorry",
+      "petals riding the delivery bike"
+    ],
+    "pride": "care shaped into the florist day",
+    "job": "Florist"
+  },
+  "musician": {
+    "tools": [
+      "capo",
+      "setlist",
+      "DI box"
+    ],
+    "verbs": [
+      "tune",
+      "count in",
+      "soar"
+    ],
+    "scenes": [
+      "monitors humming friendly",
+      "a chorus landing in the chest",
+      "merch table high-fives after"
+    ],
+    "pride": "care shaped into the musician day",
+    "job": "Musician"
+  },
+  "interpreter": {
+    "tools": [
+      "interpreter gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny interpreter face",
+    "job": "Interpreter"
+  },
+  "driving_instructor": {
+    "tools": [
+      "driving gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny driving face",
+    "job": "Driving Instructor"
+  },
+  "gas_tech": {
+    "tools": [
+      "detector",
+      "valve key",
+      "soap spray"
+    ],
+    "verbs": [
+      "sniff-test",
+      "tighten",
+      "purge"
+    ],
+    "scenes": [
+      "meter needle behaving",
+      "kitchen smelling like normal again",
+      "a blue flame standing polite"
+    ],
+    "pride": "care shaped into the gas technician day",
+    "job": "Gas Technician"
+  },
+  "mechanical_eng": {
+    "tools": [
+      "mechanical gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny mechanical face",
+    "job": "Mechanical Engineer"
+  },
+  "real_estate": {
+    "tools": [
+      "lockbox",
+      "flyer stack",
+      "measuring app"
+    ],
+    "verbs": [
+      "show",
+      "stage",
+      "close"
+    ],
+    "scenes": [
+      "open-house cookies doing diplomacy",
+      "closet space becoming a selling point",
+      "keys changing hands in sunlight"
+    ],
+    "pride": "care shaped into the real estate agent day",
+    "job": "Real Estate Agent"
+  },
+  "street_food": {
+    "tools": [
+      "street gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny street face",
+    "job": "Street Food Vendor"
+  },
+  "hotel_manager": {
+    "tools": [
+      "hotel gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny hotel face",
+    "job": "Hotel Manager"
+  },
+  "mail_sorter": {
+    "tools": [
+      "mail gear",
+      "hand truck",
+      "route phone"
+    ],
+    "verbs": [
+      "scan",
+      "load",
+      "route",
+      "deliver"
+    ],
+    "scenes": [
+      "parcels lined like a city skyline",
+      "the last stop before dinner",
+      "a doorbell and a thank-you wave"
+    ],
+    "pride": "skill wearing a sunny mail face",
+    "job": "Mail Sorter"
+  },
+  "dyer": {
+    "tools": [
+      "dyer gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny dyer face",
+    "job": "Dyer"
+  },
+  "emt": {
+    "tools": [
+      "emt gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny emt face",
+    "job": "EMT"
+  },
+  "community_worker": {
+    "tools": [
+      "community gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny community face",
+    "job": "Community Worker"
+  },
+  "ecologist": {
+    "tools": [
+      "ecologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny ecologist face",
+    "job": "Ecologist"
+  },
+  "mover": {
+    "tools": [
+      "dolly",
+      "blanket wrap",
+      "truck ramp"
+    ],
+    "verbs": [
+      "lift",
+      "strap",
+      "place"
+    ],
+    "scenes": [
+      "sofa pirouetting through a doorway",
+      "boxes labeled kitchen joy",
+      "a new address learning voices"
+    ],
+    "pride": "care shaped into the mover day",
+    "job": "Mover"
+  },
+  "martial_arts": {
+    "tools": [
+      "martial gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny martial face",
+    "job": "Martial Arts Coach"
+  },
+  "qa_software": {
+    "tools": [
+      "qa gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny qa face",
+    "job": "QA Engineer"
+  },
+  "tiler": {
+    "tools": [
+      "wet saw",
+      "notched trowel",
+      "spacers"
+    ],
+    "verbs": [
+      "spread",
+      "set",
+      "grout"
+    ],
+    "scenes": [
+      "tiles clicking into a clean grid",
+      "grout lines like handwriting",
+      "a floor reflecting window sky"
+    ],
+    "pride": "care shaped into the tiler day",
+    "job": "Tiler"
+  },
+  "sailor": {
+    "tools": [
+      "bosun whistle",
+      "line coil",
+      "chartplotter"
+    ],
+    "verbs": [
+      "cast off",
+      "stand watch",
+      "dock"
+    ],
+    "scenes": [
+      "salt writing white on rails",
+      "horizon staying honest",
+      "harbor lights practicing welcome"
+    ],
+    "pride": "care shaped into the sailor day",
+    "job": "Sailor"
+  },
+  "gardener": {
+    "tools": [
+      "gardener gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny gardener face",
+    "job": "Gardener"
+  },
+  "singer_job": {
+    "tools": [
+      "singer gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny singer face",
+    "job": "Singer"
+  },
+  "secretary": {
+    "tools": [
+      "secretary gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny secretary face",
+    "job": "Secretary"
+  },
+  "librarian": {
+    "tools": [
+      "book cart",
+      "date stamp",
+      "reading nook"
+    ],
+    "verbs": [
+      "shelve",
+      "recommend",
+      "hush-help"
+    ],
+    "scenes": [
+      "spines lined like a skyline",
+      "a kid gasping at page four",
+      "afternoon dust in gold bars"
+    ],
+    "pride": "care shaped into the librarian day",
+    "job": "Librarian"
+  },
+  "nuclear_tech": {
+    "tools": [
+      "nuclear gear",
+      "insulated gloves",
+      "panel wrench"
+    ],
+    "verbs": [
+      "balance",
+      "switch",
+      "monitor",
+      "restore"
+    ],
+    "scenes": [
+      "city windows answering the grid",
+      "blades turning clean air into power",
+      "a blackout ending in cheers"
+    ],
+    "pride": "skill wearing a sunny nuclear face",
+    "job": "Nuclear Plant Tech"
+  },
+  "chemical_eng": {
+    "tools": [
+      "chemical gear",
+      "hard hat",
+      "laser measure"
+    ],
+    "verbs": [
+      "design",
+      "verify",
+      "stake",
+      "stress-test"
+    ],
+    "scenes": [
+      "rebar like handwriting in concrete",
+      "a span locking into place",
+      "wind testing a careful plan"
+    ],
+    "pride": "skill wearing a sunny chemical face",
+    "job": "Chemical Engineer"
+  },
+  "icecream": {
+    "tools": [
+      "ice gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny ice face",
+    "job": "Ice Cream Maker"
+  },
+  "spa_therapist": {
+    "tools": [
+      "spa gear",
+      "tray",
+      "guest book"
+    ],
+    "verbs": [
+      "welcome",
+      "refresh",
+      "guide",
+      "settle"
+    ],
+    "scenes": [
+      "luggage rolling over quiet marble",
+      "turndown light like a small moon",
+      "a map unfolded with a smile"
+    ],
+    "pride": "skill wearing a sunny spa face",
+    "job": "Spa Therapist"
+  },
+  "steelworker": {
+    "tools": [
+      "steelworker gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny steelworker face",
+    "job": "Steelworker"
+  },
+  "radiologist": {
+    "tools": [
+      "PACS station",
+      "lead apron",
+      "positioning sponge"
+    ],
+    "verbs": [
+      "scan",
+      "window",
+      "report"
+    ],
+    "scenes": [
+      "slices stacking into clarity",
+      "a shadow named and tamed",
+      "clinicians nodding at the find"
+    ],
+    "pride": "care shaped into the radiologic technologist day",
+    "job": "Radiologic Technologist"
+  },
+  "social_worker": {
+    "tools": [
+      "resource binder",
+      "transit card",
+      "case notes"
+    ],
+    "verbs": [
+      "advocate",
+      "connect",
+      "follow up"
+    ],
+    "scenes": [
+      "a family finding one more option",
+      "waiting rooms becoming less lonely",
+      "referrals that actually answer"
+    ],
+    "pride": "care shaped into the social worker day",
+    "job": "Social Worker"
+  },
+  "oceanographer": {
+    "tools": [
+      "oceanographer gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny oceanographer face",
+    "job": "Oceanographer"
+  },
+  "appliance_repair": {
+    "tools": [
+      "appliance gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny appliance face",
+    "job": "Appliance Repair Tech"
+  },
+  "ski_instructor": {
+    "tools": [
+      "ski gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny ski face",
+    "job": "Ski Instructor"
+  },
+  "product_manager": {
+    "tools": [
+      "roadmap",
+      "user story",
+      "metrics board"
+    ],
+    "verbs": [
+      "prioritize",
+      "align",
+      "ship"
+    ],
+    "scenes": [
+      "tradeoffs drawn without drama",
+      "a launch checklist all green",
+      "customers using it wrong delightfully"
+    ],
+    "pride": "care shaped into the product manager day",
+    "job": "Product Manager"
+  },
+  "locksmith": {
+    "tools": [
+      "locksmith gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny locksmith face",
+    "job": "Locksmith"
+  },
+  "subway_driver": {
+    "tools": [
+      "master controller",
+      "tripcock",
+      "PA"
+    ],
+    "verbs": [
+      "notch",
+      "dwell",
+      "announce"
+    ],
+    "scenes": [
+      "tunnel rings flickering past",
+      "platform faces blooming open",
+      "doors timing a city’s heartbeat"
+    ],
+    "pride": "care shaped into the subway driver day",
+    "job": "Subway Driver"
+  },
+  "arborist": {
+    "tools": [
+      "climbing line",
+      "pole saw",
+      "chipper"
+    ],
+    "verbs": [
+      "rig",
+      "prune",
+      "chip"
+    ],
+    "scenes": [
+      "canopy wind in my teeth",
+      "a hazard limb coming down gentle",
+      "mulch circles like tree hugs"
+    ],
+    "pride": "care shaped into the arborist day",
+    "job": "Arborist"
+  },
+  "dancer": {
+    "tools": [
+      "dancer gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny dancer face",
+    "job": "Dancer"
+  },
+  "office_admin": {
+    "tools": [
+      "office gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny office face",
+    "job": "Office Admin"
+  },
+  "principal": {
+    "tools": [
+      "school gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny school face",
+    "job": "School Principal"
+  },
+  "env_eng": {
+    "tools": [
+      "sample cooler",
+      "SCADA view",
+      "permit binder"
+    ],
+    "verbs": [
+      "treat",
+      "monitor",
+      "report"
+    ],
+    "scenes": [
+      "water leaving clearer than it came",
+      "filters doing quiet heroics",
+      "a river thanked by data"
+    ],
+    "pride": "care shaped into the environmental engineer day",
+    "job": "Environmental Engineer"
+  },
+  "chocolatier": {
+    "tools": [
+      "chocolatier gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny chocolatier face",
+    "job": "Chocolatier"
+  },
+  "toolmaker": {
+    "tools": [
+      "toolmaker gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny toolmaker face",
+    "job": "Toolmaker"
+  },
+  "lab_tech": {
+    "tools": [
+      "lab gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny lab face",
+    "job": "Lab Technician"
+  },
+  "civil_servant": {
+    "tools": [
+      "service number",
+      "stamp",
+      "queue display"
+    ],
+    "verbs": [
+      "process",
+      "clarify",
+      "approve"
+    ],
+    "scenes": [
+      "forms becoming finished stories",
+      "a window that actually helps",
+      "afternoon numbers ticking down kindly"
+    ],
+    "pride": "care shaped into the civil servant day",
+    "job": "Civil Servant"
+  },
+  "botanist": {
+    "tools": [
+      "botanist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny botanist face",
+    "job": "Botanist"
+  },
+  "phone_repair": {
+    "tools": [
+      "phone gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny phone face",
+    "job": "Phone Repair Tech"
+  },
+  "golf_coach": {
+    "tools": [
+      "golf gear",
+      "stopwatch",
+      "water bottle"
+    ],
+    "verbs": [
+      "drill",
+      "spot",
+      "race",
+      "recover"
+    ],
+    "scenes": [
+      "sneakers squeaking a happy argument",
+      "a personal best blinking on the board",
+      "high-fives sticking in the air"
+    ],
+    "pride": "skill wearing a sunny golf face",
+    "job": "Golf Coach"
+  },
+  "ux_designer": {
+    "tools": [
+      "figma file",
+      "sticky pack",
+      "prototype link"
+    ],
+    "verbs": [
+      "map",
+      "test",
+      "iterate"
+    ],
+    "scenes": [
+      "user quotes pinned like stars",
+      "a flow losing three taps",
+      "delight hiding in microcopy"
+    ],
+    "pride": "care shaped into the ux designer day",
+    "job": "UX Designer"
+  },
+  "glazier": {
+    "tools": [
+      "glazier gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny glazier face",
+    "job": "Glazier"
+  },
+  "airport_ground": {
+    "tools": [
+      "airport gear",
+      "side mirror",
+      "transit card reader"
+    ],
+    "verbs": [
+      "steer",
+      "signal",
+      "board",
+      "arrive"
+    ],
+    "scenes": [
+      "city lights threading the windshield",
+      "a smooth stop at the curb",
+      "passengers exhaling into the day"
+    ],
+    "pride": "skill wearing a sunny airport face",
+    "job": "Airport Ground Crew"
+  },
+  "winemaker": {
+    "tools": [
+      "winemaker gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny winemaker face",
+    "job": "Winemaker"
+  },
+  "actor": {
+    "tools": [
+      "highlighted script",
+      "wardrobe rack",
+      "spike marks"
+    ],
+    "verbs": [
+      "rehearse",
+      "hit mark",
+      "listen"
+    ],
+    "scenes": [
+      "dust in the followspot",
+      "a scene partner’s eyes saying trust",
+      "curtain call bouncing like rain"
+    ],
+    "pride": "care shaped into the actor day",
+    "job": "Actor"
+  },
+  "project_manager": {
+    "tools": [
+      "project gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny project face",
+    "job": "Project Manager"
+  },
+  "archivist": {
+    "tools": [
+      "archivist gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny archivist face",
+    "job": "Archivist"
+  },
+  "tea_master": {
+    "tools": [
+      "tea gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny tea face",
+    "job": "Tea Master"
+  },
+  "injection_molder": {
+    "tools": [
+      "injection gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny injection face",
+    "job": "Injection Molder"
+  },
+  "optometrist": {
+    "tools": [
+      "phoropter",
+      "trial lens",
+      "Snellen chart"
+    ],
+    "verbs": [
+      "refract",
+      "fit",
+      "advise"
+    ],
+    "scenes": [
+      "letters sharpening into gossip",
+      "frames choosing a face",
+      "the world returning its edges"
+    ],
+    "pride": "care shaped into the optometrist day",
+    "job": "Optometrist"
+  },
+  "judge": {
+    "tools": [
+      "gavel rest",
+      "bench notes",
+      "statute book"
+    ],
+    "verbs": [
+      "weigh",
+      "listen",
+      "rule"
+    ],
+    "scenes": [
+      "morning light on seal and wood",
+      "fairness spoken without theater",
+      "a courtroom exhaling into order"
+    ],
+    "pride": "care shaped into the judge day",
+    "job": "Judge"
+  },
+  "zoologist": {
+    "tools": [
+      "zoologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny zoologist face",
+    "job": "Zoologist"
+  },
+  "camera_repair": {
+    "tools": [
+      "camera gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny camera face",
+    "job": "Camera Repair Tech"
+  },
+  "ui_designer": {
+    "tools": [
+      "component library",
+      "contrast checker",
+      "export folder"
+    ],
+    "verbs": [
+      "align",
+      "space",
+      "ship icons"
+    ],
+    "scenes": [
+      "pixels sitting up straight",
+      "dark mode glowing friendly",
+      "a button that wants to be pressed"
+    ],
+    "pride": "care shaped into the ui designer day",
+    "job": "UI Designer"
+  },
+  "hvac": {
+    "tools": [
+      "hvac gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny hvac face",
+    "job": "HVAC Technician"
+  },
+  "greenhouse": {
+    "tools": [
+      "greenhouse gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny greenhouse face",
+    "job": "Greenhouse Keeper"
+  },
+  "director": {
+    "tools": [
+      "director gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny director face",
+    "job": "Director"
+  },
+  "entrepreneur": {
+    "tools": [
+      "entrepreneur gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny entrepreneur face",
+    "job": "Entrepreneur"
+  },
+  "philosopher": {
+    "tools": [
+      "philosophy gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny philosophy face",
+    "job": "Philosophy Teacher"
+  },
+  "sommelier": {
+    "tools": [
+      "sommelier gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny sommelier face",
+    "job": "Sommelier"
+  },
+  "electronics_tech": {
+    "tools": [
+      "electronics gear",
+      "line headset",
+      "safety badge"
+    ],
+    "verbs": [
+      "assemble",
+      "inspect",
+      "calibrate",
+      "pack",
+      "pass"
+    ],
+    "scenes": [
+      "stations humming in time",
+      "a green light after the test",
+      "boxes labeled and ready to roll"
+    ],
+    "pride": "skill wearing a sunny electronics face",
+    "job": "Electronics Assembler"
+  },
+  "nutritionist": {
+    "tools": [
+      "nutritionist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny nutritionist face",
+    "job": "Nutritionist"
+  },
+  "lawyer": {
+    "tools": [
+      "brief case",
+      "tabs",
+      "hearing notes"
+    ],
+    "verbs": [
+      "argue",
+      "negotiate",
+      "file"
+    ],
+    "scenes": [
+      "wood-paneled morning light",
+      "a clause unlocking fairness",
+      "handshakes after hard truth"
+    ],
+    "pride": "care shaped into the lawyer day",
+    "job": "Lawyer"
+  },
+  "cartographer": {
+    "tools": [
+      "cartographer gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny cartographer face",
+    "job": "Cartographer"
+  },
+  "watch_repair": {
+    "tools": [
+      "watch gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny watch face",
+    "job": "Watch Repairer"
+  },
+  "cybersecurity": {
+    "tools": [
+      "cybersecurity gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny cybersecurity face",
+    "job": "Cybersecurity Engineer"
+  },
+  "mechanic": {
+    "tools": [
+      "torque wrench",
+      "creeper",
+      "OBD reader"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "road-test"
+    ],
+    "scenes": [
+      "bay doors framing a blue day",
+      "an engine finding its old song",
+      "keys returned with a grin"
+    ],
+    "pride": "care shaped into the auto mechanic day",
+    "job": "Auto Mechanic"
+  },
+  "seed_tech": {
+    "tools": [
+      "seed gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny seed face",
+    "job": "Seed Breeder"
+  },
+  "screenwriter": {
+    "tools": [
+      "screenwriter gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny screenwriter face",
+    "job": "Screenwriter"
+  },
+  "freelancer": {
+    "tools": [
+      "freelancer gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny freelancer face",
+    "job": "Freelancer"
+  },
+  "special_ed": {
+    "tools": [
+      "special gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny special face",
+    "job": "Special Ed Teacher"
+  },
+  "brewer": {
+    "tools": [
+      "brewer gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny brewer face",
+    "job": "Brewer"
+  },
+  "psychologist": {
+    "tools": [
+      "tissue box",
+      "intake form",
+      "soft lamp"
+    ],
+    "verbs": [
+      "reflect",
+      "name",
+      "hold space"
+    ],
+    "scenes": [
+      "silence doing useful work",
+      "a breakthrough arriving sideways",
+      "window plant leaning in to listen"
+    ],
+    "pride": "care shaped into the counselor day",
+    "job": "Counselor"
+  },
+  "notary": {
+    "tools": [
+      "notary gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny notary face",
+    "job": "Notary"
+  },
+  "statistician": {
+    "tools": [
+      "statistician gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny statistician face",
+    "job": "Statistician"
+  },
+  "key_cutter": {
+    "tools": [
+      "key gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny key face",
+    "job": "Key Cutter"
+  },
+  "network_admin": {
+    "tools": [
+      "network gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny network face",
+    "job": "Network Administrator"
+  },
+  "bike_mechanic": {
+    "tools": [
+      "bike gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny bike face",
+    "job": "Bike Mechanic"
+  },
+  "irrigation": {
+    "tools": [
+      "irrigation gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny irrigation face",
+    "job": "Irrigation Tech"
+  },
+  "poet": {
+    "tools": [
+      "poet gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny poet face",
+    "job": "Poet"
+  },
+  "sustainability": {
+    "tools": [
+      "sustainability gear",
+      "standup board",
+      "calendar"
+    ],
+    "verbs": [
+      "align",
+      "pitch",
+      "ship",
+      "follow up"
+    ],
+    "scenes": [
+      "sticky notes like a constellation",
+      "a yes that unlocks the week",
+      "inbox zero feeling like sunset"
+    ],
+    "pride": "skill wearing a sunny sustainability face",
+    "job": "Sustainability Officer"
+  },
+  "braille": {
+    "tools": [
+      "braille gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny braille face",
+    "job": "Braille Transcriber"
+  },
+  "farmer_market": {
+    "tools": [
+      "market gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny market face",
+    "job": "Market Stall Owner"
+  },
+  "speech_therapist": {
+    "tools": [
+      "speech gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny speech face",
+    "job": "Speech Therapist"
+  },
+  "urban_planner": {
+    "tools": [
+      "urban gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny urban face",
+    "job": "Urban Planner"
+  },
+  "economist": {
+    "tools": [
+      "economist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny economist face",
+    "job": "Economist"
+  },
+  "dry_cleaner": {
+    "tools": [
+      "dry gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny dry face",
+    "job": "Dry Cleaner"
+  },
+  "sysadmin": {
+    "tools": [
+      "system gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny system face",
+    "job": "System Administrator"
+  },
+  "furniture_maker": {
+    "tools": [
+      "furniture gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny furniture face",
+    "job": "Furniture Maker"
+  },
+  "pest_control": {
+    "tools": [
+      "pest gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny pest face",
+    "job": "Pest Control Tech"
+  },
+  "novelist": {
+    "tools": [
+      "novelist gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny novelist face",
+    "job": "Novelist"
+  },
+  "circular_economy": {
+    "tools": [
+      "sorting gloves",
+      "material ledger",
+      "bale straps"
+    ],
+    "verbs": [
+      "divert",
+      "redesign",
+      "reclaim"
+    ],
+    "scenes": [
+      "yesterday’s scrap becoming tomorrow’s frame",
+      "a warehouse of second chances",
+      "labels reading born again"
+    ],
+    "pride": "care shaped into the circular economy specialist day",
+    "job": "Circular Economy Specialist"
+  },
+  "calligraphy_teacher": {
+    "tools": [
+      "calligraphy gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny calligraphy face",
+    "job": "Calligraphy Teacher"
+  },
+  "noodle_maker": {
+    "tools": [
+      "noodle gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny noodle face",
+    "job": "Noodle Maker"
+  },
+  "occupational_therapist": {
+    "tools": [
+      "occupational gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny occupational face",
+    "job": "Occupational Therapist"
+  },
+  "sanitation": {
+    "tools": [
+      "grabber",
+      "hopper lever",
+      "hi-vis"
+    ],
+    "verbs": [
+      "sweep",
+      "lift",
+      "rinse"
+    ],
+    "scenes": [
+      "pre-dawn streets getting their face washed",
+      "trash becoming a tidy absence",
+      "gulls reviewing the work"
+    ],
+    "pride": "care shaped into the sanitation worker day",
+    "job": "Sanitation Worker"
+  },
+  "historian": {
+    "tools": [
+      "archive gloves",
+      "acid-free folder",
+      "citation cards"
+    ],
+    "verbs": [
+      "corroborate",
+      "narrate",
+      "footnote"
+    ],
+    "scenes": [
+      "dust smelling like centuries",
+      "a diary unlocking a street name",
+      "lectures that feel like time travel"
+    ],
+    "pride": "care shaped into the historian day",
+    "job": "Historian"
+  },
+  "laundry": {
+    "tools": [
+      "laundry gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny laundry face",
+    "job": "Laundry Worker"
+  },
+  "game_dev": {
+    "tools": [
+      "game gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny game face",
+    "job": "Game Developer"
+  },
+  "upholsterer": {
+    "tools": [
+      "upholsterer gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny upholsterer face",
+    "job": "Upholsterer"
+  },
+  "aquaculture": {
+    "tools": [
+      "aquaculture gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny aquaculture face",
+    "job": "Aquaculture Farmer"
+  },
+  "journalist": {
+    "tools": [
+      "recorder",
+      "press badge",
+      "shot list"
+    ],
+    "verbs": [
+      "ask",
+      "verify",
+      "file"
+    ],
+    "scenes": [
+      "deadline wind at the back",
+      "a quote that carries water",
+      "the public getting a clear window"
+    ],
+    "pride": "care shaped into the journalist day",
+    "job": "Journalist"
+  },
+  "chess_coach": {
+    "tools": [
+      "chess gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny chess face",
+    "job": "Chess Coach"
+  },
+  "dumpling": {
+    "tools": [
+      "dumpling gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny dumpling face",
+    "job": "Dumpling Maker"
+  },
+  "dietitian": {
+    "tools": [
+      "food scale",
+      "exchange list",
+      "meal sketch"
+    ],
+    "verbs": [
+      "balance",
+      "coach",
+      "celebrate"
+    ],
+    "scenes": [
+      "plates painted with color goals",
+      "a pantry reorganized into ease",
+      "labs trending friendlier"
+    ],
+    "pride": "care shaped into the clinical dietitian day",
+    "job": "Clinical Dietitian"
+  },
+  "waste_sorter": {
+    "tools": [
+      "waste gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny waste face",
+    "job": "Waste Sorter"
+  },
+  "linguist": {
+    "tools": [
+      "recorder",
+      "IPA chart",
+      "field notes"
+    ],
+    "verbs": [
+      "transcribe",
+      "compare",
+      "listen"
+    ],
+    "scenes": [
+      "tongues unfolding like maps",
+      "a sound caught in amber ink",
+      "grammar smiling in the wild"
+    ],
+    "pride": "care shaped into the linguist day",
+    "job": "Linguist"
+  },
+  "ironer": {
+    "tools": [
+      "ironer gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny ironer face",
+    "job": "Ironer"
+  },
+  "app_dev": {
+    "tools": [
+      "app gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny app face",
+    "job": "App Developer"
+  },
+  "shoemaker": {
+    "tools": [
+      "last",
+      "awl",
+      "burnishing iron"
+    ],
+    "verbs": [
+      "stitch",
+      "welt",
+      "polish"
+    ],
+    "scenes": [
+      "leather warming under palms",
+      "soles ready for new miles",
+      "shop bell and cobbler pride"
+    ],
+    "pride": "care shaped into the shoemaker day",
+    "job": "Shoemaker"
+  },
+  "mushroom": {
+    "tools": [
+      "mushroom gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny mushroom face",
+    "job": "Mushroom Grower"
+  },
+  "news_anchor": {
+    "tools": [
+      "news gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny news face",
+    "job": "News Anchor"
+  },
+  "debate_coach": {
+    "tools": [
+      "debate gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny debate face",
+    "job": "Debate Coach"
+  },
+  "bbq_chef": {
+    "tools": [
+      "bbq gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny bbq face",
+    "job": "BBQ Chef"
+  },
+  "public_health": {
+    "tools": [
+      "public gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny public face",
+    "job": "Public Health Worker"
+  },
+  "park_ranger": {
+    "tools": [
+      "park gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny park face",
+    "job": "Park Ranger"
+  },
+  "anthropologist": {
+    "tools": [
+      "anthropologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny anthropologist face",
+    "job": "Anthropologist"
+  },
+  "shoe_shine": {
+    "tools": [
+      "shoe gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny shoe face",
+    "job": "Shoe Shiner"
+  },
+  "cloud_engineer": {
+    "tools": [
+      "cloud gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny cloud face",
+    "job": "Cloud Engineer"
+  },
+  "tailor": {
+    "tools": [
+      "tailor gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny tailor face",
+    "job": "Tailor"
+  },
+  "florist_wholesale": {
+    "tools": [
+      "flower gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny flower face",
+    "job": "Flower Wholesaler"
+  },
+  "radio_host": {
+    "tools": [
+      "radio gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny radio face",
+    "job": "Radio Host"
+  },
+  "science_teacher": {
+    "tools": [
+      "science gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny science face",
+    "job": "Science Teacher"
+  },
+  "sushi_chef": {
+    "tools": [
+      "sushi gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny sushi face",
+    "job": "Sushi Chef"
+  },
+  "epidemiologist": {
+    "tools": [
+      "epidemiologist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny epidemiologist face",
+    "job": "Epidemiologist"
+  },
+  "lifeguard": {
+    "tools": [
+      "rescue tube",
+      "umbrella chair",
+      "whistle lanyard"
+    ],
+    "verbs": [
+      "scan",
+      "rescue",
+      "prevent"
+    ],
+    "scenes": [
+      "lane lines wavering like music",
+      "a kid’s first deep-end bravery",
+      "sunscreen and responsibility"
+    ],
+    "pride": "care shaped into the lifeguard day",
+    "job": "Lifeguard"
+  },
+  "sociologist": {
+    "tools": [
+      "sociologist gear",
+      "glass pipette",
+      "sample tray"
+    ],
+    "verbs": [
+      "measure",
+      "observe",
+      "record",
+      "test"
+    ],
+    "scenes": [
+      "graphs blooming into a pattern",
+      "goggles fogged with curiosity",
+      "a hypothesis earning its keep"
+    ],
+    "pride": "skill wearing a sunny sociologist face",
+    "job": "Sociologist"
+  },
+  "umbrella_repair": {
+    "tools": [
+      "umbrella gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny umbrella face",
+    "job": "Umbrella Repairer"
+  },
+  "dbadmin": {
+    "tools": [
+      "database gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny database face",
+    "job": "Database Administrator"
+  },
+  "seamstress": {
+    "tools": [
+      "sewing machine",
+      "tailor chalk",
+      "seam ripper"
+    ],
+    "verbs": [
+      "baste",
+      "ease",
+      "press"
+    ],
+    "scenes": [
+      "thread cones like candy towers",
+      "a waistband finding home",
+      "steam lifting a wrinkle’s opinion"
+    ],
+    "pride": "care shaped into the seamstress day",
+    "job": "Seamstress"
+  },
+  "landscape_worker": {
+    "tools": [
+      "landscaper gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny landscaper face",
+    "job": "Landscaper"
+  },
+  "podcast_host": {
+    "tools": [
+      "boom arm",
+      "episode outline",
+      "edit markers"
+    ],
+    "verbs": [
+      "interview",
+      "laugh",
+      "publish"
+    ],
+    "scenes": [
+      "waveform looking like a skyline",
+      "a guest forgetting the mic",
+      "downloads climbing with sunrise"
+    ],
+    "pride": "care shaped into the podcast host day",
+    "job": "Podcast Host"
+  },
+  "math_teacher": {
+    "tools": [
+      "math gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny math face",
+    "job": "Math Teacher"
+  },
+  "pizza_maker": {
+    "tools": [
+      "pizza gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny pizza face",
+    "job": "Pizza Maker"
+  },
+  "geneticist": {
+    "tools": [
+      "genetic gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny genetic face",
+    "job": "Genetic Counselor"
+  },
+  "security_guard": {
+    "tools": [
+      "tour log",
+      "radio clip",
+      "flashlight"
+    ],
+    "verbs": [
+      "tour",
+      "badge-check",
+      "lock up"
+    ],
+    "scenes": [
+      "lobby fountain keeping time",
+      "cameras watching kindly",
+      "closing checklist tasting like calm"
+    ],
+    "pride": "care shaped into the security guard day",
+    "job": "Security Guard"
+  },
+  "wheelchair_tech": {
+    "tools": [
+      "wheelchair gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny wheelchair face",
+    "job": "Wheelchair Tech"
+  },
+  "it_support": {
+    "tools": [
+      "it gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny it face",
+    "job": "IT Support"
+  },
+  "embroiderer": {
+    "tools": [
+      "hoop",
+      "silk floss",
+      "needle book"
+    ],
+    "verbs": [
+      "stitch",
+      "knot",
+      "shade"
+    ],
+    "scenes": [
+      "flowers blooming from plain cloth",
+      "a thimble flashing code",
+      "heirloom quiet in the making"
+    ],
+    "pride": "care shaped into the embroiderer day",
+    "job": "Embroiderer"
+  },
+  "tree_planter": {
+    "tools": [
+      "tree gear",
+      "irrigation hose",
+      "worn gloves"
+    ],
+    "verbs": [
+      "sow",
+      "water",
+      "harvest",
+      "tie",
+      "carry"
+    ],
+    "scenes": [
+      "rows shining after rain",
+      "dawn fog lifting off the field",
+      "a basket filling one color at a time"
+    ],
+    "pride": "skill wearing a sunny tree face",
+    "job": "Tree Planter"
+  },
+  "influencer": {
+    "tools": [
+      "content gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny content face",
+    "job": "Content Creator"
+  },
+  "language_teacher": {
+    "tools": [
+      "language gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny language face",
+    "job": "Language Teacher"
+  },
+  "cake_decorator": {
+    "tools": [
+      "cake gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny cake face",
+    "job": "Cake Decorator"
+  },
+  "surgeon": {
+    "tools": [
+      "surgeon gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny surgeon face",
+    "job": "Surgeon"
+  },
+  "volunteer": {
+    "tools": [
+      "volunteer gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny volunteer face",
+    "job": "Volunteer"
+  },
+  "sign_lang": {
+    "tools": [
+      "sign gear",
+      "work order",
+      "step stool"
+    ],
+    "verbs": [
+      "diagnose",
+      "replace",
+      "tighten",
+      "test"
+    ],
+    "scenes": [
+      "a machine humming like itself again",
+      "a hallway smelling like lemon and done",
+      "the customer laughing with relief"
+    ],
+    "pride": "skill wearing a sunny sign face",
+    "job": "Sign Language Interpreter"
+  },
+  "ai_researcher": {
+    "tools": [
+      "ai gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny ai face",
+    "job": "AI Researcher"
+  },
+  "blacksmith": {
+    "tools": [
+      "hammer",
+      "tongs",
+      "coal fire"
+    ],
+    "verbs": [
+      "heat",
+      "strike",
+      "quench"
+    ],
+    "scenes": [
+      "anvil ringing a bright bell",
+      "sparks like portable stars",
+      "iron learning a new name"
+    ],
+    "pride": "care shaped into the blacksmith day",
+    "job": "Blacksmith"
+  },
+  "toy_maker": {
+    "tools": [
+      "toy gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny toy face",
+    "job": "Toy Designer"
+  },
+  "english_teacher": {
+    "tools": [
+      "english gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny english face",
+    "job": "English Teacher"
+  },
+  "juice_bar": {
+    "tools": [
+      "juice gear",
+      "hot pan",
+      "clean apron"
+    ],
+    "verbs": [
+      "simmer",
+      "plate",
+      "taste",
+      "serve",
+      "chop",
+      "knead"
+    ],
+    "scenes": [
+      "steam curling to the ceiling",
+      "the lunch rush laughing back",
+      "a window seat going quiet after the first bite"
+    ],
+    "pride": "skill wearing a sunny juice face",
+    "job": "Juice Bar Maker"
+  },
+  "anesthetist": {
+    "tools": [
+      "anesthesiologist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny anesthesiologist face",
+    "job": "Anesthesiologist"
+  },
+  "ngo_worker": {
+    "tools": [
+      "ngo gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny ngo face",
+    "job": "NGO Worker"
+  },
+  "drone_pilot": {
+    "tools": [
+      "drone gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny drone face",
+    "job": "Drone Pilot"
+  },
+  "jeweler": {
+    "tools": [
+      "jeweler gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny jeweler face",
+    "job": "Jeweler"
+  },
+  "game_designer": {
+    "tools": [
+      "game gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny game face",
+    "job": "Game Designer"
+  },
+  "history_teacher": {
+    "tools": [
+      "history gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny history face",
+    "job": "History Teacher"
+  },
+  "pediatrician": {
+    "tools": [
+      "pediatrician gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny pediatrician face",
+    "job": "Pediatrician"
+  },
+  "red_cross": {
+    "tools": [
+      "red gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny red face",
+    "job": "Red Cross Worker"
+  },
+  "robotics": {
+    "tools": [
+      "robotics gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny robotics face",
+    "job": "Robotics Engineer"
+  },
+  "watchmaker": {
+    "tools": [
+      "watchmaker gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny watchmaker face",
+    "job": "Watchmaker"
+  },
+  "comic_artist": {
+    "tools": [
+      "comic gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny comic face",
+    "job": "Comic Artist"
+  },
+  "geo_teacher": {
+    "tools": [
+      "geography gear",
+      "workbook",
+      "bell"
+    ],
+    "verbs": [
+      "explain",
+      "cheer",
+      "sketch",
+      "listen",
+      "coach"
+    ],
+    "scenes": [
+      "hands shooting up with questions",
+      "sunlight on desk graffiti of ideas",
+      "the bell feeling like a high-five"
+    ],
+    "pride": "skill wearing a sunny geography face",
+    "job": "Geography Teacher"
+  },
+  "ophthalmologist": {
+    "tools": [
+      "ophthalmologist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny ophthalmologist face",
+    "job": "Ophthalmologist"
+  },
+  "funeral_director": {
+    "tools": [
+      "funeral gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny funeral face",
+    "job": "Funeral Director"
+  },
+  "iot": {
+    "tools": [
+      "iot gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny iot face",
+    "job": "IoT Engineer"
+  },
+  "leatherworker": {
+    "tools": [
+      "leatherworker gear",
+      "measuring tape",
+      "work gloves"
+    ],
+    "verbs": [
+      "measure",
+      "fasten",
+      "sand",
+      "align",
+      "finish"
+    ],
+    "scenes": [
+      "sawdust dancing in a sunbeam",
+      "a door swinging true at last",
+      "the click when pieces fit"
+    ],
+    "pride": "skill wearing a sunny leatherworker face",
+    "job": "Leatherworker"
+  },
+  "calligraphy": {
+    "tools": [
+      "calligrapher gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny calligrapher face",
+    "job": "Calligrapher"
+  },
+  "pe_teacher": {
+    "tools": [
+      "whistle",
+      "cones",
+      "softball bag"
+    ],
+    "verbs": [
+      "warm up",
+      "relay",
+      "cheer"
+    ],
+    "scenes": [
+      "asphalt shimmering with relays",
+      "jump ropes drawing circles",
+      "everyone finishing somehow proud"
+    ],
+    "pride": "care shaped into the pe teacher day",
+    "job": "PE Teacher"
+  },
+  "dermatologist": {
+    "tools": [
+      "dermatologist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny dermatologist face",
+    "job": "Dermatologist"
+  },
+  "cemetery": {
+    "tools": [
+      "cemetery gear",
+      "badge",
+      "flashlight"
+    ],
+    "verbs": [
+      "patrol",
+      "assist",
+      "clear",
+      "reassure"
+    ],
+    "scenes": [
+      "a street exhaling after rush hour",
+      "orange vests bright as citrus",
+      "a thank-you from a stranger"
+    ],
+    "pride": "skill wearing a sunny cemetery face",
+    "job": "Cemetery Keeper"
+  },
+  "blockchain": {
+    "tools": [
+      "blockchain gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny blockchain face",
+    "job": "Blockchain Engineer"
+  },
+  "sculptor": {
+    "tools": [
+      "chisel",
+      "calipers",
+      "armature"
+    ],
+    "verbs": [
+      "carve",
+      "rasp",
+      "patina"
+    ],
+    "scenes": [
+      "stone giving up a shoulder",
+      "dust making a weather system",
+      "negative space doing the talking"
+    ],
+    "pride": "care shaped into the sculptor day",
+    "job": "Sculptor"
+  },
+  "cardiologist": {
+    "tools": [
+      "cardiologist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny cardiologist face",
+    "job": "Cardiologist"
+  },
+  "ar_vr": {
+    "tools": [
+      "xr gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny xr face",
+    "job": "XR Developer"
+  },
+  "ceramic_artist": {
+    "tools": [
+      "ceramic gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny ceramic face",
+    "job": "Ceramic Artist"
+  },
+  "orthopedist": {
+    "tools": [
+      "imaging screen",
+      "brace",
+      "casting saw"
+    ],
+    "verbs": [
+      "align",
+      "set",
+      "coach recovery"
+    ],
+    "scenes": [
+      "an x-ray telling a hopeful story",
+      "crutches learning new choreography",
+      "first unassisted steps"
+    ],
+    "pride": "care shaped into the orthopedist day",
+    "job": "Orthopedist"
+  },
+  "ethicist": {
+    "tools": [
+      "tech gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny tech face",
+    "job": "Tech Ethics Advisor"
+  },
+  "glassblower": {
+    "tools": [
+      "blowpipe",
+      "marver",
+      "glory hole"
+    ],
+    "verbs": [
+      "gather",
+      "blow",
+      "anneal"
+    ],
+    "scenes": [
+      "glass ballooning into a planet",
+      "color cane twisting secrets",
+      "annealer ticking like a heart"
+    ],
+    "pride": "care shaped into the glassblower day",
+    "job": "Glassblower"
+  },
+  "pharmacist_clinic": {
+    "tools": [
+      "clinical gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny clinical face",
+    "job": "Clinical Pharmacist"
+  },
+  "accessibility": {
+    "tools": [
+      "accessibility gear",
+      "second monitor",
+      "sticky notes"
+    ],
+    "verbs": [
+      "ship",
+      "debug",
+      "refactor",
+      "deploy",
+      "review"
+    ],
+    "scenes": [
+      "tests flipping green",
+      "a quiet deploy at dusk",
+      "coffee cooling beside a clean diff"
+    ],
+    "pride": "skill wearing a sunny accessibility face",
+    "job": "Accessibility Designer"
+  },
+  "instrument_maker": {
+    "tools": [
+      "instrument gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny instrument face",
+    "job": "Instrument Maker"
+  },
+  "radiotherapist": {
+    "tools": [
+      "radiation gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny radiation face",
+    "job": "Radiation Therapist"
+  },
+  "restorer": {
+    "tools": [
+      "art gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny art face",
+    "job": "Art Restorer"
+  },
+  "dialysis": {
+    "tools": [
+      "dialysis gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny dialysis face",
+    "job": "Dialysis Nurse"
+  },
+  "museum_curator": {
+    "tools": [
+      "museum gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny museum face",
+    "job": "Museum Curator"
+  },
+  "vaccine": {
+    "tools": [
+      "vaccination gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny vaccination face",
+    "job": "Vaccination Nurse"
+  },
+  "captioner": {
+    "tools": [
+      "captioner gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny captioner face",
+    "job": "Captioner"
+  },
+  "school_nurse": {
+    "tools": [
+      "school gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny school face",
+    "job": "School Nurse"
+  },
+  "voice_actor": {
+    "tools": [
+      "voice gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny voice face",
+    "job": "Voice Actor"
+  },
+  "dental_hygienist": {
+    "tools": [
+      "dental gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny dental face",
+    "job": "Dental Hygienist"
+  },
+  "sound_engineer": {
+    "tools": [
+      "sound gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny sound face",
+    "job": "Sound Engineer"
+  },
+  "hearing_aid": {
+    "tools": [
+      "hearing gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny hearing face",
+    "job": "Hearing Aid Specialist"
+  },
+  "lighting_tech": {
+    "tools": [
+      "lighting gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny lighting face",
+    "job": "Lighting Technician"
+  },
+  "prosthetist": {
+    "tools": [
+      "prosthetist gear",
+      "clean gloves",
+      "monitor light"
+    ],
+    "verbs": [
+      "check",
+      "steady",
+      "explain",
+      "comfort",
+      "monitor"
+    ],
+    "scenes": [
+      "a worried face softening",
+      "morning rounds in soft shoes",
+      "numbers settling into the safe zone"
+    ],
+    "pride": "skill wearing a sunny prosthetist face",
+    "job": "Prosthetist"
+  },
+  "stagehand": {
+    "tools": [
+      "comm headset",
+      "sandbag",
+      "spike tape"
+    ],
+    "verbs": [
+      "set",
+      "strike",
+      "fly"
+    ],
+    "scenes": [
+      "blackouts full of competent ghosts",
+      "a couch flying on cue",
+      "bravos landing on invisible work"
+    ],
+    "pride": "care shaped into the stagehand day",
+    "job": "Stagehand"
+  },
+  "prop_master": {
+    "tools": [
+      "prop gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny prop face",
+    "job": "Prop Master"
+  },
+  "costume": {
+    "tools": [
+      "costume gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny costume face",
+    "job": "Costume Designer"
+  },
+  "makeup_fx": {
+    "tools": [
+      "sfx gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny sfx face",
+    "job": "SFX Makeup Artist"
+  },
+  "three_d": {
+    "tools": [
+      "3d gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny 3d face",
+    "job": "3D Modeler"
+  },
+  "vfx": {
+    "tools": [
+      "vfx gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny vfx face",
+    "job": "VFX Artist"
+  },
+  "colorist": {
+    "tools": [
+      "colorist gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny colorist face",
+    "job": "Colorist"
+  },
+  "mastering": {
+    "tools": [
+      "mastering gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny mastering face",
+    "job": "Mastering Engineer"
+  },
+  "a_and_r": {
+    "tools": [
+      "music gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny music face",
+    "job": "Music Producer"
+  },
+  "dj": {
+    "tools": [
+      "controller",
+      "headphone",
+      "crate digs"
+    ],
+    "verbs": [
+      "blend",
+      "drop",
+      "read the floor"
+    ],
+    "scenes": [
+      "bass hugging the ribs",
+      "hands cutting shapes in haze",
+      "sunrise still dancing somehow"
+    ],
+    "pride": "care shaped into the dj day",
+    "job": "DJ"
+  },
+  "street_performer": {
+    "tools": [
+      "street gear",
+      "soft light",
+      "script pages"
+    ],
+    "verbs": [
+      "frame",
+      "revise",
+      "rehearse",
+      "color",
+      "cut"
+    ],
+    "scenes": [
+      "applause still in the walls",
+      "a take that finally breathes",
+      "paint drying into courage"
+    ],
+    "pride": "skill wearing a sunny street face",
+    "job": "Street Performer"
+  }
+}

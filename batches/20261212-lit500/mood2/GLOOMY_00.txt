@@ -1,0 +1,209 @@
+===== leo_201 | 灯下闲话 | zh | contemporary R&B, 100 bpm, F# minor, warm Rhodes, 808-lite kick, silky pads, warm clear male vocal, mandarin
+# judge: Overall reflective nostalgia about lost companionship, solitude under the lamp, memories of what is gone, and lingering warmth turned wistful.
+[intro] 夜色沉沉 桌上剩半杯茶
+[verse] 窗外雨声敲着旧木门 记忆里那张贪吃的脸又浮现
+[pre-chorus] 总说要上天揽月 却在灶台边打盹
+[chorus] 嗔怒痴缠 化作一碗热粥的温暖 人心比山高 情味比海深
+[verse] 如今灯下只剩我 回想你那句再吃一碗
+[pre-chorus] 戒指戴不上 心却早已放下
+[chorus] 嗔怒痴缠 化作一碗热粥的温暖 人心比山高 情味比海深
+[bridge] 原来取经路上 最难的不是妖 而是把日子过成诗
+[outro] 灯灭了 笑声还在 灯灭了 笑声还在
+
+===== leo_205 | 蒹葭夜雾 | zh | blues rock, 80 bpm, D major, slide guitar, organ, shuffle drums, warm clear male vocal, mandarin
+# judge: Deeply wistful longing, regret, isolation, unreachable love, and lingering sadness even as morning comes.
+[intro] (slide guitar moan)
+[verse] 午夜窗外雨打芭蕉叶
+一杯烧酒暖不热胸口
+那人身影还在水那边
+雾气模糊了所有年华
+[pre-chorus] 芦苇摇晃像心事晃动
+我独自弹着旧吉他
+[chorus] 蒹葭苍苍隔岸相望
+晨雾里追寻那道光
+溯洄从之路太长
+不如今夜把酒慢慢唱
+[verse] 街灯拉长我的影子
+酒吧钢琴重复老调
+朋友问我还在等什么
+我笑笑却说不出答案
+[pre-chorus] 烟灰缸里堆满悔意
+窗玻璃映出苍老模样
+[chorus] 蒹葭苍苍隔岸相望
+晨雾里追寻那道光
+溯洄从之路太长
+不如今夜把酒慢慢唱
+[bridge] 也许有些人注定只能远望
+有些爱只能留在梦里发光
+[chorus] 蒹葭苍苍隔岸相望
+晨雾散去天已亮
+溯洄从之我仍唱
+把这份遗憾留给时光
+[outro] (organ swell and slow fade)
+
+===== leo_207 | 今夜无眠 | zh | modern pop, 118 bpm, G major, synth keys, punchy drums, bass, warm clear male vocal, mandarin
+# judge: Loneliness on a festival night, pain from others' reunions, homesickness, and solitary guarding of memories.
+[intro] 举杯对霓虹
+[verse] 中秋的月挂在写字楼顶 手机里全是未读消息
+朋友圈里团圆的照片 刺得我眼睛微微发疼
+[pre-chorus] 酒杯空了又满
+[chorus] 但愿人长久 千里共婵娟
+今夜的城市灯火代替了故乡
+离合悲欢都交给这轮月亮
+[verse] 地铁最后班车已经开走 我站在天桥看车河奔流
+小时候爷爷讲的故事 如今只剩我一个人守候
+[pre-chorus] 酒杯空了又满
+[chorus] 但愿人长久 千里共婵娟
+今夜的城市灯火代替了故乡
+离合悲欢都交给这轮月亮
+[bridge] 如果月亮能带走思念 该多好
+[chorus] 但愿人长久
+[outro] 千里共婵娟… 共婵娟
+
+===== leo_210 | 月影低语 | zh | country folk, 106 bpm, C major, steel guitar, acoustic, fiddle, warm clear male vocal, mandarin
+# judge: Quiet, wistful longing, hesitant memories, unspoken secrets, and gentle but persistent melancholy reflection.
+[intro] 月光洒在旧窗棂
+[verse] 你从诗里走出来，带着竹林的凉
+我坐在门槛上，问那年少的慌张
+风把你的名字吹得弯弯曲曲
+[pre-chorus] 心事像河水，绕过石头不肯停
+[chorus] 月出皎兮，你可曾听见我的歌
+柔美的影子，却藏着夜的忐忑
+思念在指尖，化成露水滴落
+[verse] 过去的人影在田埂上聊天
+我把酒倒进碗里，和他们说说现在
+他们笑我痴，却又点头称是
+[pre-chorus] 时间像老狗，卧在脚边打盹
+[chorus] 月出皎兮，你可曾听见我的歌
+柔美的影子，却藏着夜的忐忑
+思念在指尖，化成露水滴落
+[bridge] 如果能再借一缕从前的风
+我会不会还敢把秘密说出口
+[chorus] 月出皎兮，你可曾听见我的歌
+柔美的影子，却藏着夜的忐忑
+思念在指尖，化成露水滴落
+[outro] 月光洒在旧窗棂
+我还在低声问
+
+===== leo_217 | 盛宴余烬 | zh | indie rock, 134 bpm, D major, electric guitar, bass, live drums, warm clear male vocal, mandarin
+# judge: Overall mournful tone of faded glory, empty banquet, scattered laughter turning to ashes, ruins and vanished prosperity
+[intro] 繁华如梦
+[verse] 雕梁画栋今犹在
+金樽玉盏已蒙尘
+笙歌散尽人何处
+只剩秋叶敲窗棂
+[pre-chorus] 昨日朱门今日草
+繁华散尽一场空
+[chorus] 盛宴将散 灯火阑珊
+笑语成灰随风远
+繁华如烟 转眼成空
+只剩残红诉旧年
+[verse] 怡红院里花犹艳
+却无人再来赏春
+大观园中月仍圆
+照着衰草没栏杆
+[pre-chorus] 昨日朱门今日草
+繁华散尽一场空
+[chorus] 盛宴将散 灯火阑珊
+笑语成灰随风远
+繁华如烟 转眼成空
+只剩残红诉旧年
+[bridge] 春去秋来几度轮回
+谁知富贵终成水
+[chorus] 盛宴将散 灯火阑珊
+笑语成灰随风远
+繁华如烟 转眼成空
+只剩残红诉旧年
+[outro] 繁华如梦
+
+===== leo_228 | 霓虹算盘 | zh | electronic dream pop, 126 bpm, Bb major, analog synths, sidechain pads, crisp electronic drums, warm clear male vocal, mandarin
+# judge: Overall oppressive feeling of emptiness, pressure, identity loss, and lonely self-confrontation despite some energetic imagery.
+[intro] 高速路上灯闪烁
+[verse] 指尖滑过数据流
+笑面背后藏锋芒
+每一步都算计久
+[pre-chorus] 城市像座玻璃牢
+我站在最高那层楼
+[chorus] 霓虹下我掌乾坤
+却掌不住心中空
+强势面具戴太久
+快要分不清真我
+[verse] 后视镜里昨日影
+前路又是新战场
+[pre-chorus] 耳机里鼓点狂跳
+心跳却越来越凉
+[chorus] 霓虹下我掌乾坤
+却掌不住心中空
+强势面具戴太久
+快要分不清真我
+[bridge] 如果能把时间停
+我想卸下这一身
+[chorus] 霓虹下我掌乾坤
+终于明白压力重
+旅途漫长灯火尽
+唯有自己与自己同行
+[outro] 自己与自己同行...
+
+===== leo_229 | 雾里桃源 | zh | chinese traditional fusion, 88 bpm, F major, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Reflective longing, wistful loss of home, confusion, and melancholic wandering; ends with white hair and falling petals.
+[intro] 春风又绿了山坡
+[verse] 沿着溪流我走入迷雾深处
+花瓣落在肩头像旧日信笺
+[pre-chorus] 身后喧嚣渐渐听不见
+心却开始轻轻颤抖
+[chorus] 桃源啊桃源你是否还在
+我已忘记回家的路
+竹林深处有人在唱歌
+歌声像故乡的炊烟
+[verse] 四季在这里轮回不惊
+我却怀念人间的烟火气
+[pre-chorus] 渔夫的船已飘远
+我站在桥头独自彷徨
+[chorus] 桃源啊桃源你是否还在
+我已忘记回家的路
+竹林深处有人在唱歌
+歌声像故乡的炊烟
+[bridge] 或许迷失才是最好的归宿
+或许归去才是最大的迷失
+[chorus] 桃源啊桃源你是否还在
+春风吹过我满头白发
+[outro] 花瓣落在肩头
+慢慢飘落…
+
+===== leo_232 | 江岸思慕 | zh | soulful gospel-tinged, 84 bpm, Bb major, organ, choir pads, clap groove, warm clear male vocal, mandarin
+# judge: Overall wistful longing, unfulfilled yearning, modern loneliness mixed with ancient imagery of separation and '求而不得'.
+[intro] 灯火映着湿漉漉的街
+[verse] 河边柳枝摇曳像从前，那姑娘低头采摘水草
+我站在霓虹闪烁的岸，思念化作夜风轻叹
+[pre-chorus] 求而不得的心跳，温柔却又灼热
+[chorus] 关关雎鸠声声唤，现代江岸一样长
+摘不完的思慕啊，藏在每盏路灯下
+[verse] 高楼代替了蒹葭苍苍，手机屏幕映着她的笑
+我学着古人吟诵诗句，却只能发一条消息
+[pre-chorus] 求而不得的心跳，温柔却又灼热
+[chorus] 关关雎鸠声声唤，现代江岸一样长
+摘不完的思慕啊，藏在每盏路灯下
+[bridge] 如果能回到水畔，放下所有喧嚣
+我愿用一生的安静，换她回头看一眼
+[outro] 雎鸠声渐渐远去，江水依旧静静流
+
+===== leo_238 | 明月几时有 | zh | chinese traditional fusion, 86 bpm, A minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Deep nostalgic longing, separation, sorrow over time and distance, with bittersweet reflection on reunion that stays wistful.
+[intro] 路灯拉长影子
+[verse] 车窗外是千里江山 我却只想问一句
+今晚的月亮可还记得 那年我们同举杯
+离合聚散像路边的灯 一盏接一盏亮起
+[pre-chorus] 把酒问天 天不答 只洒下清辉
+[chorus] 但愿人长久 千里共婵娟
+把思念揉进酒里 喝下去就变成诗
+人间多少悲欢 都抵不过这一轮月
+[verse] 高速路像一条银带 缠着故乡和明天
+我握着方向盘 像握着你的手那样轻
+[pre-chorus] 把酒问天 天不答 只洒下清辉
+[chorus] 但愿人长久 千里共婵娟
+把思念揉进酒里 喝下去就变成诗
+人间多少悲欢 都抵不过这一轮月
+[bridge] 后视镜里城市渐远 像一场旧梦慢慢合上眼
+只有月亮一路跟着我 不问来处不问归期
+[outro] 明月几时有 把酒问青天
+我唱完这句歌 继续往前开

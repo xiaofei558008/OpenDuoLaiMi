@@ -1,0 +1,270 @@
+===== leo_240 | 乌衣巷夜思 | zh | classical crossover, 76 bpm, F major, string quartet, piano, light timpani, warm clear male vocal, mandarin
+# judge: Reflective on history and change with mild melancholy on faded glory, but ends on warm, accepting, everyday positivity.
+[intro] 夜风轻拂旧巷灯
+[verse] 朱门早已换新颜
+王谢堂前燕已去
+只剩百姓话桑田
+[pre-chorus] 兴亡如潮来又退
+荣华不过一瞬烟
+[chorus] 寻常巷陌见真章
+兴亡更替寻常百姓忙
+灯下把酒话当年
+笑看江山几度苍
+[verse] 昔日笙歌今何在
+街头卖饼少年郎
+[pre-chorus] 历史翻页不问人
+月光依旧照青砖
+[chorus] 寻常巷陌见真章
+兴亡更替寻常百姓忙
+灯下把酒话当年
+笑看江山几度苍
+[bridge] 莫问前朝功与过
+只守今夜一盏光
+[chorus] 寻常巷陌见真章
+兴亡更替寻常百姓忙
+[outro] 夜风轻拂旧巷灯
+又是一个寻常夜
+
+===== leo_248 | 江月长歌 | zh | chinese traditional fusion, 88 bpm, E minor, guzheng, dizi, erhu, soft frame drum, warm clear male vocal, mandarin
+# judge: Philosophical reflection on fleeting life and impermanence, but resolves with broad-minded cheer and laughter.
+[intro] 霓虹映照江面寒
+[verse] 站在高楼望江水 千年明月依旧圆
+车水马龙喧闹里 人生如梦一瞬间
+[pre-chorus] 举杯邀月诉心事 古今多少事如烟
+[chorus] 江月永恒照人间 人生短暂莫悲叹
+心胸放宽天地阔 一笑泯却万重山
+[verse] 都市灯火替渔火 心中仍存赤壁魂
+功名利禄皆浮云 唯有旷达能长存
+[pre-chorus] 风吹浪打何所惧 且听江声诉真言
+[chorus] 江月永恒照人间 人生短暂莫悲叹
+心胸放宽天地阔 一笑泯却万重山
+[bridge] 古人豪情今犹在 换了时代心不变
+把酒临风唱大江 任他岁月催人老
+[chorus] 江月永恒照人间 人生短暂莫悲叹
+心胸放宽天地阔 一笑泯却万重山
+[outro] 江月长歌 江月长歌
+人生如梦 一笑间
+
+===== leo_253 | 赤壁夜风 | zh | waltz ballad, 78 bpm, A major, 3/4 piano, violin, soft upright bass, warm clear male vocal, mandarin
+# judge: Modern tension and uncertainty dominate with reflective undertones, but not clearly gloomy or joyful.
+[intro] 江风轻拂窗沿
+[verse] 霓虹灯下地图摊开
+旧盟约在手机里闪烁
+火光映照玻璃幕墙
+[pre-chorus] 命运的转角悄然靠近
+[chorus] 一把火烧过今夜的江面
+联盟的影子随波摇曳
+谁的胜负藏在烟雾里
+转折的风吹散所有谜
+[verse] 高楼代替了战船帆影
+键盘声代替了鼓角争鸣
+我握紧一杯冰镇咖啡
+[pre-chorus] 等待那决定性的瞬间
+[chorus] 一把火烧过今夜的江面
+联盟的影子随波摇曳
+谁的胜负藏在烟雾里
+转折的风吹散所有谜
+[bridge] 或许胜败早已写在云端
+或许等待就是最锋利的剑
+[chorus] 一把火烧过今夜的江面
+联盟的影子随波摇曳
+[outro] 江风轻拂，窗外灯火阑珊
+
+===== leo_256 | 月下弦音 | zh | synthwave, 106 bpm, C major, arpeggiated synth, gated reverb drums, warm clear male vocal, mandarin
+# judge: Romantic and tender but bittersweet with awareness of impending separation and fate.
+[intro] 夜风吹动纱帘
+[verse] 粉墙外琴声轻轻响起
+我推开虚掩的窗 心跳跟随节奏
+你的影子在花丛中若隐若现
+[pre-chorus]  moonlight 把心事镀上银边
+[chorus] 今夜我们只属于这一瞬
+琴心相许胜过千言万语
+就算明天被命运拆散
+这一刻的相见已足够
+[verse] 偷偷交换的目光如电流
+指尖掠过古琴的弦
+世界只剩我们两人呼吸
+[pre-chorus] 星辰都为我们守秘
+[chorus] 今夜我们只属于这一瞬
+琴心相许胜过千言万语
+就算明天被命运拆散
+这一刻的相见已足够
+[bridge] 若时间能停在花影下
+我愿用一生换取这一晚
+[chorus] 今夜我们只属于这一瞬
+哪怕西厢外脚步渐近
+这一刻的相见已足够
+[outro] 余音在月光里悠长回荡
+
+===== leo_268 | 雾中对话 | zh | jazz pop, 96 bpm, D minor, upright bass, brushed drums, Rhodes piano, muted trumpet, warm clear male vocal, mandarin
+# judge: Reflective dialogue with past self in misty setting; ends hopefully but carries lingering melancholy
+[intro] 清晨的江水雾气缭绕
+[verse] 我隔着白雾向你轻声诉说
+那些从前未曾说出口的话
+芦苇丛中藏着旧日的影子
+[pre-chorus] 你像水中倒影摇曳不定
+我伸出手却只抓住寒冷
+[chorus] 蒹葭苍苍 隔水相望
+追寻的路在晨雾里绵长
+心里的声音穿越时光
+与过去的自己轻轻对话
+[verse] 曾经的我站在同一片岸边
+如今才懂那份遥远的思念
+风吹散了所有犹豫不决
+[pre-chorus] 芦苇沙沙像在回应我
+告诉我坚持才有尽头
+[chorus] 蒹葭苍苍 隔水相望
+追寻的路在晨雾里绵长
+心里的声音穿越时光
+与过去的自己轻轻对话
+[bridge] 如果能回到那一天清晨
+我会告诉你不要害怕前行
+[chorus] 蒹葭苍苍 隔水相望
+追寻的路在晨雾里绵长
+心里的声音穿越时光
+终于找到属于我们的方向
+[outro] 雾气慢慢散去... 江水依旧
+
+===== mandy_203 | 梦里花开 | zh | cheerful classical crossover, 119 bpm, B minor, string quartet, piano, light timpani, warm mature female vocal, mandarin, upbeat joyful tone
+# judge: Mostly warm and bright with smiles and joy, but heavy nostalgic reflection on absent old friend and past memories tips it away from pure cheer.
+[intro] 晨光洒满窗台 花香轻轻飘来
+[verse] 手机屏亮起又亮 你的名字依然在心头最暖
+十年相伴多美好 我在高楼里笑着按下回忆键
+[pre-chorus] 梦的边缘 你笑来 还是那年明亮模样
+[chorus] 梦里故人 笑语如花 开满整个春天
+十年相知 化作满天星 闪闪发亮在心间
+[verse] 地铁人潮欢快流动 我仿佛看见你站在对面眨眼
+伸手轻挥就牵到温暖 心跳跟着快乐节拍
+[pre-chorus] 弦乐在胸腔里跳跃 像那年说不完的喜悦
+[chorus] 梦里故人 笑语如花 开满整个春天
+十年相知 化作满天星 闪闪发亮在心间
+[bridge] 时光奔流多么奇妙 我愿用今天拥抱每一个瞬间
+[chorus] 梦里故人 笑语如花 醒来世界都明亮
+十年相知 终究是甜啊 比蜜糖还要灿烂
+[outro] 钢琴声快乐飞扬...
+
+===== mandy_209 | 半盏人间 | zh | classical crossover, 86 bpm, B minor, string quartet, piano, light timpani, warm mature female vocal, mandarin
+# judge: Warm acceptance of ordinary life and simple joys, but framed in reflective nostalgia, rain, cold leftovers, and subtle sighs of lost divinity.
+[intro] 窗外细雨敲着老瓦
+[verse] 桌上剩半碗冷掉的饭 烛光把影子拉得很长
+我把酒壶轻轻推过去 像从前那样笑着看你
+[pre-chorus] 那些贪嗔痴啊 此刻都变得柔软
+[chorus] 做一天普通人也好 贪一点温暖 痴一点笑闹
+别再管天上月亮多圆 只要这一盏灯还亮着
+[verse] 你说凡间烟火最动人 我点头却想起从前云端
+现在我学会了洗衣烧菜 学会了把日子过成诗
+[pre-chorus] 猪也好 人也好 心都是肉长的
+[chorus] 做一天普通人也好 贪一点温暖 痴一点笑闹
+别再管天上月亮多圆 只要这一盏灯还亮着
+[bridge] 琴弦忽然轻轻颤动 像谁在远方叹息
+我放下筷子望着你 眼里全是人间烟火气
+[chorus] 做一天普通人也好 贪一点温暖 痴一点笑闹
+别再管天上月亮多圆 只要这一盏灯还亮着
+[outro] 雨停了 碗也空了
+我们慢慢把日子过下去
+
+===== mandy_212 | 夜尽杯中 | zh | chinese traditional fusion, 84 bpm, A minor, guzheng, dizi, erhu, soft frame drum, warm mature female vocal, mandarin
+# judge: Carpe diem drinking song with heroic fire and laughter against life's brevity, yet heavy undertones of vanished glory, white hair, regret, and solitary sighs.
+[intro] (古筝轻拨)
+月已西沉酒还暖
+
+[verse]
+灯火摇曳照孤影
+人生不过数十秋
+昨日功名如烟散
+今朝只剩一壶酒
+
+[pre-chorus]
+豪情随着乐声起
+短暂光阴莫虚度
+
+[chorus]
+将进酒 莫停杯
+放歌一曲天地宽
+人生苦短当尽兴
+笑看浮云过眼间
+
+[verse]
+儿时壮志今何在
+白发悄然爬上鬓
+却仍愿把酒高歌
+不负心中那团火
+
+[pre-chorus]
+星辰默默注视着
+谁在深夜独叹息
+
+[chorus]
+将进酒 莫停杯
+放歌一曲天地宽
+人生苦短当尽兴
+笑看浮云过眼间
+
+[bridge]
+如果明日不再来
+就让今夜醉到天明
+把所有遗憾都忘却
+只留豪情在胸中
+
+[chorus]
+将进酒 莫停杯
+放歌一曲天地宽
+人生苦短当尽兴
+直到东方又发白
+
+[outro]
+杯中月影渐渐淡
+(笛子余音袅袅)
+
+===== mandy_213 | 楼记忧乐 | zh | intimate acoustic, 90 bpm, D minor, fingerstyle guitar, room mic, soft shaker, warm mature female vocal, mandarin
+# judge: Noble patriotic resolve and duty to the people, but dominated by storm, suffering, worry, and heavy historical reflection.
+[intro] (指弹吉他)
+风雨过后楼还立
+
+[verse]
+岳阳楼上望洞庭
+波涛翻涌如心事
+先天下之忧而忧
+那句话刻在骨子里
+
+[pre-chorus]
+暴雨袭来天地暗
+百姓疾苦声声唤
+
+[chorus]
+先忧后乐是本心
+家国情怀永不灭
+哪怕风雨摧残身
+也要为苍生守一寸天
+
+[verse]
+风暴过去天放晴
+湖光山色入眼来
+却仍记得那场雨
+如何敲打百姓门
+
+[pre-chorus]
+指尖轻抚旧栏杆
+历史回音在耳边
+
+[chorus]
+先忧后乐是本心
+家国情怀永不灭
+哪怕风雨摧残身
+也要为苍生守一寸天
+
+[bridge]
+个人悲欢何足道
+山河大义重如山
+我愿化作风和雨
+护佑这片土地平安
+
+[chorus]
+先忧后乐是本心
+家国情怀永不灭
+哪怕时光流逝去
+那份担当仍在胸间
+
+[outro]
+楼影依旧映湖面
+(吉他轻柔收尾)
